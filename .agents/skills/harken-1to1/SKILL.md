@@ -16,7 +16,7 @@ description: Harken Search 一消一流程的人读版：一轮怎么选卡、�
 3. **选一张卡**：未归档、无活跃会话、无阻塞，优先 `in_progress`，其次 `backlog`；`currentStep/nextAction` 写着等验收或等选择的让位。一轮只锁一张。
 4. **占卡**：写 UTF-8 无 BOM 的 session JSON，拿回真实 session id 才算占上；拿不到就不改代码。
 5. **开发**：只做本卡范围。
-6. **自验**：真跑、真测、真截图，按下面的命令。
+6. **自验**：真跑、真测、真截图；简单交互补一张 GIF，按下面的命令和证据规则。
 7. **写回**：进度、`currentStep`、`nextAction`、证据位置写回卡并回读。
 8. **释放**：`session end` 并回读 `activeSessions` 为空；下一轮才能重新占。
 
@@ -59,10 +59,34 @@ C:/Users/<本机用户>/AppData/Local/<node路径>/node.exe <cuevi 仓库>/apps/
 
 ## 交付形态
 
-- 整卡做完、实测齐了：出正式 HTML 验收报告（真实截图 + 试用入口），推 `awaiting_qa`，再请用户确认
+- 整卡做完、实测齐了：出正式 HTML 验收报告（真实截图 + 简单交互 GIF + 试用入口），推 `awaiting_qa`，再请用户确认
 - 没做完但已有可运行包、改动看得见：可给「预览版 HTML」，首行必须写「未完成，仅预览，不算验收」，不推 `awaiting_qa`、不要求确认通过
 - 收尾与归档交给 `harken-card-closeout`
 
 ## 证据
 
-`D:/Harken-QA/<卡号>/`：日志、截图、报告、session 回执。临时材料 7 天。
+`D:/Harken-QA/<卡号>/`：日志、截图、GIF/录屏、报告、session 回执。临时材料 7 天。
+
+送验四样齐了才推 `awaiting_qa`：报告 HTML（明暗两套配色）、实机截图、验收包 + SHA-256、动图或录屏。
+
+### 动图优先用 GIF
+
+简单交互一律交 GIF，不交录屏：点开/收起、展开折叠、悬停、切换状态、按钮即时反馈、一次拖放落点这类一两步就能看完的。用户不用点开视频从头看到尾，报告里直接循环播放。
+
+仍交 ≥15fps 录屏的：多步流程、连续拖动跟手、要看节奏/时长/滚动的。
+
+GIF 怎么做：
+
+- 只录相关区域，裁掉整屏；保留指针和前后状态，首尾各停 2~3 帧
+- 3~8 秒、循环播放、15fps 上下；超过 15 MB 就缩范围或降分辨率重做
+- 命名 `<卡号>-<交互>-<日期>.gif`，用 `<img>` 嵌进报告 HTML
+- 卡片 `verificationEvidence` 写清文件路径和这张 GIF 对应哪个检查点
+- 糊到看不清状态、或必须看时长和节奏时改用录屏，不硬拿 GIF 顶
+
+产出办法：录一段 15fps 的 mp4（隔离构建实拍，不碰真实库），再转 GIF，别直接录 GIF 屏幕：
+
+```powershell
+ffmpeg -i clip.mp4 -vf "fps=15,scale=iw:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse" out.gif
+```
+
+整段录屏太长的先用 `-ss`/`-t` 截到那个交互段落再转。
