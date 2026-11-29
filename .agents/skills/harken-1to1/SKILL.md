@@ -22,7 +22,8 @@ description: Harken Search 一消一流程的人读版：一轮怎么选卡、�
 
 ## 本项目的固定参数
 
-- 卡目录：A 机 `E:/tmp/harken-<卡号>`，P18 `D:/tmp/harken-<卡号>`，Mac 线 `/Users/search/Projects/harken-mac-<卡号>`（分支 `mac/<卡号>`，只领 `MAC-` 开头的卡）；基线一律 `origin/qa/current`
+- 卡目录：`<本机临时目录>/harken-<卡号>`（Windows 线），`<本机工作区>/harken-mac-<卡号>`（Mac 线，分支 `mac/<卡号>`，只领 `MAC-` 开头的卡）；基线一律 `origin/qa/current`
+- 具体盘符/主目录以本机为准，不在规则里写死；各机现有约定见文末「本机实际值」
 - 不在主目录改产品文件；合并和清理不在卡目录里做
 - 两台机器并行：开 session 前 fresh 回读 `activeSessions`，撞上 `409` 就换下一张，不抢不接管
 
@@ -45,7 +46,7 @@ cmake --build build_debug_arm64 --target HarkenSearch -j
 ctest --test-dir build_debug_arm64 --output-on-failure
 ```
 
-- **省 token**：构建/测试输出先重定向到 `D:/Harken-QA/<卡号>/<用途>-<时间>.log`，再用 `Select-String` 只取失败行和末尾汇总；不要整段贴回上下文，同一基线不重复全量构建
+- **省 token**：构建/测试输出先重定向到 `<证据根>/<卡号>/<用途>-<时间>.log`，再用 `Select-String` 只取失败行和末尾汇总；不要整段贴回上下文，同一基线不重复全量构建
 
 ## 占卡命令的写法（踩过的坑）
 
@@ -94,7 +95,7 @@ C:/Users/<本机用户>/AppData/Local/<node路径>/node.exe <cuevi 仓库>/apps/
 
 清单写成什么样：
 
-- 单个自包含 HTML 文件，放在本卡证据目录，例如 `D:/Harken-QA/<卡号>/<批次>/acceptance/index.html`；明暗两套配色实际可读，GIF 与截图内嵌，断网双击也能看全。
+- 单个自包含 HTML 文件，先放本卡证据目录 `<证据根>/<卡号>/<批次>/acceptance/index.html`，再按下面「回报」上传成卡内附件；明暗两套配色实际可读，GIF 与截图内嵌，断网双击也能看全。
 - 页头写清：卡号、卡标题、本批候选版本或提交号、验收包路径与 SHA-256、生成时间、这一轮做了什么（一两句）。
 - 每条验收项一行，四栏对齐：**检查点**（用户看得懂的动作或现象）、**预期结果**、**本轮实际证据**（内嵌 GIF/截图，或可点开的文件）、**结论**（通过 / 待确认 / 未验证 / 不适用）。
 - 只写本卡真实跑过、看过的检查点。没验的写「未验证」，不许拿旧证据顶替，不许预填通过。
@@ -109,14 +110,14 @@ C:/Users/<本机用户>/AppData/Local/<node路径>/node.exe <cuevi 仓库>/apps/
 
 每轮 1消1 的汇报，以及任何送验或预览交付：
 
-- HTML 报告和 GIF/录屏都先传成卡内附件（`role=evidence`），回复里写**附件名**，需要时再附附件内容地址；不把 `D:/Harken-QA/…`、`E:/…`、`/Users/…` 这类本机路径当成唯一入口。
+- HTML 报告和 GIF/录屏都先传成卡内附件（`role=evidence`），回复里写**附件名**，需要时再附附件内容地址；不把本机绝对路径当成唯一入口。
 - 本机路径只作为「同机复验补充」写在后面，并注明只对同一台电脑有效。
 - 只写本轮真实生成、当时能打开的附件；这一轮没有产出就明说没有报告或动图，不拿旧文件顶替。
 - 这条管的是回复正文；卡内 `verificationEvidence` 照常登记，两者不能互相替代。
 
 ## 证据
 
-Windows `D:/Harken-QA/<卡号>/`（A 机 `E:/tmp` 线同规则），Mac `/Users/search/Harken-QA/<卡号>/`：日志、截图、GIF/录屏、报告、session 回执。临时材料 7 天。
+`<证据根>/<卡号>/`：日志、截图、GIF/录屏、报告、session 回执。临时材料 7 天。
 
 给用户看的 HTML 一律按 QV 规则做成**自包含单文件**（图片/GIF 内嵌 `data:` URI），并上传成卡内附件；本机目录只放原始素材。
 
@@ -147,3 +148,11 @@ ffmpeg -ss 0 -t 5 -i clip.mp4 -vf "fps=15,split[frames][colors];[colors]paletteg
 ```
 
 用 `-ss` / `-t` 指定实际片段；需要裁掉无关区域时，在 `fps=15` 前加入 `crop=宽:高:X:Y,`，填入实际像素值。
+
+## 本机实际值（示例，不是规则）
+
+下面只是当前几台机器上的实际约定，换机器按实际改，不要当规则引用：
+
+- Windows A 机：临时目录 `E:/tmp/harken-<卡号>`，证据根 `D:/Harken-QA`（A 机亦可放 `D:/Harken-QA`）
+- Windows P18：临时目录 `D:/tmp/harken-<卡号>`，证据根 `D:/Harken-QA`
+- Mac（MacBook Pro）：工作区 `/Users/search/Projects`，卡目录 `harken-mac-<卡号>`，证据根 `/Users/search/Harken-QA`
