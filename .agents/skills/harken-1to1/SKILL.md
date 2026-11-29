@@ -22,7 +22,7 @@ description: Harken Search 一消一流程的人读版：一轮怎么选卡、�
 
 ## 本项目的固定参数
 
-- 卡目录：A 机 `E:/tmp/harken-<卡号>`，P18 `D:/tmp/harken-<卡号>`；基线一律 `origin/qa/current`
+- 卡目录：A 机 `E:/tmp/harken-<卡号>`，P18 `D:/tmp/harken-<卡号>`，Mac 线 `/Users/search/Projects/harken-mac-<卡号>`（分支 `mac/<卡号>`，只领 `MAC-` 开头的卡）；基线一律 `origin/qa/current`
 - 不在主目录改产品文件；合并和清理不在卡目录里做
 - 两台机器并行：开 session 前 fresh 回读 `activeSessions`，撞上 `409` 就换下一张，不抢不接管
 
@@ -36,6 +36,15 @@ ctest --test-dir build_debug -C Debug --output-on-failure
 
 - 行为测试目标多为 `EXCLUDE_FROM_ALL`，整套构建不会带上：先 `--target Test<名字>` 再 `-R <名字>`
 - 改界面或布局时这一步不能省
+
+Mac 线（arm64 Debug，在同一仓库执行）：
+
+```bash
+cmake -S . -B build_debug_arm64 -DCMAKE_BUILD_TYPE=Debug
+cmake --build build_debug_arm64 --target HarkenSearch -j
+ctest --test-dir build_debug_arm64 --output-on-failure
+```
+
 - **省 token**：构建/测试输出先重定向到 `D:/Harken-QA/<卡号>/<用途>-<时间>.log`，再用 `Select-String` 只取失败行和末尾汇总；不要整段贴回上下文，同一基线不重复全量构建
 
 ## 占卡命令的写法（踩过的坑）
@@ -64,6 +73,19 @@ C:/Users/<本机用户>/AppData/Local/<node路径>/node.exe <cuevi 仓库>/apps/
 - 收尾与归档交给 `harken-card-closeout`
 - 回复里同时给出报告或 GIF 的实际地址，见下节
 
+## 没真实做完就不许请验收
+
+用户原话（2026-11-29）：`1消1 未真实完成卡片任务，不要让我验收`。
+
+推 `awaiting_qa` 之前先过这道闸，四条都答“是”才请验收，少一条就留在开发中：
+
+1. 卡片已确认范围里的每一项都实现完了，没有“先这样、以后再补”的降级实现（换主题、改色值、只改文案都不算修好功能）。
+2. 每一项都在本轮实际包上跑过、留了证据，不是靠读代码或推断。
+3. 有关端、仓库和依赖都接到同一个源并逐项验过；只完成一端就只报进展。
+4. 证据四样齐（HTML 报告、截图、验收包 + SHA-256、动图或录屏），且卡内能直接打开。
+
+没齐就只回进展：写清做完了什么、缺口在哪、下一步是什么，并明确“未送验、不能验收”；预览版按上一节标注。不要用“先看看效果”“大体完成了”这类说法把半成品递成验收。
+
 ## 送验必须交 HTML 验收清单
 
 用户原话（2026-11-28）：`1消1结束后必须要给我html验收清单 加到skill中`。
@@ -83,17 +105,20 @@ C:/Users/<本机用户>/AppData/Local/<node路径>/node.exe <cuevi 仓库>/apps/
 
 用户原话（2026-11-28）：`之后1消1都要给我html地址或者Gif地址。` / `我要在 skill 里面就规定：要给我 HTML 或者 GIF 的实际地址，让我能一下就点开。`
 
-每轮 1消1 的汇报，以及任何送验或预览交付，回复正文里必须写本轮实际地址，不能只说「报告在证据目录里」：
+用户 2026-11-29 补强：**地址必须是任何设备都能打开的卡内附件，不是本机路径**——手机、另一台电脑都要能直接点开。
 
-- 有 HTML 报告就写报告文件的完整本地路径，例如 `D:/Harken-QA/<卡号>/<批次>/report/index.html`；送验轮的验收清单也走这一行，清单在报告里就写报告路径，单独文件就写清单路径。
-- 这一轮只有动图就写 GIF 的完整本地路径。
-- 两个都有就两个都写，单独成行，让人一眼能点开。
-- 只写本轮真实生成、当时能打开的文件；这一轮没有产出就明说没有报告或 GIF，不拿旧文件顶替。
+每轮 1消1 的汇报，以及任何送验或预览交付：
+
+- HTML 报告和 GIF/录屏都先传成卡内附件（`role=evidence`），回复里写**附件名**，需要时再附附件内容地址；不把 `D:/Harken-QA/…`、`E:/…`、`/Users/…` 这类本机路径当成唯一入口。
+- 本机路径只作为「同机复验补充」写在后面，并注明只对同一台电脑有效。
+- 只写本轮真实生成、当时能打开的附件；这一轮没有产出就明说没有报告或动图，不拿旧文件顶替。
 - 这条管的是回复正文；卡内 `verificationEvidence` 照常登记，两者不能互相替代。
 
 ## 证据
 
-`D:/Harken-QA/<卡号>/`：日志、截图、GIF/录屏、报告、session 回执。临时材料 7 天。
+Windows `D:/Harken-QA/<卡号>/`（A 机 `E:/tmp` 线同规则），Mac `/Users/search/Harken-QA/<卡号>/`：日志、截图、GIF/录屏、报告、session 回执。临时材料 7 天。
+
+给用户看的 HTML 一律按 QV 规则做成**自包含单文件**（图片/GIF 内嵌 `data:` URI），并上传成卡内附件；本机目录只放原始素材。
 
 送验前先核对以下四类证据，按适用范围写入卡片的 `commitsOrArtifacts` / `verificationEvidence`。用卡内可直接打开的附件或链接，不能只写本机盘符路径。
 
