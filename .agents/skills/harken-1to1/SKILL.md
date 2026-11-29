@@ -10,6 +10,7 @@ description: Harken Search 一消一的仓库层补充：本项目参数（Windo
 ## 1. 基础规则（读接口，不抄正文）
 
 - 每轮取当轮一消一规则：`GET /v1/workflow-rules/one-in-one-out`，或插件 `cuevi_workflow_rule`（它不回退插件缓存）。
+- 操作手法按插件技能 `cuevi-one-in-one-out`；本页只补 Harken 差异。
 - 本页与规则冲突时**规则赢**；本页只能在规则之上加更严的、这个仓库专属的要求。
 - 验收收尾走 `harken-card-closeout`；正式发布走 `harken-release`；建卡走 `harken-record`。
 
@@ -62,3 +63,9 @@ ctest --test-dir build_debug_arm64 --output-on-failure
 - Windows A 机：临时目录 `E:/tmp/harken-<卡号>`，证据根 `D:/Harken-QA`
 - Windows P18：临时目录 `D:/tmp/harken-<卡号>`，证据根 `D:/Harken-QA`
 - Mac（MacBook Pro）：工作区 `/Users/search/Projects`，卡目录 `harken-mac-<卡号>`，证据根 `/Users/search/Harken-QA`
+
+## 本仓库特殊设置
+
+这一节才是 Harken 与通用规则不同的地方；除此之外不要另写流程。
+
+- Windows/Mac 两条线的卡目录、构建命令、并行规则见本文第 2–4 节
