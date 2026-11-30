@@ -1,302 +1,2071 @@
 {
   "schema_version": 1,
   "entries": [
-    {"id": "Wf_NodeUnknownName", "type": "ui", "zh": "未知节点", "en": "Unknown Node", "ja": "不明なノード"},
-    {"id": "Wf_NodeSetFieldName", "type": "ui", "zh": "设置字段", "en": "Set Field", "ja": "フィールドを設定"},
-    {"id": "Wf_NodeCopyFieldName", "type": "ui", "zh": "复制字段", "en": "Copy Field", "ja": "フィールドをコピー"},
-    {"id": "Wf_NodeFindAndReplaceName", "type": "ui", "zh": "查找替换", "en": "Find and Replace", "ja": "検索と置換"},
-    {"id": "Wf_NodeFindAndReplaceWordName", "type": "ui", "zh": "查找替换单词", "en": "Find and Replace Word", "ja": "単語の検索と置換"},
-    {"id": "Wf_NodeChangeCaseName", "type": "ui", "zh": "大小写转换", "en": "Change Case", "ja": "大文字・小文字を変換"},
-    {"id": "Wf_NodeAddRemoveCharsName", "type": "ui", "zh": "添加或移除字符", "en": "Add/Remove Chars", "ja": "文字を追加・削除"},
-    {"id": "Wf_NodeAppendPrependFieldName", "type": "ui", "zh": "在字段前后追加", "en": "Append/Prepend Field", "ja": "フィールドの前後に追加"},
-    {"id": "Wf_NodeRemoveWordsName", "type": "ui", "zh": "移除单词", "en": "Remove Words", "ja": "単語を削除"},
-    {"id": "Wf_NodeRemoveOccurrencesName", "type": "ui", "zh": "移除匹配内容", "en": "Remove Occurrences", "ja": "一致する箇所を削除"},
-    {"id": "Wf_NodeRemoveMultipleSpacesName", "type": "ui", "zh": "移除多余空格", "en": "Remove Multiple Spaces", "ja": "余分な空白を削除"},
-    {"id": "Wf_NodeTakeFirstWordsName", "type": "ui", "zh": "保留开头的词", "en": "Take First Words", "ja": "先頭の単語を残す"},
-    {"id": "Wf_NodeTakeLastWordsName", "type": "ui", "zh": "保留末尾的词", "en": "Take Last Words", "ja": "末尾の単語を残す"},
-    {"id": "Wf_NodeSplitAndSortName", "type": "ui", "zh": "拆分排序", "en": "Split and Sort", "ja": "分割して並べ替え"},
-    {"id": "Wf_NodeSeparateItemsName", "type": "ui", "zh": "分隔项目", "en": "Separate Items", "ja": "項目を分離"},
-    {"id": "Wf_NodeSeparateLastItemsName", "type": "ui", "zh": "分隔末尾项目", "en": "Separate Last Items", "ja": "末尾の項目を分離"},
-    {"id": "Wf_NodeCopyFirstRecordName", "type": "ui", "zh": "复制第一条记录", "en": "Copy First Record", "ja": "最初のレコードをコピー"},
-    {"id": "Wf_NodeCopyFolderNameName", "type": "ui", "zh": "复制文件夹名", "en": "Copy Folder Name", "ja": "フォルダー名をコピー"},
-    {"id": "Wf_NodeFilePathExtractorName", "type": "ui", "zh": "提取文件路径信息", "en": "FilePath Extractor", "ja": "ファイルパスから抽出"},
-    {"id": "Wf_NodeFieldBuildName", "type": "ui", "zh": "组合字段", "en": "Field Build", "ja": "フィールドを結合"},
-    {"id": "Wf_NodeAutoSplitName", "type": "ui", "zh": "自动拆分", "en": "Auto Split", "ja": "自動分割"},
-    {"id": "Wf_NodeAssignCatsName", "type": "ui", "zh": "分配分类", "en": "Assign Categories", "ja": "カテゴリを割り当て"},
-    {"id": "Wf_NodeUCSBuildName", "type": "ui", "zh": "组合 UCS 分类", "en": "UCS Build", "ja": "UCS カテゴリを構成"},
-    {"id": "Wf_NodeSetRatingName", "type": "ui", "zh": "设置评分", "en": "Set Rating", "ja": "評価を設定"},
-    {"id": "Wf_NodeSetColourName", "type": "ui", "zh": "设置颜色标记", "en": "Set Colour", "ja": "色ラベルを設定"},
-    {"id": "Wf_NodeNumberName", "type": "ui", "zh": "自动编号", "en": "Number", "ja": "連番"},
-    {"id": "Wf_NodeDateName", "type": "ui", "zh": "日期", "en": "Date", "ja": "日付"},
-    {"id": "Wf_NodeSetUniqueIDName", "type": "ui", "zh": "设置唯一标识", "en": "Set Unique ID", "ja": "一意の ID を設定"},
-    {"id": "Wf_NodeProcessIfName", "type": "ui", "zh": "条件处理", "en": "Process If", "ja": "条件付き処理"},
-    {"id": "Wf_NodeCommentName", "type": "ui", "zh": "注释", "en": "Comment", "ja": "コメント"},
-    {"id": "Wf_NodeCodeExecuteName", "type": "ui", "zh": "执行代码", "en": "Code Execute", "ja": "コードを実行"},
-    {"id": "Wf_NodeFindAndPlaceName", "type": "ui", "zh": "查找并放置", "en": "Find and Place", "ja": "検索して配置"},
-    {"id": "Wf_NodePublisherCheckName", "type": "ui", "zh": "检查发行方", "en": "Publisher Check", "ja": "発行元を確認"},
-    {"id": "Wf_NodeSetFieldHelp", "type": "ui", "zh": "将字段设为固定值。", "en": "Set a field to a fixed value.", "ja": "フィールドを固定値に設定します。"},
-    {"id": "Wf_NodeCopyFieldHelp", "type": "ui", "zh": "将一个字段的值复制、追加或前置到另一个字段。", "en": "Copy, append, or prepend one field to another.", "ja": "フィールドの値を別のフィールドにコピーするか、先頭または末尾に追加します。"},
-    {"id": "Wf_NodeFindAndReplaceHelp", "type": "ui", "zh": "查找并替换文本，支持正则表达式。", "en": "Find and replace text (supports regular expressions).", "ja": "テキストを検索して置換します。正規表現に対応しています。"},
-    {"id": "Wf_NodeChangeCaseHelp", "type": "ui", "zh": "将文本改为大写、小写或标题式大小写。", "en": "Change text to uppercase, lowercase, or title case.", "ja": "大文字、小文字、またはタイトルケースに変換します。"},
-    {"id": "Wf_NodeRemoveMultipleSpacesHelp", "type": "ui", "zh": "移除字段中的多余空格。", "en": "Remove extra spaces from a field.", "ja": "フィールド内の余分な空白を削除します。"},
-    {"id": "Wf_NodeTakeFirstWordsHelp", "type": "ui", "zh": "只保留开头的 N 个词。", "en": "Keep only the first N words.", "ja": "先頭から N 個の単語だけを残します。"},
-    {"id": "Wf_NodeTakeLastWordsHelp", "type": "ui", "zh": "只保留末尾的 N 个词。", "en": "Keep only the last N words.", "ja": "末尾から N 個の単語だけを残します。"},
-    {"id": "Wf_NodeCopyFolderNameHelp", "type": "ui", "zh": "将文件夹名复制到指定字段。", "en": "Copy the folder name to a field.", "ja": "フォルダー名をフィールドにコピーします。"},
-    {"id": "Wf_NodeNumberHelp", "type": "ui", "zh": "添加连续编号。", "en": "Add sequential numbers.", "ja": "連番を追加します。"},
-    {"id": "Wf_NodeProcessIfHelp", "type": "ui", "zh": "只在满足条件时执行。", "en": "Execute only if the condition is met.", "ja": "条件を満たす場合にのみ実行します。"},
-    {"id": "Wf_NodeCommentHelp", "type": "ui", "zh": "添加注释，不执行操作。", "en": "Add a comment without running an action.", "ja": "コメントを追加します。処理は実行されません。"},
-    {"id": "Task_BackfillCovers", "type": "ui", "zh": "补全封面", "en": "Backfilling covers", "ja": "カバーを補完"},
-    {"id": "Task_BackfillWaveforms", "type": "ui", "zh": "补全波形", "en": "Backfilling waveforms", "ja": "波形を補完"},
-    {"id": "Task_BackfillMetadata", "type": "ui", "zh": "补全音频信息", "en": "Backfilling metadata", "ja": "メタデータを補完"},
-    {"id": "Task_BackfillRunningFmt", "type": "ui", "zh": "正在处理 %d 项", "en": "Processing %d item(s)", "ja": "%d 件を処理中"},
-    {"id": "Task_BackfillQueuedFmt", "type": "ui", "zh": "排队 %d 项", "en": "Queued: %d item(s)", "ja": "%d 件を待機中"},
-    {"id": "Task_WwiseFailedFmt", "type": "ui", "zh": "%d 条失败", "en": "%d failed", "ja": "%d 件失敗"},
-    {"id": "Task_WwiseTransferringFmt", "type": "ui", "zh": "传输中 %d / %d", "en": "Transferring %d / %d", "ja": "転送中 %d / %d"},
-    {"id": "Task_WwiseImport", "type": "ui", "zh": "Wwise 导入", "en": "Importing to Wwise", "ja": "Wwise へインポート"},
-    {"id": "Task_ExportChannelFmt", "type": "ui", "zh": "%d 个通道", "en": "%d channel(s)", "ja": "%d チャンネル"},
-    {"id": "Task_ExportAudio", "type": "ui", "zh": "导出音频", "en": "Exporting audio", "ja": "音声をエクスポート"},
-
-    {"id": "Task_Done", "type": "ui", "zh": "已完成", "en": "Done", "ja": "完了"},
-    {"id": "Task_BackfillAssets", "type": "ui", "zh": "补全波形与封面", "en": "Backfill waveforms & covers", "ja": "波形とカバーを補完"},
-    {"id": "Task_DownloadUpdate", "type": "ui", "zh": "下载更新", "en": "Downloading update", "ja": "アップデートをダウンロード"},
-    {"id": "DiagnosticOverlay_Title", "type": "ui", "zh": "性能监视器", "en": "Performance Monitor", "ja": "パフォーマンスモニター"},
-    {"id": "DiagnosticOverlay_Performance", "type": "ui", "zh": "性能", "en": "Performance", "ja": "性能"},
-    {"id": "DiagnosticOverlay_FpsLabel", "type": "ui", "zh": "帧率", "en": "FPS", "ja": "FPS"},
-    {"id": "DiagnosticOverlay_CpuLabel", "type": "ui", "zh": "处理器", "en": "CPU", "ja": "CPU"},
-    {"id": "DiagnosticOverlay_Logs", "type": "ui", "zh": "日志", "en": "Logs", "ja": "ログ"},
-    {"id": "DiagnosticOverlay_ExportMinute", "type": "ui", "zh": "导出近 1 分钟", "en": "Export Last Minute", "ja": "直近 1 分間を出力"},
-    {"id": "DiagnosticOverlay_ExportHint", "type": "ui", "zh": "将最近一分钟的诊断记录打包为本地压缩包，不上传。", "en": "Save the last minute of diagnostics as a local ZIP. Nothing is uploaded.", "ja": "直近 1 分間の診断をローカル ZIP に保存します。アップロードは行いません。"},
-    {"id": "DiagnosticOverlay_ExportWriting", "type": "ui", "zh": "正在打包…", "en": "Packing…", "ja": "作成中…"},
-    {"id": "DiagnosticOverlay_ExportBusy", "type": "ui", "zh": "日志正忙，请重试", "en": "Logs busy. Try again.", "ja": "ログ処理中です。再試行してください。"},
-    {"id": "DiagnosticOverlay_ExportFailed", "type": "ui", "zh": "无法保存压缩包，请重试", "en": "Can't save ZIP. Try again.", "ja": "ZIP を保存できません。再試行してください。"},
-    {"id": "DiagnosticOverlay_ExportEmpty", "type": "ui", "zh": "已保存压缩包（无日志）", "en": "ZIP saved (no logs)", "ja": "ZIP を保存しました（ログなし）"},
-    {"id": "DiagnosticOverlay_ExportSaved", "type": "ui", "zh": "压缩包已保存", "en": "ZIP saved", "ja": "ZIP を保存しました"},
-    {"id": "DiagnosticOverlay_FrameTime", "type": "ui", "zh": "帧时间 (ms)", "en": "Frame time (ms)", "ja": "フレーム時間 (ms)"},
-    {"id": "DiagnosticOverlay_FrameStatsFmt", "type": "ui", "zh": "平均 %s · 峰值 %s", "en": "Avg %s · Peak %s", "ja": "平均 %s · 最大 %s"},
-    {"id": "DiagnosticOverlay_ChartTenSecondsAgo", "type": "ui", "zh": "10 秒前", "en": "10 s ago", "ja": "10 秒前"},
-    {"id": "DiagnosticOverlay_ChartNow", "type": "ui", "zh": "现在", "en": "Now", "ja": "現在"},
-    {"id": "DiagnosticOverlay_Memory", "type": "ui", "zh": "内存", "en": "Memory", "ja": "メモリ"},
-    {"id": "DiagnosticOverlay_Cache", "type": "ui", "zh": "缓存", "en": "Cache", "ja": "キャッシュ"},
-    {"id": "DiagnosticOverlay_UsedLimit", "type": "ui", "zh": "用量 / 上限", "en": "Used / Limit", "ja": "使用量 / 上限"},
-    {"id": "DiagnosticOverlay_Waveform", "type": "ui", "zh": "波形", "en": "Waveform", "ja": "波形"},
-    {"id": "DiagnosticOverlay_Cover", "type": "ui", "zh": "封面", "en": "Cover", "ja": "カバー"},
-    {"id": "DiagnosticOverlay_Metadata", "type": "ui", "zh": "元数据", "en": "Metadata", "ja": "メタデータ"},
-    {"id": "DiagnosticOverlay_Total", "type": "ui", "zh": "合计", "en": "Total", "ja": "合計"},
-    {"id": "DiagnosticOverlay_Time", "type": "ui", "zh": "时间", "en": "Time", "ja": "時刻"},
-    {"id": "DiagnosticOverlay_Category", "type": "ui", "zh": "分类", "en": "Category", "ja": "分類"},
-    {"id": "DiagnosticOverlay_Event", "type": "ui", "zh": "事件", "en": "Event", "ja": "イベント"},
-    {"id": "DiagnosticOverlay_Empty", "type": "ui", "zh": "暂无日志", "en": "No log entries", "ja": "ログはありません"},
-    {"id": "AvatarCropHelp", "type": "ui", "zh": "拖动图片调整位置，滚轮或滑杆缩放", "en": "Drag to position. Scroll or use the slider to zoom.", "ja": "画像をドラッグして移動。ホイールかスライダーで拡大。"},
-    {"id": "AvatarCropZoom", "type": "ui", "zh": "缩放", "en": "Zoom", "ja": "拡大"},
-    {"id": "AvatarCropReset", "type": "ui", "zh": "重置", "en": "Reset", "ja": "リセット"},
-    {"id": "AvatarCropPreview", "type": "ui", "zh": "头像预览", "en": "Avatar preview", "ja": "プレビュー"},
-    {"id": "AvatarCropSaveFailed", "type": "ui", "zh": "保存失败，裁剪已保留，请检查头像目录后重试。", "en": "Save failed. Your crop is kept; check the avatar folder and retry.", "ja": "保存できません。切り抜きは保持されています。保存先を確認してください。"},
-    {"id":"SetUX_OutputRestoreFailed","type":"ui","zh":"未能恢复原输出设备，请重新选择。修改仍保留。","en":"Could not restore the previous output device. Select a device again; your changes are kept.","ja":"元の出力デバイスを復元できません。選択し直してください。変更は保持されています。"},
-    {"id":"SetUX_Theme","type":"ui","zh":"界面主题","en":"Interface theme","ja":"画面テーマ"},
-    {"id":"SetUX_ThemeDownloadLink","type":"ui","zh":"下载主题","en":"Download themes","ja":"テーマをダウンロード"},
-    {"id":"SetUX_Day","type":"ui","zh":"白天主题 · 08:00–16:00","en":"Day theme · 08:00–16:00","ja":"昼のテーマ · 08:00–16:00"},
-    {"id":"SetUX_Night","type":"ui","zh":"黑夜主题 · 16:00–08:00","en":"Night theme · 16:00–08:00","ja":"夜のテーマ · 16:00–08:00"},
-    {"id":"SetUX_SilenceThreshold","type":"ui","zh":"静音判断阈值","en":"Silence threshold","ja":"無音のしきい値"},
-    {"id":"SetUX_SearchMode","type":"ui","zh":"搜索触发方式","en":"Start searching","ja":"検索を実行するタイミング"},
-    {"id":"SetUX_IdleMinutes","type":"ui","zh":"空闲多久后开始","en":"Idle delay","ja":"待機時間"},
-    {"id":"SetUX_Confirm","type":"ui","zh":"显示操作确认","en":"Show confirmation dialogs","ja":"操作確認を表示"},
-    {"id":"SetUX_Hotkey","type":"ui","zh":"唤出窗口快捷键","en":"Show-window shortcut","ja":"ウィンドウを表示するショートカット"},
-    {"id":"SetUX_Shortcuts","type":"ui","zh":"编辑键盘快捷键","en":"Edit keyboard shortcuts","ja":"キーボードショートカットを編集"},
-    {"id":"SetUX_Avatar","type":"ui","zh":"更换头像","en":"Change avatar","ja":"アバターを変更"},
-    {"id":"SetUX_Common","type":"ui","zh":"常用设置","en":"Common","ja":"よく使う設定"},
-    {"id":"SetUX_Appearance","type":"ui","zh":"外观与显示","en":"Appearance","ja":"外観と表示"},
-    {"id":"SetUX_AudioPlayback","type":"ui","zh":"音频与播放","en":"Audio & playback","ja":"オーディオと再生"},
-    {"id":"SetUX_DawIntegration","type":"ui","zh":"DAW 集成","en":"DAW integration","ja":"DAW 連携"},
-    {"id":"DawPrefs_Reaper","type":"ui","zh":"REAPER","en":"REAPER","ja":"REAPER"},
-    {"id":"DawPrefs_ProTools","type":"ui","zh":"Pro Tools","en":"Pro Tools","ja":"Pro Tools"},
-    {"id":"DawPrefs_Cubase","type":"ui","zh":"Cubase","en":"Cubase","ja":"Cubase"},
-    {"id":"DawPrefs_Nuendo","type":"ui","zh":"Nuendo","en":"Nuendo","ja":"Nuendo"},
-    {"id":"DawPrefs_EnableSend","type":"ui","zh":"启用发送","en":"Enable sending","ja":"送信を有効にする"},
-    {"id":"DawPrefs_Component","type":"ui","zh":"REAPER 发送组件","en":"REAPER send component","ja":"REAPER 送信コンポーネント"},
-    {"id":"DawPrefs_Consent","type":"ui","zh":"允许安装发送组件","en":"Allow component installation","ja":"コンポーネントのインストールを許可"},
-    {"id":"DawPrefs_InstallSelected","type":"ui","zh":"安装所选","en":"Install selected","ja":"選択項目をインストール"},
-    {"id":"DawPrefs_CloseReaperToInstall","type":"ui","zh":"请关闭 REAPER 后再安装。","en":"Close REAPER before installing.","ja":"REAPER を終了してからインストールしてください。"},
-    {"id":"DawPrefs_Configure","type":"ui","zh":"配置","en":"Configure","ja":"設定"},
-    {"id":"DawPrefs_PathConfigured","type":"ui","zh":"REAPER 路径已配置","en":"REAPER path is configured","ja":"REAPER のパスは設定済みです"},
-    {"id":"DawPrefs_PathConfigurable","type":"ui","zh":"可配置 REAPER 路径","en":"REAPER path can be configured","ja":"REAPER のパスを設定できます"},
-    {"id":"DawPrefs_ManualPath","type":"ui","zh":"手动输入路径","en":"Enter path manually","ja":"パスを手動で入力"},
-    {"id":"DawPrefs_ReaperPath","type":"ui","zh":"REAPER 路径","en":"REAPER path","ja":"REAPER のパス"},
-    {"id":"DawPrefs_ReaperSend","type":"ui","zh":"REAPER 启用发送","en":"REAPER enable sending","ja":"REAPER の送信設定"},
-    {"id":"DawPrefs_ReaperDiagnostics","type":"ui","zh":"REAPER 诊断","en":"REAPER diagnostics","ja":"REAPER の診断"},
-    {"id":"DawPrefs_CopyDiagnostic","type":"ui","zh":"复制诊断","en":"Copy diagnostics","ja":"診断をコピー"},
-    {"id":"DawPrefs_ExecutablePath","type":"ui","zh":"程序路径","en":"Executable path","ja":"実行ファイルのパス"},
-    {"id":"DawPrefs_PathInputHint","type":"ui","zh":"输入或粘贴路径","en":"Type or paste path","ja":"パスを入力または貼り付け"},
-    {"id":"DawPrefs_Browse","type":"ui","zh":"浏览…","en":"Browse…","ja":"参照…"},
-    {"id":"DawPrefs_Clear","type":"ui","zh":"清除","en":"Clear","ja":"クリア"},
-    {"id":"DawPrefs_UseDetectedPath","type":"ui","zh":"使用检测路径","en":"Use detected path","ja":"検出したパスを使用"},
-    {"id":"DawPrefs_ExistingComponent","type":"ui","zh":"已有组件文件，未覆盖。","en":"A component file already exists. It was not replaced.","ja":"既存のファイルは上書きされませんでした。"},
-    {"id":"DawPrefs_Notice","type":"ui","zh":"检测到 REAPER，尚未安装发送组件。","en":"REAPER was found, but its send component is not installed.","ja":"REAPER が見つかりました。送信コンポーネントは未インストールです。"},
-    {"id":"DawPrefs_NoticeAcknowledge","type":"ui","zh":"知道了","en":"Got it","ja":"了解"},
-    {"id":"DawPrefs_GoToSettings","type":"ui","zh":"去设置","en":"Go to settings","ja":"設定を開く"},
-    {"id":"DawPrefs_InstallUnavailable","type":"ui","zh":"当前系统不支持安装发送组件。","en":"This system does not support installing the send component.","ja":"この環境では送信コンポーネントをインストールできません。"},
-    {"id":"DawPrefs_NotFound","type":"ui","zh":"未检测到 REAPER。请选择安装路径。","en":"REAPER was not found. Select its installation path.","ja":"REAPER が見つかりません。インストール先を選択してください。"},
-    {"id":"DawPrefs_TooManyTargets","type":"ui","zh":"DAW 目标已满。请先从原 DAW 设置中移除不需要的目标。","en":"The DAW list is full. Remove a target in the DAW panel settings first.","ja":"DAW の登録上限に達しました。DAW パネルの設定で不要な項目を削除してください。"},
-    {"id":"DawPrefs_InstallError","type":"ui","zh":"未能完成组件安装，请重新检测。","en":"Component installation could not finish. Recheck the status.","ja":"インストールが完了しませんでした。状態を再確認してください。"},
-    {"id":"SetUX_TransportEffectVisibility","type":"ui","zh":"播放栏效果显示","en":"Playback bar effects","ja":"再生バーのエフェクト表示"},
-    {"id":"SetUX_TransportEffectHint","type":"ui","zh":"应用后，隐藏的效果立即旁通；重新显示会恢复之前的状态和参数。","en":"Hidden effects are bypassed when applied. Showing them again restores their previous state and settings.","ja":"適用後、非表示のエフェクトはバイパスされます。再表示すると以前の状態と設定が戻ります。"},
-    {"id":"SetUX_TransportMono","type":"ui","zh":"立体声／单声道","en":"Stereo / mono","ja":"ステレオ／モノラル"},
-    {"id":"SetUX_TransportReverse","type":"ui","zh":"反转","en":"Reverse","ja":"逆再生"},
-    {"id":"SetUX_TransportPan","type":"ui","zh":"Pan","en":"Pan","ja":"パン"},
-    {"id":"SetUX_TransportSoundstage","type":"ui","zh":"声场（含低频单声道）","en":"Soundstage (with BM)","ja":"音場（BM を含む）"},
-    {"id":"SetUX_TransportEQ","type":"ui","zh":"EQ","en":"EQ","ja":"EQ"},
-    {"id":"SetUX_SearchThesaurus","type":"ui","zh":"搜索与词库","en":"Search & thesaurus","ja":"検索と辞書"},
-    {"id":"SetUX_LibraryScanning","type":"ui","zh":"素材库与扫描","en":"Library & scanning","ja":"ライブラリとスキャン"},
-    {"id":"SetUX_ControlsShortcuts","type":"ui","zh":"操作与快捷键","en":"Controls & shortcuts","ja":"操作とショートカット"},
-    {"id":"SetUX_ProfileExport","type":"ui","zh":"个人与导出","en":"Profile & export","ja":"プロフィールと出力"},
-    {"id":"SetUX_BackupRestore","type":"ui","zh":"备份与恢复","en":"Backup & restore","ja":"バックアップと復元"},
-    {"id":"SetUX_DiagnosticsLogs","type":"ui","zh":"诊断与日志","en":"Diagnostics & logs","ja":"診断とログ"},
-    {"id":"SetUX_OutputDevicesChangedChooseADeviceAgain","type":"ui","zh":"输出设备已变化，请重新选择。","en":"Output devices changed. Choose a device again.","ja":"出力デバイスが変更されました。選択し直してください。"},
-    {"id":"SetUX_CouldNotSwitchOutputDeviceYourChangesAreKept","type":"ui","zh":"无法切换输出设备，修改已保留。","en":"Could not switch output device. Your changes are kept.","ja":"出力デバイスを切り替えられません。変更は保持されています。"},
-    {"id":"SetUX_SaveFailedChangesAreKeptCheckTheSettingsFolderAndRetry","type":"ui","zh":"保存失败，修改仍保留；请检查设置目录是否可写后重试。","en":"Save failed. Changes are kept; check the settings folder and retry.","ja":"保存できません。変更は保持されています。設定フォルダーを確認して再試行してください。"},
-    {"id":"SetUX_SaveFailedAndSomePaletteFilesCouldNotBeRestoredCheckTheSettingsFolder","type":"ui","zh":"保存失败，日夜主题文件未能全部恢复。请检查设置目录后重试。","en":"Save failed and some palette files could not be restored. Check the settings folder.","ja":"保存に失敗し、一部のテーマファイルを復元できませんでした。設定フォルダーを確認してください。"},
-    {"id":"SetUX_SearchSettingsCtrlK","type":"ui","zh":"搜索设置…  Ctrl+K","en":"Search settings…  Ctrl+K","ja":"設定を検索…  Ctrl+K"},
-    {"id":"SetUX_SEARCHRESULTS","type":"ui","zh":"搜索结果","en":"SEARCH RESULTS","ja":"検索結果"},
-    {"id":"SetUX_NoSettingsFoundTryVolumeFontOrShortcut","type":"ui","zh":"没有找到设置，试试“音量”“字体”或“快捷键”。","en":"No settings found. Try volume, font, or shortcut.","ja":"設定が見つかりません。音量、フォント、ショートカットなどを検索してください。"},
-    {"id":"SetUX_PREFERENCES","type":"ui","zh":"偏好设置","en":"PREFERENCES","ja":"環境設定"},
-    {"id":"SetUX_Listening","type":"ui","zh":"试听","en":"Listening","ja":"試聴"},
-    {"id":"SetUX_Interface","type":"ui","zh":"界面","en":"Interface","ja":"画面"},
-    {"id":"SetUX_YourWorkflow","type":"ui","zh":"使用习惯","en":"Your workflow","ja":"使い方"},
-    {"id":"SetUX_WaveformSpectrumMeters","type":"ui","zh":"波形、频谱与计量","en":"Waveform, spectrum & meters","ja":"波形・スペクトル・メーター"},
-    {"id":"SetUX_DisplayDetails","type":"ui","zh":"显示细节","en":"Display details","ja":"表示の詳細"},
-    {"id":"SetUX_AdvancedAudio","type":"ui","zh":"高级音频设置","en":"Advanced audio","ja":"オーディオの詳細"},
-    {"id":"SetUX_ChannelsMonitoring","type":"ui","zh":"声道与监听","en":"Channels & monitoring","ja":"チャンネルとモニター"},
-    {"id":"SetUX_CustomPerformance","type":"ui","zh":"自定义性能","en":"Custom performance","ja":"カスタム性能"},
-    {"id":"SetUX_DragSystemIntegration","type":"ui","zh":"拖拽与系统集成","en":"Drag & system integration","ja":"ドラッグとシステム統合"},
-    {"id":"SetUX_DChangesPending","type":"ui","zh":"%d 项更改尚未应用","en":"%d changes pending","ja":"未適用の変更：%d"},
-    {"id":"SetUX_NoPendingChanges","type":"ui","zh":"没有待应用的更改","en":"No pending changes","ja":"未適用の変更はありません"},
-    {"id":"SetUX_Revert","type":"ui","zh":"撤销修改","en":"Revert","ja":"元に戻す"},
-    {"id":"SetUX_Apply","type":"ui","zh":"应用更改","en":"Apply","ja":"適用"},
-    {"id":"SetUX_UnappliedChanges","type":"ui","zh":"还有未应用的更改","en":"Unapplied changes","ja":"未適用の変更があります"},
-    {"id":"SetUX_ApplyOrDiscardYourChangesBeforeClosing","type":"ui","zh":"关闭前，选择应用或放弃这些修改。","en":"Apply or discard your changes before closing.","ja":"閉じる前に変更を適用するか破棄してください。"},
-    {"id":"SetUX_ThisToolSavesSeparatelyApplyOrDiscardTheCurrentChangesFirst","type":"ui","zh":"这个入口有独立的保存方式。先处理当前设置修改，再继续。","en":"This tool saves separately. Apply or discard the current changes first.","ja":"このツールは別に保存します。先に現在の変更を処理してください。"},
-    {"id":"SetUX_KeepEditing","type":"ui","zh":"继续修改","en":"Keep editing","ja":"編集を続ける"},
-    {"id":"SetUX_DiscardClose","type":"ui","zh":"放弃并关闭","en":"Discard & close","ja":"破棄して閉じる"},
-    {"id":"SetUX_DiscardContinue","type":"ui","zh":"放弃并继续","en":"Discard & continue","ja":"破棄して続ける"},
-    {"id":"SetUX_ApplyClose","type":"ui","zh":"应用并关闭","en":"Apply & close","ja":"適用して閉じる"},
-    {"id":"SetUX_ApplyContinue","type":"ui","zh":"应用并继续","en":"Apply & continue","ja":"適用して続ける"},
-    {"id":"SetUX_UsedWhenScheduleIsOff","type":"ui","zh":"日夜模式关闭后使用","en":"Used when schedule is off","ja":"自動切替がオフのとき使用"},
-    {"id":"SetUX_ImportTheme","type":"ui","zh":"导入主题","en":"Import Theme","ja":"テーマをインポート"},
-    {"id":"SetUX_ThemeImported","type":"ui","zh":"主题已导入","en":"Theme imported","ja":"テーマをインポートしました"},
-    {"id":"SetUX_ThemeImportWriteFailed","type":"ui","zh":"导入失败：无法保存主题","en":"Import failed: could not save theme","ja":"インポート失敗：テーマを保存できませんでした"},
-    {"id":"SetUX_ThemeImportRollbackFailed","type":"ui","zh":"导入失败：部分主题文件未能恢复，请检查设置目录。","en":"Import failed: some theme files could not be restored. Check the settings folder.","ja":"インポート失敗：一部のテーマファイルを復元できませんでした。設定フォルダーを確認してください。"},
-    {"id":"SetUX_AfterRestart","type":"ui","zh":"重启后生效","en":"After restart","ja":"再起動後に適用"},
-    {"id":"SetUX_EditThesaurus","type":"ui","zh":"编辑词库…","en":"Edit thesaurus…","ja":"辞書を編集…"},
-    {"id":"SetUX_D0Auto","type":"ui","zh":"%d（0 = 自动）","en":"%d (0 = auto)","ja":"%d（0 = 自動）"},
-    {"id":"SetUX_DMin","type":"ui","zh":"%d 分钟","en":"%d min","ja":"%d 分"},
-    {"id":"SetUX_MaintenanceTools","type":"ui","zh":"打开维护工具…","en":"Maintenance tools…","ja":"メンテナンスツール…"},
-    {"id":"SetUX_EditShortcuts","type":"ui","zh":"编辑快捷键…","en":"Edit shortcuts…","ja":"ショートカットを編集…"},
-    {"id":"SetUX_EditAvatar","type":"ui","zh":"编辑头像…","en":"Edit avatar…","ja":"アバターを編集…"},
-    {"id":"SetUX_LogTools","type":"ui","zh":"打开日志工具…","en":"Log tools…","ja":"ログツール…"},
-    {"id":"SetUX_EditAvatarAction","type":"ui","zh":"编辑头像","en":"Edit avatar","ja":"アバターの編集"},
-    {"id":"SetUX_ActionsHereSaveSeparately","type":"ui","zh":"这里的操作有独立的保存方式。","en":"Actions here save separately.","ja":"ここでの操作は個別に保存されます。"},
-    {"id":"SetUX_DeveloperTools","type":"ui","zh":"开发工具","en":"Developer tools","ja":"開発ツール"},
-    {"id":"SetUX_ResetPreferencesToDefaultsWhileKeepingTheInterfaceLanguageLibrariesAndAudioFilesAreKeptApplyTheChangesAfterwards","type":"ui","zh":"将所有偏好设置恢复为默认值，保留界面语言。素材库和音频文件不会删除。重置后仍需点击“应用更改”。","en":"Reset preferences to defaults while keeping the interface language. Libraries and audio files are kept. Apply the changes afterwards.","ja":"表示言語を保持して設定を初期化します。ライブラリと音声ファイルは削除されません。最後に適用してください。"},
-    {"id":"SetUX_DefaultsAreStagedCloseThisWindowThenApplyToSave","type":"ui","zh":"默认值已暂存。关闭此窗口后，点击“应用更改”保存。","en":"Defaults are staged. Close this window, then Apply to save.","ja":"初期値を準備しました。この画面を閉じ、適用して保存してください。"},
-    {"id":"SetUX_ExportFailedCheckTheDestinationFolder","type":"ui","zh":"导出失败，请检查目标目录是否可写。","en":"Export failed. Check the destination folder.","ja":"出力できません。保存先フォルダーを確認してください。"},
-    {"id":"SetUX_ImportReplacesYourSavedConfigurationExportABackupFirst","type":"ui","zh":"导入将替换当前保存的配置。建议先导出一份备份。","en":"Import replaces your saved configuration. Export a backup first.","ja":"読み込むと保存済みの設定を置き換えます。先にバックアップしてください。"},
-    {"id":"SetUX_NotAReadableSettingsFile","type":"ui","zh":"无法读取有效的设置文件。","en":"Not a readable settings file.","ja":"有効な設定ファイルを読み込めません。"},
-    {"id":"SetUX_ImportFailedCheckTheSettingsFolder","type":"ui","zh":"导入失败，请检查设置目录。","en":"Import failed. Check the settings folder.","ja":"読み込みに失敗しました。設定フォルダーを確認してください。"},
-    {"id":"ScanUi_SpeedFmt","type":"ui","zh":"速度 %.1f 文件/秒","en":"Speed %.1f files/s","ja":"速度 %.1f ファイル/秒"},
-    {"id":"ScanUi_SpeedPending","type":"ui","zh":"速度 —","en":"Speed —","ja":"速度 —"},
-    {"id":"ScanUi_NoNewProgress","type":"ui","zh":"速度 — · 暂无新增进度","en":"Speed — · No new progress","ja":"速度 — · 進捗更新なし"},
-    {"id":"ScanUi_ProcessedFmt","type":"ui","zh":"已处理 %d 个文件","en":"Processed %d files","ja":"処理済み %d ファイル"},
-    {"id":"ScanUi_CleanupTitle","type":"ui","zh":"清理失效记录","en":"Clean missing records","ja":"無効な記録を整理"},
-    {"id":"ScanUi_CleanupRemovedFmt","type":"ui","zh":"已清理 %d 条失效记录","en":"Removed %d missing records","ja":"無効な記録 %d 件を削除"},
-    {"id":"ScanUi_CleanupStopped","type":"ui","zh":"清理已停止","en":"Cleanup stopped","ja":"整理を停止しました"},
-    {"id":"ScanUi_BusyTitle","type":"ui","zh":"扫描进行中","en":"Scan in progress","ja":"スキャン中"},
-    {"id":"ScanUi_BusyFmt","type":"ui","zh":"%d 个文件夹未加入，扫描结束后再拖入。","en":"%d folders were not added. Drop them after this scan finishes.","ja":"%d フォルダーは追加されませんでした。スキャン終了後に再度ドロップしてください。"},
-    {"id":"ScanUi_DroppedFmt","type":"ui","zh":"已加入 %d 个音效","en":"Added %d sounds","ja":"音声 %d 件を追加"},
-    {"id":"ScanUi_AlreadyImportedFmt","type":"ui","zh":"已在库中 %d 个音效","en":"Already in library: %d sounds","ja":"登録済みの音声 %d 件"},
-    {"id":"ScanUi_DropFailedFmt","type":"ui","zh":"%d 个音效未加入，请重试。","en":"%d sounds were not added. Try again.","ja":"音声 %d 件を追加できませんでした。再試行してください。"},
-    {"id":"ScanUi_SimilarTitle","type":"ui","zh":"相似音效分析","en":"Similarity analysis","ja":"類似音声の解析"},
-    {"id":"ScanUi_Analyzing","type":"ui","zh":"正在分析","en":"Analyzing","ja":"解析中"},
-    {"id":"ScanUi_ImportComplete","type":"ui","zh":"入库已完成","en":"Import complete","ja":"取り込み完了"},
-    {"id":"ScanUi_StopAnalysis","type":"ui","zh":"停止分析","en":"Stop analysis","ja":"解析を停止"},
-    {"id":"ScanUi_StoppingAnalysis","type":"ui","zh":"正在停止…","en":"Stopping…","ja":"停止中…"},
-    {"id":"ScanUi_AnalysisStopped","type":"ui","zh":"相似分析已停止","en":"Similarity analysis stopped","ja":"類似解析を停止しました"},
-    {"id":"ScanUi_AnalysisComplete","type":"ui","zh":"相似分析完成","en":"Similarity analysis complete","ja":"類似解析が完了しました"},
-    {"id":"ScanUi_AnalyzedFmt","type":"ui","zh":"已完成 %d 个音效","en":"Completed %d sounds","ja":"音声 %d 件の解析を完了"},
-    {"id":"ScanUi_AnalysisSuccessFmt","type":"ui","zh":"成功 %d 个音效","en":"Succeeded: %d sounds","ja":"成功した音声 %d 件"},
-    {"id":"ScanUi_ViewProgress","type":"ui","zh":"查看进度","en":"View progress","ja":"進捗を表示"},
-    {"id":"ScanUi_ViewResult","type":"ui","zh":"查看结果","en":"View results","ja":"結果を表示"},
-    {"id":"Task_RemovePath","type":"ui","zh":"移除路径","en":"Remove path","ja":"パスを削除"},
-    {"id":"Task_RemoveRunning","type":"ui","zh":"正在移除库记录…","en":"Removing library records…","ja":"ライブラリから削除中…"},
-    {"id":"Task_RemoveDoneFmt","type":"ui","zh":"已移除 %d 条记录","en":"Removed %d records","ja":"%d 件のレコードを削除"},
-    {"id":"Task_RemoveEmptyRoot","type":"ui","zh":"已移除扫描路径","en":"Scan path removed","ja":"スキャンパスを削除しました"},
-    {"id":"Task_RemoveNoMatch","type":"ui","zh":"没有匹配项","en":"No matches","ja":"一致する項目がありません"},
-    {"id":"Task_RemoveBusy","type":"ui","zh":"正在移除路径，请完成后再切换库。","en":"Wait for path removal before switching libraries.","ja":"パスの削除が終わってからライブラリを切り替えてください。"},
-    {"id":"Task_RemoveLibraryChanged","type":"ui","zh":"库已切换，请在当前库重新确认。","en":"Library changed. Confirm again in the current library.","ja":"ライブラリが変わりました。現在のライブラリで再確認してください。"},
-    {"id":"Task_Stopped","type":"ui","zh":"已停止","en":"Stopped","ja":"停止しました"},
-    {"id":"Task_MetadataBatch","type":"ui","zh":"批量改元数据","en":"Updating metadata","ja":"メタデータを一括更新"},
-    {"id":"Task_MetadataAppliedFmt","type":"ui","zh":"已更新 %d 条","en":"Updated %d","ja":"%d 件を更新"},
-    {"id":"Task_MetadataPreparingFmt","type":"ui","zh":"校验中 %d / %d","en":"Checking %d / %d","ja":"確認中 %d / %d"},
-    {"id":"Task_MetadataCancelRequested","type":"ui","zh":"正在取消","en":"Cancelling","ja":"キャンセル中"},
-    {"id":"Task_MetadataCancelled","type":"ui","zh":"已取消，未改动","en":"Cancelled, nothing changed","ja":"キャンセルしました（変更なし）"},
-    {"id":"Task_MetadataBusy","type":"ui","zh":"另一批元数据还在写入，等它结束再试","en":"Another metadata update is still running. Wait for it to finish.","ja":"別のメタデータ更新が実行中です。終わってから再試行してください。"},
-    {"id":"Task_MetadataStop","type":"ui","zh":"停止这批写入","en":"Stop this update","ja":"この更新を停止"},
-    {"id":"Task_Failed","type":"ui","zh":"未完成","en":"Failed","ja":"完了できませんでした"},
-    {"id":"Task_Dismiss","type":"ui","zh":"收起","en":"Dismiss","ja":"閉じる"},
-    {"id":"ScanUi_Title","type":"ui","zh":"扫描入库","en":"Scan library","ja":"ライブラリに取り込む"},
-    {"id":"ScanUi_AdvancedOptions","type":"ui","zh":"高级选项","en":"Advanced options","ja":"詳細設定"},
-    {"id":"ScanUi_AutoThreads","type":"ui","zh":"自动分配线程","en":"Automatic threads","ja":"スレッド数を自動設定"},
-    {"id":"ScanUi_CurrentFolderOnly","type":"ui","zh":"仅当前文件夹","en":"Current folder only","ja":"現在のフォルダーのみ"},
-    {"id":"ScanUi_CustomThreads","type":"ui","zh":"自定义线程","en":"Custom threads","ja":"スレッド数を指定"},
-    {"id":"ScanUi_RemoveInvalid","type":"ui","zh":"移除库中的失效记录","en":"Remove missing library records","ja":"ライブラリの無効な記録を削除"},
-    {"id":"ScanUi_RemoveReminder","type":"ui","zh":"将移除失效记录，不删除原文件。","en":"Removes missing records, not source files.","ja":"無効な記録のみ削除します。元ファイルは削除しません。"},
-    {"id":"ScanUi_SimilarEnabled","type":"ui","zh":"已开启扫描后相似分析","en":"Post-scan similarity analysis enabled","ja":"スキャン後の類似解析が有効"},
-    {"id":"Set_SimilarityConcurrency","type":"ui","zh":"相似分析并发数","en":"Similarity analysis concurrency","ja":"類似解析の同時実行数"},
-    {"id":"SetUX_SimilarityConcurrencyHint","type":"ui","zh":"1–16，下次分析生效","en":"1–16, applied on the next run","ja":"1〜16、次回の解析から適用"},
-    {"id":"ScanUi_Counting","type":"ui","zh":"正在统计文件","en":"Counting files","ja":"ファイルを集計中"},
-    {"id":"ScanUi_FoundAudioFmt","type":"ui","zh":"已找到 %d 个音频","en":"Found %d audio files","ja":"音声ファイル %d 件を検出"},
-    {"id":"ScanUi_Ingesting","type":"ui","zh":"正在入库","en":"Importing","ja":"取り込み中"},
-    {"id":"ScanUi_Waveforms","type":"ui","zh":"正在生成波形","en":"Preparing waveforms","ja":"波形を生成中"},
-    {"id":"ScanUi_Finalizing","type":"ui","zh":"正在整理封面与列表","en":"Finalizing covers and results","ja":"カバーと一覧を整理中"},
-    {"id":"ScanUi_Saving","type":"ui","zh":"正在保存…","en":"Saving…","ja":"保存中…"},
-    {"id":"ScanUi_Revoking","type":"ui","zh":"正在撤销…","en":"Reverting…","ja":"取り消し中…"},
-    {"id":"ScanUi_CancelKeepingCommitted","type":"ui","zh":"正在停止扫描，已入库内容会保留…","en":"Stopping scan; imported items will be kept…","ja":"スキャン停止中。取り込み済みデータは保持されます…"},
-    {"id":"ScanUi_CancelKeepCommittedAction","type":"ui","zh":"取消扫描，保留已入库内容","en":"Cancel scan; keep imported items","ja":"スキャンを停止し、取り込み済みデータを保持"},
-    {"id":"ScanUi_CancelKeepCommittedReminder","type":"ui","zh":"只停止尚未入库的内容；已经入库的数据会保留。","en":"Only unprocessed items stop; imported data stays in the library.","ja":"未処理の項目のみ停止し、登録済みデータはライブラリに残ります。"},
-    {"id":"ScanUi_Statistics","type":"ui","zh":"统计明细","en":"Statistics","ja":"集計の詳細"},
-    {"id":"ScanUi_RevokeScan","type":"ui","zh":"撤销本次入库","en":"Revert this import","ja":"今回の取り込みを取り消す"},
-    {"id":"ScanUi_RevokeReminder","type":"ui","zh":"撤销数据库改动，原文件不动。","en":"Reverts library changes; source files stay unchanged.","ja":"ライブラリの変更を取り消します。元ファイルは変更しません。"},
-    {"id":"ScanUi_ContinueScan","type":"ui","zh":"继续扫描","en":"Continue scanning","ja":"スキャンを続ける"},
-    {"id":"ScanUi_Rescan","type":"ui","zh":"再次扫描","en":"Scan again","ja":"再スキャン"},
-    {"id":"ScanUi_ResultTitle","type":"ui","zh":"扫描结果","en":"Scan results","ja":"スキャン結果"},
-    {"id":"ScanUi_CompletedTitle","type":"ui","zh":"扫描完成","en":"Scan complete","ja":"スキャン完了"},
-    {"id":"ScanUi_PausedTitle","type":"ui","zh":"扫描已暂停","en":"Scan paused","ja":"スキャンを一時停止"},
-    {"id":"ScanUi_CancelledTitle","type":"ui","zh":"扫描已取消","en":"Scan cancelled","ja":"スキャンをキャンセル"},
-    {"id":"ScanUi_RetainedFmt","type":"ui","zh":"已保留 %d 个音效","en":"Kept %d sounds","ja":"音声 %d 件を保持"},
-    {"id":"ScanUi_ImportedFmt","type":"ui","zh":"已入库 %d 个音效","en":"Imported %d sounds","ja":"音声 %d 件を取り込み済み"},
-    {"id":"ScanUi_UnprocessedFmt","type":"ui","zh":"未处理  %d","en":"Unprocessed  %d","ja":"未処理  %d"},
-    {"id":"ScanUi_SkippedFmt","type":"ui","zh":"跳过  %d","en":"Skipped  %d","ja":"スキップ  %d"},
-    {"id":"ScanUi_AddedFmt","type":"ui","zh":"新增  %d","en":"Added  %d","ja":"追加  %d"},
-    {"id":"ScanUi_UpdatedFmt","type":"ui","zh":"更新  %d","en":"Updated  %d","ja":"更新  %d"},
-    {"id":"ScanUi_RemovedFmt","type":"ui","zh":"移除  %d","en":"Removed  %d","ja":"削除  %d"},
-    {"id":"ScanUi_Revoked","type":"ui","zh":"本次入库已撤销","en":"This import was reverted","ja":"今回の取り込みを取り消しました"},
-    {"id":"ScanUi_Empty","type":"ui","zh":"未找到可入库音频","en":"No audio files found","ja":"取り込める音声がありません"},
-    {"id":"ScanUi_NetworkTitle","type":"ui","zh":"目录无法访问","en":"Folder unavailable","ja":"フォルダーにアクセスできません"},
-    {"id":"ScanUi_NetworkAction","type":"ui","zh":"请检查网络与权限。","en":"Check your connection and permissions.","ja":"ネットワークとアクセス権を確認してください。"},
-    {"id":"ScanUi_ChooseAgain","type":"ui","zh":"重新选择文件夹","en":"Choose another folder","ja":"フォルダーを選び直す"},
-    {"id":"ScanUi_FailedPath","type":"ui","zh":"路径不可访问","en":"Path unavailable","ja":"パスにアクセスできません"},
-    {"id":"ScanUi_FailedRead","type":"ui","zh":"无法读取或已损坏","en":"Unreadable or damaged","ja":"読み込み不能・破損"},
-    {"id":"ScanUi_FailedEmpty","type":"ui","zh":"无可用音频","en":"No usable audio","ja":"有効な音声がありません"},
-    {"id":"ScanUi_FailedSave","type":"ui","zh":"保存失败","en":"Save failed","ja":"保存失敗"},
-    {"id":"ScanUi_FailedOther","type":"ui","zh":"其他错误","en":"Other errors","ja":"その他のエラー"},
-    {"id":"ScanUi_FailuresTitleFmt","type":"ui","zh":"失败文件（%d）","en":"Failed files (%d)","ja":"失敗したファイル（%d）"},
-    {"id":"ScanUi_GroupedFailureCountFmt","type":"ui","zh":"这一原因影响 %d 个文件；没有逐文件明细。","en":"This reason affects %d files; individual file details are unavailable.","ja":"この原因は %d ファイルに影響しています。ファイルごとの詳細はありません。"},
-    {"id":"ScanUi_ViewFailures","type":"ui","zh":"查看失败文件","en":"View failed files","ja":"失敗したファイルを表示"},
-    {"id":"ScanUi_ReturnResult","type":"ui","zh":"返回结果","en":"Back to results","ja":"結果に戻る"},
-    {"id":"ScanUi_ScanStopped","type":"ui","zh":"扫描已停止","en":"Scan stopped","ja":"スキャンを停止しました"},
-    {"id":"ScanUi_RollbackFailed","type":"ui","zh":"部分记录未撤销","en":"Some records were not reverted","ja":"一部の記録を取り消せませんでした"},
-    {"id":"ScanUi_SaveUnavailable","type":"ui","zh":"数据库暂时无法写入。","en":"The library could not be written.","ja":"ライブラリに書き込めませんでした。"},
-    {"id":"ScanUi_FolderCountFmt","type":"ui","zh":"%s 等 %d 个文件夹","en":"%s and %d folders in total","ja":"%s ほか、合計 %d フォルダー"},
-    {"id":"ScanUi_Unsupported","type":"ui","zh":"格式不支持","en":"Unsupported format","ja":"未対応の形式"},
-    {"id":"ScanUi_MappedDriveHelp","type":"ui","zh":"映射盘不可见？","en":"Mapped drive missing?","ja":"ネットワークドライブが見えませんか？"},
+    {
+      "id": "Wf_NodeUnknownName",
+      "type": "ui",
+      "zh": "未知节点",
+      "en": "Unknown Node",
+      "ja": "不明なノード"
+    },
+    {
+      "id": "Wf_NodeSetFieldName",
+      "type": "ui",
+      "zh": "设置字段",
+      "en": "Set Field",
+      "ja": "フィールドを設定"
+    },
+    {
+      "id": "Wf_NodeCopyFieldName",
+      "type": "ui",
+      "zh": "复制字段",
+      "en": "Copy Field",
+      "ja": "フィールドをコピー"
+    },
+    {
+      "id": "Wf_NodeFindAndReplaceName",
+      "type": "ui",
+      "zh": "查找替换",
+      "en": "Find and Replace",
+      "ja": "検索と置換"
+    },
+    {
+      "id": "Wf_NodeFindAndReplaceWordName",
+      "type": "ui",
+      "zh": "查找替换单词",
+      "en": "Find and Replace Word",
+      "ja": "単語の検索と置換"
+    },
+    {
+      "id": "Wf_NodeChangeCaseName",
+      "type": "ui",
+      "zh": "大小写转换",
+      "en": "Change Case",
+      "ja": "大文字・小文字を変換"
+    },
+    {
+      "id": "Wf_NodeAddRemoveCharsName",
+      "type": "ui",
+      "zh": "添加或移除字符",
+      "en": "Add/Remove Chars",
+      "ja": "文字を追加・削除"
+    },
+    {
+      "id": "Wf_NodeAppendPrependFieldName",
+      "type": "ui",
+      "zh": "在字段前后追加",
+      "en": "Append/Prepend Field",
+      "ja": "フィールドの前後に追加"
+    },
+    {
+      "id": "Wf_NodeRemoveWordsName",
+      "type": "ui",
+      "zh": "移除单词",
+      "en": "Remove Words",
+      "ja": "単語を削除"
+    },
+    {
+      "id": "Wf_NodeRemoveOccurrencesName",
+      "type": "ui",
+      "zh": "移除匹配内容",
+      "en": "Remove Occurrences",
+      "ja": "一致する箇所を削除"
+    },
+    {
+      "id": "Wf_NodeRemoveMultipleSpacesName",
+      "type": "ui",
+      "zh": "移除多余空格",
+      "en": "Remove Multiple Spaces",
+      "ja": "余分な空白を削除"
+    },
+    {
+      "id": "Wf_NodeTakeFirstWordsName",
+      "type": "ui",
+      "zh": "保留开头的词",
+      "en": "Take First Words",
+      "ja": "先頭の単語を残す"
+    },
+    {
+      "id": "Wf_NodeTakeLastWordsName",
+      "type": "ui",
+      "zh": "保留末尾的词",
+      "en": "Take Last Words",
+      "ja": "末尾の単語を残す"
+    },
+    {
+      "id": "Wf_NodeSplitAndSortName",
+      "type": "ui",
+      "zh": "拆分排序",
+      "en": "Split and Sort",
+      "ja": "分割して並べ替え"
+    },
+    {
+      "id": "Wf_NodeSeparateItemsName",
+      "type": "ui",
+      "zh": "分隔项目",
+      "en": "Separate Items",
+      "ja": "項目を分離"
+    },
+    {
+      "id": "Wf_NodeSeparateLastItemsName",
+      "type": "ui",
+      "zh": "分隔末尾项目",
+      "en": "Separate Last Items",
+      "ja": "末尾の項目を分離"
+    },
+    {
+      "id": "Wf_NodeCopyFirstRecordName",
+      "type": "ui",
+      "zh": "复制第一条记录",
+      "en": "Copy First Record",
+      "ja": "最初のレコードをコピー"
+    },
+    {
+      "id": "Wf_NodeCopyFolderNameName",
+      "type": "ui",
+      "zh": "复制文件夹名",
+      "en": "Copy Folder Name",
+      "ja": "フォルダー名をコピー"
+    },
+    {
+      "id": "Wf_NodeFilePathExtractorName",
+      "type": "ui",
+      "zh": "提取文件路径信息",
+      "en": "FilePath Extractor",
+      "ja": "ファイルパスから抽出"
+    },
+    {
+      "id": "Wf_NodeFieldBuildName",
+      "type": "ui",
+      "zh": "组合字段",
+      "en": "Field Build",
+      "ja": "フィールドを結合"
+    },
+    {
+      "id": "Wf_NodeAutoSplitName",
+      "type": "ui",
+      "zh": "自动拆分",
+      "en": "Auto Split",
+      "ja": "自動分割"
+    },
+    {
+      "id": "Wf_NodeAssignCatsName",
+      "type": "ui",
+      "zh": "分配分类",
+      "en": "Assign Categories",
+      "ja": "カテゴリを割り当て"
+    },
+    {
+      "id": "Wf_NodeUCSBuildName",
+      "type": "ui",
+      "zh": "组合 UCS 分类",
+      "en": "UCS Build",
+      "ja": "UCS カテゴリを構成"
+    },
+    {
+      "id": "Wf_NodeSetRatingName",
+      "type": "ui",
+      "zh": "设置评分",
+      "en": "Set Rating",
+      "ja": "評価を設定"
+    },
+    {
+      "id": "Wf_NodeSetColourName",
+      "type": "ui",
+      "zh": "设置颜色标记",
+      "en": "Set Colour",
+      "ja": "色ラベルを設定"
+    },
+    {
+      "id": "Wf_NodeNumberName",
+      "type": "ui",
+      "zh": "自动编号",
+      "en": "Number",
+      "ja": "連番"
+    },
+    {
+      "id": "Wf_NodeDateName",
+      "type": "ui",
+      "zh": "日期",
+      "en": "Date",
+      "ja": "日付"
+    },
+    {
+      "id": "Wf_NodeSetUniqueIDName",
+      "type": "ui",
+      "zh": "设置唯一标识",
+      "en": "Set Unique ID",
+      "ja": "一意の ID を設定"
+    },
+    {
+      "id": "Wf_NodeProcessIfName",
+      "type": "ui",
+      "zh": "条件处理",
+      "en": "Process If",
+      "ja": "条件付き処理"
+    },
+    {
+      "id": "Wf_NodeCommentName",
+      "type": "ui",
+      "zh": "注释",
+      "en": "Comment",
+      "ja": "コメント"
+    },
+    {
+      "id": "Wf_NodeCodeExecuteName",
+      "type": "ui",
+      "zh": "执行代码",
+      "en": "Code Execute",
+      "ja": "コードを実行"
+    },
+    {
+      "id": "Wf_NodeFindAndPlaceName",
+      "type": "ui",
+      "zh": "查找并放置",
+      "en": "Find and Place",
+      "ja": "検索して配置"
+    },
+    {
+      "id": "Wf_NodePublisherCheckName",
+      "type": "ui",
+      "zh": "检查发行方",
+      "en": "Publisher Check",
+      "ja": "発行元を確認"
+    },
+    {
+      "id": "Wf_NodeSetFieldHelp",
+      "type": "ui",
+      "zh": "将字段设为固定值。",
+      "en": "Set a field to a fixed value.",
+      "ja": "フィールドを固定値に設定します。"
+    },
+    {
+      "id": "Wf_NodeCopyFieldHelp",
+      "type": "ui",
+      "zh": "将一个字段的值复制、追加或前置到另一个字段。",
+      "en": "Copy, append, or prepend one field to another.",
+      "ja": "フィールドの値を別のフィールドにコピーするか、先頭または末尾に追加します。"
+    },
+    {
+      "id": "Wf_NodeFindAndReplaceHelp",
+      "type": "ui",
+      "zh": "查找并替换文本，支持正则表达式。",
+      "en": "Find and replace text (supports regular expressions).",
+      "ja": "テキストを検索して置換します。正規表現に対応しています。"
+    },
+    {
+      "id": "Wf_NodeChangeCaseHelp",
+      "type": "ui",
+      "zh": "将文本改为大写、小写或标题式大小写。",
+      "en": "Change text to uppercase, lowercase, or title case.",
+      "ja": "大文字、小文字、またはタイトルケースに変換します。"
+    },
+    {
+      "id": "Wf_NodeRemoveMultipleSpacesHelp",
+      "type": "ui",
+      "zh": "移除字段中的多余空格。",
+      "en": "Remove extra spaces from a field.",
+      "ja": "フィールド内の余分な空白を削除します。"
+    },
+    {
+      "id": "Wf_NodeTakeFirstWordsHelp",
+      "type": "ui",
+      "zh": "只保留开头的 N 个词。",
+      "en": "Keep only the first N words.",
+      "ja": "先頭から N 個の単語だけを残します。"
+    },
+    {
+      "id": "Wf_NodeTakeLastWordsHelp",
+      "type": "ui",
+      "zh": "只保留末尾的 N 个词。",
+      "en": "Keep only the last N words.",
+      "ja": "末尾から N 個の単語だけを残します。"
+    },
+    {
+      "id": "Wf_NodeCopyFolderNameHelp",
+      "type": "ui",
+      "zh": "将文件夹名复制到指定字段。",
+      "en": "Copy the folder name to a field.",
+      "ja": "フォルダー名をフィールドにコピーします。"
+    },
+    {
+      "id": "Wf_NodeNumberHelp",
+      "type": "ui",
+      "zh": "添加连续编号。",
+      "en": "Add sequential numbers.",
+      "ja": "連番を追加します。"
+    },
+    {
+      "id": "Wf_NodeProcessIfHelp",
+      "type": "ui",
+      "zh": "只在满足条件时执行。",
+      "en": "Execute only if the condition is met.",
+      "ja": "条件を満たす場合にのみ実行します。"
+    },
+    {
+      "id": "Wf_NodeCommentHelp",
+      "type": "ui",
+      "zh": "添加注释，不执行操作。",
+      "en": "Add a comment without running an action.",
+      "ja": "コメントを追加します。処理は実行されません。"
+    },
+    {
+      "id": "Task_BackfillCovers",
+      "type": "ui",
+      "zh": "补全封面",
+      "en": "Backfilling covers",
+      "ja": "カバーを補完"
+    },
+    {
+      "id": "Task_BackfillWaveforms",
+      "type": "ui",
+      "zh": "补全波形",
+      "en": "Backfilling waveforms",
+      "ja": "波形を補完"
+    },
+    {
+      "id": "Task_BackfillMetadata",
+      "type": "ui",
+      "zh": "补全音频信息",
+      "en": "Backfilling metadata",
+      "ja": "メタデータを補完"
+    },
+    {
+      "id": "Task_BackfillRunningFmt",
+      "type": "ui",
+      "zh": "正在处理 %d 项",
+      "en": "Processing %d item(s)",
+      "ja": "%d 件を処理中"
+    },
+    {
+      "id": "Task_BackfillQueuedFmt",
+      "type": "ui",
+      "zh": "排队 %d 项",
+      "en": "Queued: %d item(s)",
+      "ja": "%d 件を待機中"
+    },
+    {
+      "id": "Task_WwiseFailedFmt",
+      "type": "ui",
+      "zh": "%d 条失败",
+      "en": "%d failed",
+      "ja": "%d 件失敗"
+    },
+    {
+      "id": "Task_WwiseTransferringFmt",
+      "type": "ui",
+      "zh": "传输中 %d / %d",
+      "en": "Transferring %d / %d",
+      "ja": "転送中 %d / %d"
+    },
+    {
+      "id": "Task_WwiseImport",
+      "type": "ui",
+      "zh": "Wwise 导入",
+      "en": "Importing to Wwise",
+      "ja": "Wwise へインポート"
+    },
+    {
+      "id": "Task_ExportChannelFmt",
+      "type": "ui",
+      "zh": "%d 个通道",
+      "en": "%d channel(s)",
+      "ja": "%d チャンネル"
+    },
+    {
+      "id": "Task_ExportAudio",
+      "type": "ui",
+      "zh": "导出音频",
+      "en": "Exporting audio",
+      "ja": "音声をエクスポート"
+    },
+    {
+      "id": "Task_Done",
+      "type": "ui",
+      "zh": "已完成",
+      "en": "Done",
+      "ja": "完了"
+    },
+    {
+      "id": "Task_BackfillAssets",
+      "type": "ui",
+      "zh": "补全波形与封面",
+      "en": "Backfill waveforms & covers",
+      "ja": "波形とカバーを補完"
+    },
+    {
+      "id": "Task_DownloadUpdate",
+      "type": "ui",
+      "zh": "下载更新",
+      "en": "Downloading update",
+      "ja": "アップデートをダウンロード"
+    },
+    {
+      "id": "DiagnosticOverlay_Title",
+      "type": "ui",
+      "zh": "性能监视器",
+      "en": "Performance Monitor",
+      "ja": "パフォーマンスモニター"
+    },
+    {
+      "id": "DiagnosticOverlay_Performance",
+      "type": "ui",
+      "zh": "性能",
+      "en": "Performance",
+      "ja": "性能"
+    },
+    {
+      "id": "DiagnosticOverlay_FpsLabel",
+      "type": "ui",
+      "zh": "帧率",
+      "en": "FPS",
+      "ja": "FPS"
+    },
+    {
+      "id": "DiagnosticOverlay_CpuLabel",
+      "type": "ui",
+      "zh": "处理器",
+      "en": "CPU",
+      "ja": "CPU"
+    },
+    {
+      "id": "DiagnosticOverlay_Logs",
+      "type": "ui",
+      "zh": "日志",
+      "en": "Logs",
+      "ja": "ログ"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportMinute",
+      "type": "ui",
+      "zh": "导出近 1 分钟",
+      "en": "Export Last Minute",
+      "ja": "直近 1 分間を出力"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportHint",
+      "type": "ui",
+      "zh": "将最近一分钟的诊断记录打包为本地压缩包，不上传。",
+      "en": "Save the last minute of diagnostics as a local ZIP. Nothing is uploaded.",
+      "ja": "直近 1 分間の診断をローカル ZIP に保存します。アップロードは行いません。"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportWriting",
+      "type": "ui",
+      "zh": "正在打包…",
+      "en": "Packing…",
+      "ja": "作成中…"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportBusy",
+      "type": "ui",
+      "zh": "日志正忙，请重试",
+      "en": "Logs busy. Try again.",
+      "ja": "ログ処理中です。再試行してください。"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportFailed",
+      "type": "ui",
+      "zh": "无法保存压缩包，请重试",
+      "en": "Can't save ZIP. Try again.",
+      "ja": "ZIP を保存できません。再試行してください。"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportEmpty",
+      "type": "ui",
+      "zh": "已保存压缩包（无日志）",
+      "en": "ZIP saved (no logs)",
+      "ja": "ZIP を保存しました（ログなし）"
+    },
+    {
+      "id": "DiagnosticOverlay_ExportSaved",
+      "type": "ui",
+      "zh": "压缩包已保存",
+      "en": "ZIP saved",
+      "ja": "ZIP を保存しました"
+    },
+    {
+      "id": "DiagnosticOverlay_FrameTime",
+      "type": "ui",
+      "zh": "帧时间 (ms)",
+      "en": "Frame time (ms)",
+      "ja": "フレーム時間 (ms)"
+    },
+    {
+      "id": "DiagnosticOverlay_FrameStatsFmt",
+      "type": "ui",
+      "zh": "平均 %s · 峰值 %s",
+      "en": "Avg %s · Peak %s",
+      "ja": "平均 %s · 最大 %s"
+    },
+    {
+      "id": "DiagnosticOverlay_ChartTenSecondsAgo",
+      "type": "ui",
+      "zh": "10 秒前",
+      "en": "10 s ago",
+      "ja": "10 秒前"
+    },
+    {
+      "id": "DiagnosticOverlay_ChartNow",
+      "type": "ui",
+      "zh": "现在",
+      "en": "Now",
+      "ja": "現在"
+    },
+    {
+      "id": "DiagnosticOverlay_Memory",
+      "type": "ui",
+      "zh": "内存",
+      "en": "Memory",
+      "ja": "メモリ"
+    },
+    {
+      "id": "DiagnosticOverlay_Cache",
+      "type": "ui",
+      "zh": "缓存",
+      "en": "Cache",
+      "ja": "キャッシュ"
+    },
+    {
+      "id": "DiagnosticOverlay_UsedLimit",
+      "type": "ui",
+      "zh": "用量 / 上限",
+      "en": "Used / Limit",
+      "ja": "使用量 / 上限"
+    },
+    {
+      "id": "DiagnosticOverlay_Waveform",
+      "type": "ui",
+      "zh": "波形",
+      "en": "Waveform",
+      "ja": "波形"
+    },
+    {
+      "id": "DiagnosticOverlay_Cover",
+      "type": "ui",
+      "zh": "封面",
+      "en": "Cover",
+      "ja": "カバー"
+    },
+    {
+      "id": "DiagnosticOverlay_Metadata",
+      "type": "ui",
+      "zh": "元数据",
+      "en": "Metadata",
+      "ja": "メタデータ"
+    },
+    {
+      "id": "DiagnosticOverlay_Total",
+      "type": "ui",
+      "zh": "合计",
+      "en": "Total",
+      "ja": "合計"
+    },
+    {
+      "id": "DiagnosticOverlay_Time",
+      "type": "ui",
+      "zh": "时间",
+      "en": "Time",
+      "ja": "時刻"
+    },
+    {
+      "id": "DiagnosticOverlay_Category",
+      "type": "ui",
+      "zh": "分类",
+      "en": "Category",
+      "ja": "分類"
+    },
+    {
+      "id": "DiagnosticOverlay_Event",
+      "type": "ui",
+      "zh": "事件",
+      "en": "Event",
+      "ja": "イベント"
+    },
+    {
+      "id": "DiagnosticOverlay_Empty",
+      "type": "ui",
+      "zh": "暂无日志",
+      "en": "No log entries",
+      "ja": "ログはありません"
+    },
+    {
+      "id": "AvatarCropHelp",
+      "type": "ui",
+      "zh": "拖动图片调整位置，滚轮或滑杆缩放",
+      "en": "Drag to position. Scroll or use the slider to zoom.",
+      "ja": "画像をドラッグして移動。ホイールかスライダーで拡大。"
+    },
+    {
+      "id": "AvatarCropZoom",
+      "type": "ui",
+      "zh": "缩放",
+      "en": "Zoom",
+      "ja": "拡大"
+    },
+    {
+      "id": "AvatarCropReset",
+      "type": "ui",
+      "zh": "重置",
+      "en": "Reset",
+      "ja": "リセット"
+    },
+    {
+      "id": "AvatarCropPreview",
+      "type": "ui",
+      "zh": "头像预览",
+      "en": "Avatar preview",
+      "ja": "プレビュー"
+    },
+    {
+      "id": "AvatarCropSaveFailed",
+      "type": "ui",
+      "zh": "保存失败，裁剪已保留，请检查头像目录后重试。",
+      "en": "Save failed. Your crop is kept; check the avatar folder and retry.",
+      "ja": "保存できません。切り抜きは保持されています。保存先を確認してください。"
+    },
+    {
+      "id": "SetUX_OutputRestoreFailed",
+      "type": "ui",
+      "zh": "未能恢复原输出设备，请重新选择。修改仍保留。",
+      "en": "Could not restore the previous output device. Select a device again; your changes are kept.",
+      "ja": "元の出力デバイスを復元できません。選択し直してください。変更は保持されています。"
+    },
+    {
+      "id": "SetUX_Theme",
+      "type": "ui",
+      "zh": "界面主题",
+      "en": "Interface theme",
+      "ja": "画面テーマ"
+    },
+    {
+      "id": "SetUX_ThemeDownloadLink",
+      "type": "ui",
+      "zh": "下载主题",
+      "en": "Download themes",
+      "ja": "テーマをダウンロード"
+    },
+    {
+      "id": "SetUX_Day",
+      "type": "ui",
+      "zh": "白天主题 · 08:00–16:00",
+      "en": "Day theme · 08:00–16:00",
+      "ja": "昼のテーマ · 08:00–16:00"
+    },
+    {
+      "id": "SetUX_Night",
+      "type": "ui",
+      "zh": "黑夜主题 · 16:00–08:00",
+      "en": "Night theme · 16:00–08:00",
+      "ja": "夜のテーマ · 16:00–08:00"
+    },
+    {
+      "id": "SetUX_SilenceThreshold",
+      "type": "ui",
+      "zh": "静音判断阈值",
+      "en": "Silence threshold",
+      "ja": "無音のしきい値"
+    },
+    {
+      "id": "SetUX_SearchMode",
+      "type": "ui",
+      "zh": "搜索触发方式",
+      "en": "Start searching",
+      "ja": "検索を実行するタイミング"
+    },
+    {
+      "id": "SetUX_IdleMinutes",
+      "type": "ui",
+      "zh": "空闲多久后开始",
+      "en": "Idle delay",
+      "ja": "待機時間"
+    },
+    {
+      "id": "SetUX_Confirm",
+      "type": "ui",
+      "zh": "显示操作确认",
+      "en": "Show confirmation dialogs",
+      "ja": "操作確認を表示"
+    },
+    {
+      "id": "SetUX_Hotkey",
+      "type": "ui",
+      "zh": "唤出窗口快捷键",
+      "en": "Show-window shortcut",
+      "ja": "ウィンドウを表示するショートカット"
+    },
+    {
+      "id": "SetUX_Shortcuts",
+      "type": "ui",
+      "zh": "编辑键盘快捷键",
+      "en": "Edit keyboard shortcuts",
+      "ja": "キーボードショートカットを編集"
+    },
+    {
+      "id": "SetUX_Avatar",
+      "type": "ui",
+      "zh": "更换头像",
+      "en": "Change avatar",
+      "ja": "アバターを変更"
+    },
+    {
+      "id": "SetUX_Common",
+      "type": "ui",
+      "zh": "常用设置",
+      "en": "Common",
+      "ja": "よく使う設定"
+    },
+    {
+      "id": "SetUX_Appearance",
+      "type": "ui",
+      "zh": "外观与显示",
+      "en": "Appearance",
+      "ja": "外観と表示"
+    },
+    {
+      "id": "SetUX_AudioPlayback",
+      "type": "ui",
+      "zh": "音频与播放",
+      "en": "Audio & playback",
+      "ja": "オーディオと再生"
+    },
+    {
+      "id": "SetUX_DawIntegration",
+      "type": "ui",
+      "zh": "DAW 集成",
+      "en": "DAW integration",
+      "ja": "DAW 連携"
+    },
+    {
+      "id": "DawPrefs_Reaper",
+      "type": "ui",
+      "zh": "REAPER",
+      "en": "REAPER",
+      "ja": "REAPER"
+    },
+    {
+      "id": "DawPrefs_ProTools",
+      "type": "ui",
+      "zh": "Pro Tools",
+      "en": "Pro Tools",
+      "ja": "Pro Tools"
+    },
+    {
+      "id": "DawPrefs_Cubase",
+      "type": "ui",
+      "zh": "Cubase",
+      "en": "Cubase",
+      "ja": "Cubase"
+    },
+    {
+      "id": "DawPrefs_Nuendo",
+      "type": "ui",
+      "zh": "Nuendo",
+      "en": "Nuendo",
+      "ja": "Nuendo"
+    },
+    {
+      "id": "DawPrefs_EnableSend",
+      "type": "ui",
+      "zh": "启用发送",
+      "en": "Enable sending",
+      "ja": "送信を有効にする"
+    },
+    {
+      "id": "DawPrefs_Component",
+      "type": "ui",
+      "zh": "REAPER 发送组件",
+      "en": "REAPER send component",
+      "ja": "REAPER 送信コンポーネント"
+    },
+    {
+      "id": "DawPrefs_Consent",
+      "type": "ui",
+      "zh": "允许安装发送组件",
+      "en": "Allow component installation",
+      "ja": "コンポーネントのインストールを許可"
+    },
+    {
+      "id": "DawPrefs_InstallSelected",
+      "type": "ui",
+      "zh": "安装所选",
+      "en": "Install selected",
+      "ja": "選択項目をインストール"
+    },
+    {
+      "id": "DawPrefs_CloseReaperToInstall",
+      "type": "ui",
+      "zh": "请关闭 REAPER 后再安装。",
+      "en": "Close REAPER before installing.",
+      "ja": "REAPER を終了してからインストールしてください。"
+    },
+    {
+      "id": "DawPrefs_Configure",
+      "type": "ui",
+      "zh": "配置",
+      "en": "Configure",
+      "ja": "設定"
+    },
+    {
+      "id": "DawPrefs_PathConfigured",
+      "type": "ui",
+      "zh": "REAPER 路径已配置",
+      "en": "REAPER path is configured",
+      "ja": "REAPER のパスは設定済みです"
+    },
+    {
+      "id": "DawPrefs_PathConfigurable",
+      "type": "ui",
+      "zh": "可配置 REAPER 路径",
+      "en": "REAPER path can be configured",
+      "ja": "REAPER のパスを設定できます"
+    },
+    {
+      "id": "DawPrefs_ManualPath",
+      "type": "ui",
+      "zh": "手动输入路径",
+      "en": "Enter path manually",
+      "ja": "パスを手動で入力"
+    },
+    {
+      "id": "DawPrefs_ReaperPath",
+      "type": "ui",
+      "zh": "REAPER 路径",
+      "en": "REAPER path",
+      "ja": "REAPER のパス"
+    },
+    {
+      "id": "DawPrefs_ReaperSend",
+      "type": "ui",
+      "zh": "REAPER 启用发送",
+      "en": "REAPER enable sending",
+      "ja": "REAPER の送信設定"
+    },
+    {
+      "id": "DawPrefs_ReaperDiagnostics",
+      "type": "ui",
+      "zh": "REAPER 诊断",
+      "en": "REAPER diagnostics",
+      "ja": "REAPER の診断"
+    },
+    {
+      "id": "DawPrefs_CopyDiagnostic",
+      "type": "ui",
+      "zh": "复制诊断",
+      "en": "Copy diagnostics",
+      "ja": "診断をコピー"
+    },
+    {
+      "id": "DawPrefs_ExecutablePath",
+      "type": "ui",
+      "zh": "程序路径",
+      "en": "Executable path",
+      "ja": "実行ファイルのパス"
+    },
+    {
+      "id": "DawPrefs_PathInputHint",
+      "type": "ui",
+      "zh": "输入或粘贴路径",
+      "en": "Type or paste path",
+      "ja": "パスを入力または貼り付け"
+    },
+    {
+      "id": "DawPrefs_Browse",
+      "type": "ui",
+      "zh": "浏览…",
+      "en": "Browse…",
+      "ja": "参照…"
+    },
+    {
+      "id": "DawPrefs_Clear",
+      "type": "ui",
+      "zh": "清除",
+      "en": "Clear",
+      "ja": "クリア"
+    },
+    {
+      "id": "DawPrefs_UseDetectedPath",
+      "type": "ui",
+      "zh": "使用检测路径",
+      "en": "Use detected path",
+      "ja": "検出したパスを使用"
+    },
+    {
+      "id": "DawPrefs_ExistingComponent",
+      "type": "ui",
+      "zh": "已有组件文件，未覆盖。",
+      "en": "A component file already exists. It was not replaced.",
+      "ja": "既存のファイルは上書きされませんでした。"
+    },
+    {
+      "id": "DawPrefs_Notice",
+      "type": "ui",
+      "zh": "检测到 REAPER，尚未安装发送组件。",
+      "en": "REAPER was found, but its send component is not installed.",
+      "ja": "REAPER が見つかりました。送信コンポーネントは未インストールです。"
+    },
+    {
+      "id": "DawPrefs_NoticeAcknowledge",
+      "type": "ui",
+      "zh": "知道了",
+      "en": "Got it",
+      "ja": "了解"
+    },
+    {
+      "id": "DawPrefs_GoToSettings",
+      "type": "ui",
+      "zh": "去设置",
+      "en": "Go to settings",
+      "ja": "設定を開く"
+    },
+    {
+      "id": "DawPrefs_InstallUnavailable",
+      "type": "ui",
+      "zh": "当前系统不支持安装发送组件。",
+      "en": "This system does not support installing the send component.",
+      "ja": "この環境では送信コンポーネントをインストールできません。"
+    },
+    {
+      "id": "DawPrefs_NotFound",
+      "type": "ui",
+      "zh": "未检测到 REAPER。请选择安装路径。",
+      "en": "REAPER was not found. Select its installation path.",
+      "ja": "REAPER が見つかりません。インストール先を選択してください。"
+    },
+    {
+      "id": "DawPrefs_TooManyTargets",
+      "type": "ui",
+      "zh": "DAW 目标已满。请先从原 DAW 设置中移除不需要的目标。",
+      "en": "The DAW list is full. Remove a target in the DAW panel settings first.",
+      "ja": "DAW の登録上限に達しました。DAW パネルの設定で不要な項目を削除してください。"
+    },
+    {
+      "id": "DawPrefs_InstallError",
+      "type": "ui",
+      "zh": "未能完成组件安装，请重新检测。",
+      "en": "Component installation could not finish. Recheck the status.",
+      "ja": "インストールが完了しませんでした。状態を再確認してください。"
+    },
+    {
+      "id": "SetUX_TransportEffectVisibility",
+      "type": "ui",
+      "zh": "播放栏效果显示",
+      "en": "Playback bar effects",
+      "ja": "再生バーのエフェクト表示"
+    },
+    {
+      "id": "SetUX_TransportEffectHint",
+      "type": "ui",
+      "zh": "应用后，隐藏的效果立即旁通；重新显示会恢复之前的状态和参数。",
+      "en": "Hidden effects are bypassed when applied. Showing them again restores their previous state and settings.",
+      "ja": "適用後、非表示のエフェクトはバイパスされます。再表示すると以前の状態と設定が戻ります。"
+    },
+    {
+      "id": "SetUX_TransportMono",
+      "type": "ui",
+      "zh": "立体声／单声道",
+      "en": "Stereo / mono",
+      "ja": "ステレオ／モノラル"
+    },
+    {
+      "id": "SetUX_TransportReverse",
+      "type": "ui",
+      "zh": "反转",
+      "en": "Reverse",
+      "ja": "逆再生"
+    },
+    {
+      "id": "SetUX_TransportPan",
+      "type": "ui",
+      "zh": "Pan",
+      "en": "Pan",
+      "ja": "パン"
+    },
+    {
+      "id": "SetUX_TransportSoundstage",
+      "type": "ui",
+      "zh": "声场（含低频单声道）",
+      "en": "Soundstage (with BM)",
+      "ja": "音場（BM を含む）"
+    },
+    {
+      "id": "SetUX_TransportEQ",
+      "type": "ui",
+      "zh": "EQ",
+      "en": "EQ",
+      "ja": "EQ"
+    },
+    {
+      "id": "SetUX_SearchThesaurus",
+      "type": "ui",
+      "zh": "搜索与词库",
+      "en": "Search & thesaurus",
+      "ja": "検索と辞書"
+    },
+    {
+      "id": "SetUX_LibraryScanning",
+      "type": "ui",
+      "zh": "素材库与扫描",
+      "en": "Library & scanning",
+      "ja": "ライブラリとスキャン"
+    },
+    {
+      "id": "SetUX_ControlsShortcuts",
+      "type": "ui",
+      "zh": "操作与快捷键",
+      "en": "Controls & shortcuts",
+      "ja": "操作とショートカット"
+    },
+    {
+      "id": "SetUX_ProfileExport",
+      "type": "ui",
+      "zh": "个人与导出",
+      "en": "Profile & export",
+      "ja": "プロフィールと出力"
+    },
+    {
+      "id": "SetUX_BackupRestore",
+      "type": "ui",
+      "zh": "备份与恢复",
+      "en": "Backup & restore",
+      "ja": "バックアップと復元"
+    },
+    {
+      "id": "SetUX_DiagnosticsLogs",
+      "type": "ui",
+      "zh": "诊断与日志",
+      "en": "Diagnostics & logs",
+      "ja": "診断とログ"
+    },
+    {
+      "id": "SetUX_OutputDevicesChangedChooseADeviceAgain",
+      "type": "ui",
+      "zh": "输出设备已变化，请重新选择。",
+      "en": "Output devices changed. Choose a device again.",
+      "ja": "出力デバイスが変更されました。選択し直してください。"
+    },
+    {
+      "id": "SetUX_CouldNotSwitchOutputDeviceYourChangesAreKept",
+      "type": "ui",
+      "zh": "无法切换输出设备，修改已保留。",
+      "en": "Could not switch output device. Your changes are kept.",
+      "ja": "出力デバイスを切り替えられません。変更は保持されています。"
+    },
+    {
+      "id": "SetUX_SaveFailedChangesAreKeptCheckTheSettingsFolderAndRetry",
+      "type": "ui",
+      "zh": "保存失败，修改仍保留；请检查设置目录是否可写后重试。",
+      "en": "Save failed. Changes are kept; check the settings folder and retry.",
+      "ja": "保存できません。変更は保持されています。設定フォルダーを確認して再試行してください。"
+    },
+    {
+      "id": "SetUX_SaveFailedAndSomePaletteFilesCouldNotBeRestoredCheckTheSettingsFolder",
+      "type": "ui",
+      "zh": "保存失败，日夜主题文件未能全部恢复。请检查设置目录后重试。",
+      "en": "Save failed and some palette files could not be restored. Check the settings folder.",
+      "ja": "保存に失敗し、一部のテーマファイルを復元できませんでした。設定フォルダーを確認してください。"
+    },
+    {
+      "id": "SetUX_SearchSettingsCtrlK",
+      "type": "ui",
+      "zh": "搜索设置…  Ctrl+K",
+      "en": "Search settings…  Ctrl+K",
+      "ja": "設定を検索…  Ctrl+K"
+    },
+    {
+      "id": "SetUX_SEARCHRESULTS",
+      "type": "ui",
+      "zh": "搜索结果",
+      "en": "SEARCH RESULTS",
+      "ja": "検索結果"
+    },
+    {
+      "id": "SetUX_NoSettingsFoundTryVolumeFontOrShortcut",
+      "type": "ui",
+      "zh": "没有找到设置，试试“音量”“字体”或“快捷键”。",
+      "en": "No settings found. Try volume, font, or shortcut.",
+      "ja": "設定が見つかりません。音量、フォント、ショートカットなどを検索してください。"
+    },
+    {
+      "id": "SetUX_PREFERENCES",
+      "type": "ui",
+      "zh": "偏好设置",
+      "en": "PREFERENCES",
+      "ja": "環境設定"
+    },
+    {
+      "id": "SetUX_Listening",
+      "type": "ui",
+      "zh": "试听",
+      "en": "Listening",
+      "ja": "試聴"
+    },
+    {
+      "id": "SetUX_Interface",
+      "type": "ui",
+      "zh": "界面",
+      "en": "Interface",
+      "ja": "画面"
+    },
+    {
+      "id": "SetUX_YourWorkflow",
+      "type": "ui",
+      "zh": "使用习惯",
+      "en": "Your workflow",
+      "ja": "使い方"
+    },
+    {
+      "id": "SetUX_WaveformSpectrumMeters",
+      "type": "ui",
+      "zh": "波形、频谱与计量",
+      "en": "Waveform, spectrum & meters",
+      "ja": "波形・スペクトル・メーター"
+    },
+    {
+      "id": "SetUX_DisplayDetails",
+      "type": "ui",
+      "zh": "显示细节",
+      "en": "Display details",
+      "ja": "表示の詳細"
+    },
+    {
+      "id": "SetUX_AdvancedAudio",
+      "type": "ui",
+      "zh": "高级音频设置",
+      "en": "Advanced audio",
+      "ja": "オーディオの詳細"
+    },
+    {
+      "id": "SetUX_ChannelsMonitoring",
+      "type": "ui",
+      "zh": "声道与监听",
+      "en": "Channels & monitoring",
+      "ja": "チャンネルとモニター"
+    },
+    {
+      "id": "SetUX_CustomPerformance",
+      "type": "ui",
+      "zh": "自定义性能",
+      "en": "Custom performance",
+      "ja": "カスタム性能"
+    },
+    {
+      "id": "SetUX_DragSystemIntegration",
+      "type": "ui",
+      "zh": "拖拽与系统集成",
+      "en": "Drag & system integration",
+      "ja": "ドラッグとシステム統合"
+    },
+    {
+      "id": "SetUX_DChangesPending",
+      "type": "ui",
+      "zh": "%d 项更改尚未应用",
+      "en": "%d changes pending",
+      "ja": "未適用の変更：%d"
+    },
+    {
+      "id": "SetUX_NoPendingChanges",
+      "type": "ui",
+      "zh": "没有待应用的更改",
+      "en": "No pending changes",
+      "ja": "未適用の変更はありません"
+    },
+    {
+      "id": "SetUX_Revert",
+      "type": "ui",
+      "zh": "撤销修改",
+      "en": "Revert",
+      "ja": "元に戻す"
+    },
+    {
+      "id": "SetUX_Apply",
+      "type": "ui",
+      "zh": "应用更改",
+      "en": "Apply",
+      "ja": "適用"
+    },
+    {
+      "id": "SetUX_UnappliedChanges",
+      "type": "ui",
+      "zh": "还有未应用的更改",
+      "en": "Unapplied changes",
+      "ja": "未適用の変更があります"
+    },
+    {
+      "id": "SetUX_ApplyOrDiscardYourChangesBeforeClosing",
+      "type": "ui",
+      "zh": "关闭前，选择应用或放弃这些修改。",
+      "en": "Apply or discard your changes before closing.",
+      "ja": "閉じる前に変更を適用するか破棄してください。"
+    },
+    {
+      "id": "SetUX_ThisToolSavesSeparatelyApplyOrDiscardTheCurrentChangesFirst",
+      "type": "ui",
+      "zh": "这个入口有独立的保存方式。先处理当前设置修改，再继续。",
+      "en": "This tool saves separately. Apply or discard the current changes first.",
+      "ja": "このツールは別に保存します。先に現在の変更を処理してください。"
+    },
+    {
+      "id": "SetUX_KeepEditing",
+      "type": "ui",
+      "zh": "继续修改",
+      "en": "Keep editing",
+      "ja": "編集を続ける"
+    },
+    {
+      "id": "SetUX_DiscardClose",
+      "type": "ui",
+      "zh": "放弃并关闭",
+      "en": "Discard & close",
+      "ja": "破棄して閉じる"
+    },
+    {
+      "id": "SetUX_DiscardContinue",
+      "type": "ui",
+      "zh": "放弃并继续",
+      "en": "Discard & continue",
+      "ja": "破棄して続ける"
+    },
+    {
+      "id": "SetUX_ApplyClose",
+      "type": "ui",
+      "zh": "应用并关闭",
+      "en": "Apply & close",
+      "ja": "適用して閉じる"
+    },
+    {
+      "id": "SetUX_ApplyContinue",
+      "type": "ui",
+      "zh": "应用并继续",
+      "en": "Apply & continue",
+      "ja": "適用して続ける"
+    },
+    {
+      "id": "SetUX_UsedWhenScheduleIsOff",
+      "type": "ui",
+      "zh": "日夜模式关闭后使用",
+      "en": "Used when schedule is off",
+      "ja": "自動切替がオフのとき使用"
+    },
+    {
+      "id": "SetUX_ImportTheme",
+      "type": "ui",
+      "zh": "导入主题",
+      "en": "Import Theme",
+      "ja": "テーマをインポート"
+    },
+    {
+      "id": "SetUX_ThemeImported",
+      "type": "ui",
+      "zh": "主题已导入",
+      "en": "Theme imported",
+      "ja": "テーマをインポートしました"
+    },
+    {
+      "id": "SetUX_ThemeImportWriteFailed",
+      "type": "ui",
+      "zh": "导入失败：无法保存主题",
+      "en": "Import failed: could not save theme",
+      "ja": "インポート失敗：テーマを保存できませんでした"
+    },
+    {
+      "id": "SetUX_ThemeImportRollbackFailed",
+      "type": "ui",
+      "zh": "导入失败：部分主题文件未能恢复，请检查设置目录。",
+      "en": "Import failed: some theme files could not be restored. Check the settings folder.",
+      "ja": "インポート失敗：一部のテーマファイルを復元できませんでした。設定フォルダーを確認してください。"
+    },
+    {
+      "id": "SetUX_AfterRestart",
+      "type": "ui",
+      "zh": "重启后生效",
+      "en": "After restart",
+      "ja": "再起動後に適用"
+    },
+    {
+      "id": "SetUX_EditThesaurus",
+      "type": "ui",
+      "zh": "编辑词库…",
+      "en": "Edit thesaurus…",
+      "ja": "辞書を編集…"
+    },
+    {
+      "id": "SetUX_D0Auto",
+      "type": "ui",
+      "zh": "%d（0 = 自动）",
+      "en": "%d (0 = auto)",
+      "ja": "%d（0 = 自動）"
+    },
+    {
+      "id": "SetUX_DMin",
+      "type": "ui",
+      "zh": "%d 分钟",
+      "en": "%d min",
+      "ja": "%d 分"
+    },
+    {
+      "id": "SetUX_MaintenanceTools",
+      "type": "ui",
+      "zh": "打开维护工具…",
+      "en": "Maintenance tools…",
+      "ja": "メンテナンスツール…"
+    },
+    {
+      "id": "SetUX_EditShortcuts",
+      "type": "ui",
+      "zh": "编辑快捷键…",
+      "en": "Edit shortcuts…",
+      "ja": "ショートカットを編集…"
+    },
+    {
+      "id": "SetUX_EditAvatar",
+      "type": "ui",
+      "zh": "编辑头像…",
+      "en": "Edit avatar…",
+      "ja": "アバターを編集…"
+    },
+    {
+      "id": "SetUX_LogTools",
+      "type": "ui",
+      "zh": "打开日志工具…",
+      "en": "Log tools…",
+      "ja": "ログツール…"
+    },
+    {
+      "id": "SetUX_EditAvatarAction",
+      "type": "ui",
+      "zh": "编辑头像",
+      "en": "Edit avatar",
+      "ja": "アバターの編集"
+    },
+    {
+      "id": "SetUX_ActionsHereSaveSeparately",
+      "type": "ui",
+      "zh": "这里的操作有独立的保存方式。",
+      "en": "Actions here save separately.",
+      "ja": "ここでの操作は個別に保存されます。"
+    },
+    {
+      "id": "SetUX_DeveloperTools",
+      "type": "ui",
+      "zh": "开发工具",
+      "en": "Developer tools",
+      "ja": "開発ツール"
+    },
+    {
+      "id": "SetUX_ResetPreferencesToDefaultsWhileKeepingTheInterfaceLanguageLibrariesAndAudioFilesAreKeptApplyTheChangesAfterwards",
+      "type": "ui",
+      "zh": "将所有偏好设置恢复为默认值，保留界面语言。素材库和音频文件不会删除。重置后仍需点击“应用更改”。",
+      "en": "Reset preferences to defaults while keeping the interface language. Libraries and audio files are kept. Apply the changes afterwards.",
+      "ja": "表示言語を保持して設定を初期化します。ライブラリと音声ファイルは削除されません。最後に適用してください。"
+    },
+    {
+      "id": "SetUX_DefaultsAreStagedCloseThisWindowThenApplyToSave",
+      "type": "ui",
+      "zh": "默认值已暂存。关闭此窗口后，点击“应用更改”保存。",
+      "en": "Defaults are staged. Close this window, then Apply to save.",
+      "ja": "初期値を準備しました。この画面を閉じ、適用して保存してください。"
+    },
+    {
+      "id": "SetUX_ExportFailedCheckTheDestinationFolder",
+      "type": "ui",
+      "zh": "导出失败，请检查目标目录是否可写。",
+      "en": "Export failed. Check the destination folder.",
+      "ja": "出力できません。保存先フォルダーを確認してください。"
+    },
+    {
+      "id": "SetUX_ImportReplacesYourSavedConfigurationExportABackupFirst",
+      "type": "ui",
+      "zh": "导入将替换当前保存的配置。建议先导出一份备份。",
+      "en": "Import replaces your saved configuration. Export a backup first.",
+      "ja": "読み込むと保存済みの設定を置き換えます。先にバックアップしてください。"
+    },
+    {
+      "id": "SetUX_NotAReadableSettingsFile",
+      "type": "ui",
+      "zh": "无法读取有效的设置文件。",
+      "en": "Not a readable settings file.",
+      "ja": "有効な設定ファイルを読み込めません。"
+    },
+    {
+      "id": "SetUX_ImportFailedCheckTheSettingsFolder",
+      "type": "ui",
+      "zh": "导入失败，请检查设置目录。",
+      "en": "Import failed. Check the settings folder.",
+      "ja": "読み込みに失敗しました。設定フォルダーを確認してください。"
+    },
+    {
+      "id": "ScanUi_SpeedFmt",
+      "type": "ui",
+      "zh": "速度 %.1f 文件/秒",
+      "en": "Speed %.1f files/s",
+      "ja": "速度 %.1f ファイル/秒"
+    },
+    {
+      "id": "ScanUi_SpeedPending",
+      "type": "ui",
+      "zh": "速度 —",
+      "en": "Speed —",
+      "ja": "速度 —"
+    },
+    {
+      "id": "ScanUi_NoNewProgress",
+      "type": "ui",
+      "zh": "速度 — · 暂无新增进度",
+      "en": "Speed — · No new progress",
+      "ja": "速度 — · 進捗更新なし"
+    },
+    {
+      "id": "ScanUi_ProcessedFmt",
+      "type": "ui",
+      "zh": "已处理 %d 个文件",
+      "en": "Processed %d files",
+      "ja": "処理済み %d ファイル"
+    },
+    {
+      "id": "ScanUi_CleanupTitle",
+      "type": "ui",
+      "zh": "清理失效记录",
+      "en": "Clean missing records",
+      "ja": "無効な記録を整理"
+    },
+    {
+      "id": "ScanUi_CleanupRemovedFmt",
+      "type": "ui",
+      "zh": "已清理 %d 条失效记录",
+      "en": "Removed %d missing records",
+      "ja": "無効な記録 %d 件を削除"
+    },
+    {
+      "id": "ScanUi_CleanupStopped",
+      "type": "ui",
+      "zh": "清理已停止",
+      "en": "Cleanup stopped",
+      "ja": "整理を停止しました"
+    },
+    {
+      "id": "ScanUi_BusyTitle",
+      "type": "ui",
+      "zh": "扫描进行中",
+      "en": "Scan in progress",
+      "ja": "スキャン中"
+    },
+    {
+      "id": "ScanUi_BusyFmt",
+      "type": "ui",
+      "zh": "%d 个文件夹未加入，扫描结束后再拖入。",
+      "en": "%d folders were not added. Drop them after this scan finishes.",
+      "ja": "%d フォルダーは追加されませんでした。スキャン終了後に再度ドロップしてください。"
+    },
+    {
+      "id": "ScanUi_DroppedFmt",
+      "type": "ui",
+      "zh": "已加入 %d 个音效",
+      "en": "Added %d sounds",
+      "ja": "音声 %d 件を追加"
+    },
+    {
+      "id": "ScanUi_AlreadyImportedFmt",
+      "type": "ui",
+      "zh": "已在库中 %d 个音效",
+      "en": "Already in library: %d sounds",
+      "ja": "登録済みの音声 %d 件"
+    },
+    {
+      "id": "ScanUi_DropFailedFmt",
+      "type": "ui",
+      "zh": "%d 个音效未加入，请重试。",
+      "en": "%d sounds were not added. Try again.",
+      "ja": "音声 %d 件を追加できませんでした。再試行してください。"
+    },
+    {
+      "id": "ScanUi_SimilarTitle",
+      "type": "ui",
+      "zh": "相似音效分析",
+      "en": "Similarity analysis",
+      "ja": "類似音声の解析"
+    },
+    {
+      "id": "ScanUi_Analyzing",
+      "type": "ui",
+      "zh": "正在分析",
+      "en": "Analyzing",
+      "ja": "解析中"
+    },
+    {
+      "id": "ScanUi_ImportComplete",
+      "type": "ui",
+      "zh": "入库已完成",
+      "en": "Import complete",
+      "ja": "取り込み完了"
+    },
+    {
+      "id": "ScanUi_StopAnalysis",
+      "type": "ui",
+      "zh": "停止分析",
+      "en": "Stop analysis",
+      "ja": "解析を停止"
+    },
+    {
+      "id": "ScanUi_StoppingAnalysis",
+      "type": "ui",
+      "zh": "正在停止…",
+      "en": "Stopping…",
+      "ja": "停止中…"
+    },
+    {
+      "id": "ScanUi_AnalysisStopped",
+      "type": "ui",
+      "zh": "相似分析已停止",
+      "en": "Similarity analysis stopped",
+      "ja": "類似解析を停止しました"
+    },
+    {
+      "id": "ScanUi_AnalysisComplete",
+      "type": "ui",
+      "zh": "相似分析完成",
+      "en": "Similarity analysis complete",
+      "ja": "類似解析が完了しました"
+    },
+    {
+      "id": "ScanUi_AnalyzedFmt",
+      "type": "ui",
+      "zh": "已完成 %d 个音效",
+      "en": "Completed %d sounds",
+      "ja": "音声 %d 件の解析を完了"
+    },
+    {
+      "id": "ScanUi_AnalysisSuccessFmt",
+      "type": "ui",
+      "zh": "成功 %d 个音效",
+      "en": "Succeeded: %d sounds",
+      "ja": "成功した音声 %d 件"
+    },
+    {
+      "id": "ScanUi_ViewProgress",
+      "type": "ui",
+      "zh": "查看进度",
+      "en": "View progress",
+      "ja": "進捗を表示"
+    },
+    {
+      "id": "ScanUi_ViewResult",
+      "type": "ui",
+      "zh": "查看结果",
+      "en": "View results",
+      "ja": "結果を表示"
+    },
+    {
+      "id": "Task_RemovePath",
+      "type": "ui",
+      "zh": "移除路径",
+      "en": "Remove path",
+      "ja": "パスを削除"
+    },
+    {
+      "id": "Task_RemoveRunning",
+      "type": "ui",
+      "zh": "正在移除库记录…",
+      "en": "Removing library records…",
+      "ja": "ライブラリから削除中…"
+    },
+    {
+      "id": "Task_RemoveDoneFmt",
+      "type": "ui",
+      "zh": "已移除 %d 条记录",
+      "en": "Removed %d records",
+      "ja": "%d 件のレコードを削除"
+    },
+    {
+      "id": "Task_RemoveEmptyRoot",
+      "type": "ui",
+      "zh": "已移除扫描路径",
+      "en": "Scan path removed",
+      "ja": "スキャンパスを削除しました"
+    },
+    {
+      "id": "Task_RemoveNoMatch",
+      "type": "ui",
+      "zh": "没有匹配项",
+      "en": "No matches",
+      "ja": "一致する項目がありません"
+    },
+    {
+      "id": "Task_RemoveBusy",
+      "type": "ui",
+      "zh": "正在移除路径，请完成后再切换库。",
+      "en": "Wait for path removal before switching libraries.",
+      "ja": "パスの削除が終わってからライブラリを切り替えてください。"
+    },
+    {
+      "id": "Task_RemoveLibraryChanged",
+      "type": "ui",
+      "zh": "库已切换，请在当前库重新确认。",
+      "en": "Library changed. Confirm again in the current library.",
+      "ja": "ライブラリが変わりました。現在のライブラリで再確認してください。"
+    },
+    {
+      "id": "Task_Stopped",
+      "type": "ui",
+      "zh": "已停止",
+      "en": "Stopped",
+      "ja": "停止しました"
+    },
+    {
+      "id": "Task_MetadataBatch",
+      "type": "ui",
+      "zh": "批量改元数据",
+      "en": "Updating metadata",
+      "ja": "メタデータを一括更新"
+    },
+    {
+      "id": "Task_MetadataAppliedFmt",
+      "type": "ui",
+      "zh": "已更新 %d 条",
+      "en": "Updated %d",
+      "ja": "%d 件を更新"
+    },
+    {
+      "id": "Task_MetadataPreparingFmt",
+      "type": "ui",
+      "zh": "校验中 %d / %d",
+      "en": "Checking %d / %d",
+      "ja": "確認中 %d / %d"
+    },
+    {
+      "id": "Task_MetadataCancelRequested",
+      "type": "ui",
+      "zh": "正在取消",
+      "en": "Cancelling",
+      "ja": "キャンセル中"
+    },
+    {
+      "id": "Task_MetadataCancelled",
+      "type": "ui",
+      "zh": "已取消，未改动",
+      "en": "Cancelled, nothing changed",
+      "ja": "キャンセルしました（変更なし）"
+    },
+    {
+      "id": "Task_MetadataBusy",
+      "type": "ui",
+      "zh": "另一批元数据还在写入，等它结束再试",
+      "en": "Another metadata update is still running. Wait for it to finish.",
+      "ja": "別のメタデータ更新が実行中です。終わってから再試行してください。"
+    },
+    {
+      "id": "Task_MetadataStop",
+      "type": "ui",
+      "zh": "停止这批写入",
+      "en": "Stop this update",
+      "ja": "この更新を停止"
+    },
+    {
+      "id": "Task_Failed",
+      "type": "ui",
+      "zh": "未完成",
+      "en": "Failed",
+      "ja": "完了できませんでした"
+    },
+    {
+      "id": "Task_Dismiss",
+      "type": "ui",
+      "zh": "收起",
+      "en": "Dismiss",
+      "ja": "閉じる"
+    },
+    {
+      "id": "ScanUi_Title",
+      "type": "ui",
+      "zh": "扫描入库",
+      "en": "Scan library",
+      "ja": "ライブラリに取り込む"
+    },
+    {
+      "id": "ScanUi_AdvancedOptions",
+      "type": "ui",
+      "zh": "高级选项",
+      "en": "Advanced options",
+      "ja": "詳細設定"
+    },
+    {
+      "id": "ScanUi_AutoThreads",
+      "type": "ui",
+      "zh": "自动分配线程",
+      "en": "Automatic threads",
+      "ja": "スレッド数を自動設定"
+    },
+    {
+      "id": "ScanUi_CurrentFolderOnly",
+      "type": "ui",
+      "zh": "仅当前文件夹",
+      "en": "Current folder only",
+      "ja": "現在のフォルダーのみ"
+    },
+    {
+      "id": "ScanUi_CustomThreads",
+      "type": "ui",
+      "zh": "自定义线程",
+      "en": "Custom threads",
+      "ja": "スレッド数を指定"
+    },
+    {
+      "id": "ScanUi_RemoveInvalid",
+      "type": "ui",
+      "zh": "移除库中的失效记录",
+      "en": "Remove missing library records",
+      "ja": "ライブラリの無効な記録を削除"
+    },
+    {
+      "id": "ScanUi_RemoveReminder",
+      "type": "ui",
+      "zh": "将移除失效记录，不删除原文件。",
+      "en": "Removes missing records, not source files.",
+      "ja": "無効な記録のみ削除します。元ファイルは削除しません。"
+    },
+    {
+      "id": "ScanUi_SimilarEnabled",
+      "type": "ui",
+      "zh": "已开启扫描后相似分析",
+      "en": "Post-scan similarity analysis enabled",
+      "ja": "スキャン後の類似解析が有効"
+    },
+    {
+      "id": "Set_SimilarityConcurrency",
+      "type": "ui",
+      "zh": "相似分析并发数",
+      "en": "Similarity analysis concurrency",
+      "ja": "類似解析の同時実行数"
+    },
+    {
+      "id": "SetUX_SimilarityConcurrencyHint",
+      "type": "ui",
+      "zh": "1–16，下次分析生效",
+      "en": "1–16, applied on the next run",
+      "ja": "1〜16、次回の解析から適用"
+    },
+    {
+      "id": "ScanUi_Counting",
+      "type": "ui",
+      "zh": "正在统计文件",
+      "en": "Counting files",
+      "ja": "ファイルを集計中"
+    },
+    {
+      "id": "ScanUi_FoundAudioFmt",
+      "type": "ui",
+      "zh": "已找到 %d 个音频",
+      "en": "Found %d audio files",
+      "ja": "音声ファイル %d 件を検出"
+    },
+    {
+      "id": "ScanUi_Ingesting",
+      "type": "ui",
+      "zh": "正在入库",
+      "en": "Importing",
+      "ja": "取り込み中"
+    },
+    {
+      "id": "ScanUi_Waveforms",
+      "type": "ui",
+      "zh": "正在生成波形",
+      "en": "Preparing waveforms",
+      "ja": "波形を生成中"
+    },
+    {
+      "id": "ScanUi_Finalizing",
+      "type": "ui",
+      "zh": "正在整理封面与列表",
+      "en": "Finalizing covers and results",
+      "ja": "カバーと一覧を整理中"
+    },
+    {
+      "id": "ScanUi_Saving",
+      "type": "ui",
+      "zh": "正在保存…",
+      "en": "Saving…",
+      "ja": "保存中…"
+    },
+    {
+      "id": "ScanUi_Revoking",
+      "type": "ui",
+      "zh": "正在撤销…",
+      "en": "Reverting…",
+      "ja": "取り消し中…"
+    },
+    {
+      "id": "ScanUi_CancelKeepingCommitted",
+      "type": "ui",
+      "zh": "正在停止扫描，已入库内容会保留…",
+      "en": "Stopping scan; imported items will be kept…",
+      "ja": "スキャン停止中。取り込み済みデータは保持されます…"
+    },
+    {
+      "id": "ScanUi_CancelKeepCommittedAction",
+      "type": "ui",
+      "zh": "取消扫描，保留已入库内容",
+      "en": "Cancel scan; keep imported items",
+      "ja": "スキャンを停止し、取り込み済みデータを保持"
+    },
+    {
+      "id": "ScanUi_CancelKeepCommittedReminder",
+      "type": "ui",
+      "zh": "只停止尚未入库的内容；已经入库的数据会保留。",
+      "en": "Only unprocessed items stop; imported data stays in the library.",
+      "ja": "未処理の項目のみ停止し、登録済みデータはライブラリに残ります。"
+    },
+    {
+      "id": "ScanUi_Statistics",
+      "type": "ui",
+      "zh": "统计明细",
+      "en": "Statistics",
+      "ja": "集計の詳細"
+    },
+    {
+      "id": "ScanUi_RevokeScan",
+      "type": "ui",
+      "zh": "撤销本次入库",
+      "en": "Revert this import",
+      "ja": "今回の取り込みを取り消す"
+    },
+    {
+      "id": "ScanUi_RevokeReminder",
+      "type": "ui",
+      "zh": "撤销数据库改动，原文件不动。",
+      "en": "Reverts library changes; source files stay unchanged.",
+      "ja": "ライブラリの変更を取り消します。元ファイルは変更しません。"
+    },
+    {
+      "id": "ScanUi_ContinueScan",
+      "type": "ui",
+      "zh": "继续扫描",
+      "en": "Continue scanning",
+      "ja": "スキャンを続ける"
+    },
+    {
+      "id": "ScanUi_Rescan",
+      "type": "ui",
+      "zh": "再次扫描",
+      "en": "Scan again",
+      "ja": "再スキャン"
+    },
+    {
+      "id": "ScanUi_ResultTitle",
+      "type": "ui",
+      "zh": "扫描结果",
+      "en": "Scan results",
+      "ja": "スキャン結果"
+    },
+    {
+      "id": "ScanUi_CompletedTitle",
+      "type": "ui",
+      "zh": "扫描完成",
+      "en": "Scan complete",
+      "ja": "スキャン完了"
+    },
+    {
+      "id": "ScanUi_PausedTitle",
+      "type": "ui",
+      "zh": "扫描已暂停",
+      "en": "Scan paused",
+      "ja": "スキャンを一時停止"
+    },
+    {
+      "id": "ScanUi_CancelledTitle",
+      "type": "ui",
+      "zh": "扫描已取消",
+      "en": "Scan cancelled",
+      "ja": "スキャンをキャンセル"
+    },
+    {
+      "id": "ScanUi_RetainedFmt",
+      "type": "ui",
+      "zh": "已保留 %d 个音效",
+      "en": "Kept %d sounds",
+      "ja": "音声 %d 件を保持"
+    },
+    {
+      "id": "ScanUi_ImportedFmt",
+      "type": "ui",
+      "zh": "已入库 %d 个音效",
+      "en": "Imported %d sounds",
+      "ja": "音声 %d 件を取り込み済み"
+    },
+    {
+      "id": "ScanUi_UnprocessedFmt",
+      "type": "ui",
+      "zh": "未处理  %d",
+      "en": "Unprocessed  %d",
+      "ja": "未処理  %d"
+    },
+    {
+      "id": "ScanUi_SkippedFmt",
+      "type": "ui",
+      "zh": "跳过  %d",
+      "en": "Skipped  %d",
+      "ja": "スキップ  %d"
+    },
+    {
+      "id": "ScanUi_AddedFmt",
+      "type": "ui",
+      "zh": "新增  %d",
+      "en": "Added  %d",
+      "ja": "追加  %d"
+    },
+    {
+      "id": "ScanUi_UpdatedFmt",
+      "type": "ui",
+      "zh": "更新  %d",
+      "en": "Updated  %d",
+      "ja": "更新  %d"
+    },
+    {
+      "id": "ScanUi_RemovedFmt",
+      "type": "ui",
+      "zh": "移除  %d",
+      "en": "Removed  %d",
+      "ja": "削除  %d"
+    },
+    {
+      "id": "ScanUi_Revoked",
+      "type": "ui",
+      "zh": "本次入库已撤销",
+      "en": "This import was reverted",
+      "ja": "今回の取り込みを取り消しました"
+    },
+    {
+      "id": "ScanUi_Empty",
+      "type": "ui",
+      "zh": "未找到可入库音频",
+      "en": "No audio files found",
+      "ja": "取り込める音声がありません"
+    },
+    {
+      "id": "ScanUi_NetworkTitle",
+      "type": "ui",
+      "zh": "目录无法访问",
+      "en": "Folder unavailable",
+      "ja": "フォルダーにアクセスできません"
+    },
+    {
+      "id": "ScanUi_NetworkAction",
+      "type": "ui",
+      "zh": "请检查网络与权限。",
+      "en": "Check your connection and permissions.",
+      "ja": "ネットワークとアクセス権を確認してください。"
+    },
+    {
+      "id": "ScanUi_ChooseAgain",
+      "type": "ui",
+      "zh": "重新选择文件夹",
+      "en": "Choose another folder",
+      "ja": "フォルダーを選び直す"
+    },
+    {
+      "id": "ScanUi_FailedPath",
+      "type": "ui",
+      "zh": "路径不可访问",
+      "en": "Path unavailable",
+      "ja": "パスにアクセスできません"
+    },
+    {
+      "id": "ScanUi_FailedRead",
+      "type": "ui",
+      "zh": "无法读取或已损坏",
+      "en": "Unreadable or damaged",
+      "ja": "読み込み不能・破損"
+    },
+    {
+      "id": "ScanUi_FailedEmpty",
+      "type": "ui",
+      "zh": "无可用音频",
+      "en": "No usable audio",
+      "ja": "有効な音声がありません"
+    },
+    {
+      "id": "ScanUi_FailedSave",
+      "type": "ui",
+      "zh": "保存失败",
+      "en": "Save failed",
+      "ja": "保存失敗"
+    },
+    {
+      "id": "ScanUi_FailedOther",
+      "type": "ui",
+      "zh": "其他错误",
+      "en": "Other errors",
+      "ja": "その他のエラー"
+    },
+    {
+      "id": "ScanUi_FailuresTitleFmt",
+      "type": "ui",
+      "zh": "失败文件（%d）",
+      "en": "Failed files (%d)",
+      "ja": "失敗したファイル（%d）"
+    },
+    {
+      "id": "ScanUi_GroupedFailureCountFmt",
+      "type": "ui",
+      "zh": "这一原因影响 %d 个文件；没有逐文件明细。",
+      "en": "This reason affects %d files; individual file details are unavailable.",
+      "ja": "この原因は %d ファイルに影響しています。ファイルごとの詳細はありません。"
+    },
+    {
+      "id": "ScanUi_ViewFailures",
+      "type": "ui",
+      "zh": "查看失败文件",
+      "en": "View failed files",
+      "ja": "失敗したファイルを表示"
+    },
+    {
+      "id": "ScanUi_ReturnResult",
+      "type": "ui",
+      "zh": "返回结果",
+      "en": "Back to results",
+      "ja": "結果に戻る"
+    },
+    {
+      "id": "ScanUi_ScanStopped",
+      "type": "ui",
+      "zh": "扫描已停止",
+      "en": "Scan stopped",
+      "ja": "スキャンを停止しました"
+    },
+    {
+      "id": "ScanUi_RollbackFailed",
+      "type": "ui",
+      "zh": "部分记录未撤销",
+      "en": "Some records were not reverted",
+      "ja": "一部の記録を取り消せませんでした"
+    },
+    {
+      "id": "ScanUi_SaveUnavailable",
+      "type": "ui",
+      "zh": "数据库暂时无法写入。",
+      "en": "The library could not be written.",
+      "ja": "ライブラリに書き込めませんでした。"
+    },
+    {
+      "id": "ScanUi_FolderCountFmt",
+      "type": "ui",
+      "zh": "%s 等 %d 个文件夹",
+      "en": "%s and %d folders in total",
+      "ja": "%s ほか、合計 %d フォルダー"
+    },
+    {
+      "id": "ScanUi_Unsupported",
+      "type": "ui",
+      "zh": "格式不支持",
+      "en": "Unsupported format",
+      "ja": "未対応の形式"
+    },
+    {
+      "id": "ScanUi_MappedDriveHelp",
+      "type": "ui",
+      "zh": "映射盘不可见？",
+      "en": "Mapped drive missing?",
+      "ja": "ネットワークドライブが見えませんか？"
+    },
     {
       "id": "NewDB_SetupPending",
       "type": "ui",
@@ -2963,7 +4732,8 @@
       "zh": "+ 添加规则",
       "en": "+ Add Rule",
       "ja": "+ ルールを追加"
-    },    {
+    },
+    {
       "id": "Panel_FilterTitle",
       "type": "ui",
       "zh": "筛选器",
@@ -9529,7 +11299,13 @@
       "en": "Split",
       "ja": "分離"
     },
-    {"id":"ModuleUI_UcsWriteTitle","type":"ui","zh":"写入 UCS 分类","en":"Write UCS categories","ja":"UCS カテゴリを書き込む"},
+    {
+      "id": "ModuleUI_UcsWriteTitle",
+      "type": "ui",
+      "zh": "写入 UCS 分类",
+      "en": "Write UCS categories",
+      "ja": "UCS カテゴリを書き込む"
+    },
     {
       "id": "Main_WaveDebugFullTip",
       "type": "ui",
@@ -11792,12 +13568,12 @@
       "ja": "まもなく準備完了…"
     },
     {
-     "id": "ScanPost_CleanMissing",
-     "type": "ui",
-     "zh": "正在清理缺失文件...",
-     "en": "Removing missing files...",
-     "ja": "欠損ファイルを掃除中…"
-   },
+      "id": "ScanPost_CleanMissing",
+      "type": "ui",
+      "zh": "正在清理缺失文件...",
+      "en": "Removing missing files...",
+      "ja": "欠損ファイルを掃除中…"
+    },
     {
       "id": "Scan_NetworkLibraryUnreachable",
       "type": "ui",
@@ -11847,8 +13623,8 @@
       "en": "The database cannot be stored on a network path, or it may become corrupted.",
       "ja": "データベースをネットワークパスに置くと破損する恐れがあります。"
     },
-   {
-     "id": "ScanPost_FullWaveCache",
+    {
+      "id": "ScanPost_FullWaveCache",
       "type": "ui",
       "zh": "正在写入完整波形缓存...",
       "en": "Writing full waveform cache...",
@@ -12364,7 +14140,8 @@
       "zh": "文件夹聚合视图只用于查看；请进入具体播放列表后再移除音效。",
       "en": "The folder overview is view-only; enter a specific playlist before removing sounds.",
       "ja": "フォルダー集約ビューは閲覧専用です。具体的なプレイリストに入ってから音を削除してください。"
-    },    {
+    },
+    {
       "id": "ASR_LoadLocalModel",
       "type": "ui",
       "zh": "加载本地语音模型",
@@ -15011,258 +16788,1306 @@
       "ja": "更新履歴はまだありません。"
     },
     {
-      "id": "Dock_UxHoldHint", "type": "ui",
+      "id": "Dock_UxHoldHint",
+      "type": "ui",
       "zh": "拖动标题可移出；长按片刻可悬浮。Esc 取消。",
       "en": "Drag the title to detach, or hold briefly to float. Esc cancels.",
       "ja": "タイトルをドラッグ、または長押しでフロート化。Esc でキャンセル。"
     },
     {
-      "id": "Dock_UxLabelHint", "type": "ui",
+      "id": "Dock_UxLabelHint",
+      "type": "ui",
       "zh": "拖动标题文字可吸附；蓝色区域显示松手后的位置。",
       "en": "Drag the title label to dock. The blue area shows the drop position.",
       "ja": "タイトル文字をドラッグしてドッキング。青い領域が配置先です。"
     },
     {
-      "id": "Dock_UxMoveHint", "type": "ui",
+      "id": "Dock_UxMoveHint",
+      "type": "ui",
       "zh": "拖动空白处仅移动窗口；拖动标题文字可吸附。",
       "en": "Drag the blank area to move only. Drag the title label to dock.",
       "ja": "空白部分のドラッグは移動のみ。タイトル文字でドッキングできます。"
     },
     {
-      "id": "Dock_UxTooSmall", "type": "ui",
+      "id": "Dock_UxTooSmall",
+      "type": "ui",
       "zh": "空间不足，松手后保持悬浮。可换一侧或先扩大目标窗口。",
       "en": "Not enough room. Releasing keeps this window floating. Try another edge or enlarge the target.",
       "ja": "スペースが不足しています。離すとフロートのままになります。別の辺を選ぶか、対象を広げてください。"
     },
     {
-      "id": "Dock_ResultsHomeDrop", "type": "ui",
-      "zh": "松开，恢复全部文件", "en": "Release to restore All Files", "ja": "離してすべてのファイルを元に戻す"
+      "id": "Dock_ResultsHomeDrop",
+      "type": "ui",
+      "zh": "松开，恢复全部文件",
+      "en": "Release to restore All Files",
+      "ja": "離してすべてのファイルを元に戻す"
     },
     {
-      "id": "Dock_UxDropLeft", "type": "ui",
-      "zh": "松手放到左侧 · Esc 取消", "en": "Release to dock left · Esc cancels", "ja": "離すと左に配置 · Esc でキャンセル"
+      "id": "Dock_UxDropLeft",
+      "type": "ui",
+      "zh": "松手放到左侧 · Esc 取消",
+      "en": "Release to dock left · Esc cancels",
+      "ja": "離すと左に配置 · Esc でキャンセル"
     },
     {
-      "id": "Dock_UxDropRight", "type": "ui",
-      "zh": "松手放到右侧 · Esc 取消", "en": "Release to dock right · Esc cancels", "ja": "離すと右に配置 · Esc でキャンセル"
+      "id": "Dock_UxDropRight",
+      "type": "ui",
+      "zh": "松手放到右侧 · Esc 取消",
+      "en": "Release to dock right · Esc cancels",
+      "ja": "離すと右に配置 · Esc でキャンセル"
     },
     {
-      "id": "Dock_UxDropTop", "type": "ui",
-      "zh": "松手放到上方 · Esc 取消", "en": "Release to dock above · Esc cancels", "ja": "離すと上に配置 · Esc でキャンセル"
+      "id": "Dock_UxDropTop",
+      "type": "ui",
+      "zh": "松手放到上方 · Esc 取消",
+      "en": "Release to dock above · Esc cancels",
+      "ja": "離すと上に配置 · Esc でキャンセル"
     },
     {
-      "id": "Dock_UxDropBottom", "type": "ui",
-      "zh": "松手放到下方 · Esc 取消", "en": "Release to dock below · Esc cancels", "ja": "離すと下に配置 · Esc でキャンセル"
+      "id": "Dock_UxDropBottom",
+      "type": "ui",
+      "zh": "松手放到下方 · Esc 取消",
+      "en": "Release to dock below · Esc cancels",
+      "ja": "離すと下に配置 · Esc でキャンセル"
     },
     {
-      "id": "ThemeSchedule_Hint", "type": "ui",
+      "id": "ThemeSchedule_Hint",
+      "type": "ui",
       "zh": "08:00 使用白天 · 16:00 使用黑夜",
       "en": "Day at 08:00 · Night at 16:00",
       "ja": "08:00 に昼 · 16:00 に夜"
     },
-    {"id": "ThemeSchedule_Automatic", "type": "ui", "zh": "开启日夜切换主题模式", "en": "Enable automatic day/night themes", "ja": "昼夜テーマの自動切り替えを有効にする"},
-    {"id": "ThemeSchedule_DayThemeFmt", "type": "ui", "zh": "白天：%s", "en": "Day: %s", "ja": "昼：%s"},
-    {"id": "ThemeSchedule_NightThemeFmt", "type": "ui", "zh": "黑夜：%s", "en": "Night: %s", "ja": "夜：%s"},
-    {"id": "ThemeSchedule_EditPalette", "type": "ui", "zh": "编辑配色", "en": "Edit palette", "ja": "配色を編集"},
-    {"id": "ThemeSchedule_EditDay", "type": "ui", "zh": "编辑白天配色", "en": "Edit day palette", "ja": "昼の配色を編集"},
-    {"id": "ThemeSchedule_EditNight", "type": "ui", "zh": "编辑夜间配色", "en": "Edit night palette", "ja": "夜の配色を編集"},
-    {"id": "ThemeSchedule_Save", "type": "ui", "zh": "保存配色", "en": "Save palette", "ja": "配色を保存"},
-    {"id": "ThemeSchedule_Cancel", "type": "ui", "zh": "取消修改", "en": "Cancel changes", "ja": "変更を取り消す"},
     {
-      "id": "ThemeSchedule_SaveHint", "type": "ui",
+      "id": "ThemeSchedule_Automatic",
+      "type": "ui",
+      "zh": "开启日夜切换主题模式",
+      "en": "Enable automatic day/night themes",
+      "ja": "昼夜テーマの自動切り替えを有効にする"
+    },
+    {
+      "id": "ThemeSchedule_DayThemeFmt",
+      "type": "ui",
+      "zh": "白天：%s",
+      "en": "Day: %s",
+      "ja": "昼：%s"
+    },
+    {
+      "id": "ThemeSchedule_NightThemeFmt",
+      "type": "ui",
+      "zh": "黑夜：%s",
+      "en": "Night: %s",
+      "ja": "夜：%s"
+    },
+    {
+      "id": "ThemeSchedule_EditPalette",
+      "type": "ui",
+      "zh": "编辑配色",
+      "en": "Edit palette",
+      "ja": "配色を編集"
+    },
+    {
+      "id": "ThemeSchedule_EditDay",
+      "type": "ui",
+      "zh": "编辑白天配色",
+      "en": "Edit day palette",
+      "ja": "昼の配色を編集"
+    },
+    {
+      "id": "ThemeSchedule_EditNight",
+      "type": "ui",
+      "zh": "编辑夜间配色",
+      "en": "Edit night palette",
+      "ja": "夜の配色を編集"
+    },
+    {
+      "id": "ThemeSchedule_Save",
+      "type": "ui",
+      "zh": "保存配色",
+      "en": "Save palette",
+      "ja": "配色を保存"
+    },
+    {
+      "id": "ThemeSchedule_Cancel",
+      "type": "ui",
+      "zh": "取消修改",
+      "en": "Cancel changes",
+      "ja": "変更を取り消す"
+    },
+    {
+      "id": "ThemeSchedule_SaveHint",
+      "type": "ui",
       "zh": "只保存正在编辑的这一套；关闭后继续使用你选定的配色模式。",
       "en": "Saves only this palette. Closing resumes your chosen theme mode.",
       "ja": "編集中の配色だけ保存します。閉じると選択中の配色モードに戻ります。"
     },
-    {"id": "ThemeSchedule_DayEditorHint", "type": "ui", "zh": "白天 · 08:00–16:00", "en": "Day · 08:00–16:00", "ja": "昼 · 08:00–16:00"},
-    {"id": "ThemeSchedule_NightEditorHint", "type": "ui", "zh": "夜间 · 16:00–08:00", "en": "Night · 16:00–08:00", "ja": "夜 · 16:00–08:00"},
     {
-      "id": "ThemeSchedule_DayFallback", "type": "ui",
+      "id": "ThemeSchedule_DayEditorHint",
+      "type": "ui",
+      "zh": "白天 · 08:00–16:00",
+      "en": "Day · 08:00–16:00",
+      "ja": "昼 · 08:00–16:00"
+    },
+    {
+      "id": "ThemeSchedule_NightEditorHint",
+      "type": "ui",
+      "zh": "夜间 · 16:00–08:00",
+      "en": "Night · 16:00–08:00",
+      "ja": "夜 · 16:00–08:00"
+    },
+    {
+      "id": "ThemeSchedule_DayFallback",
+      "type": "ui",
       "zh": "白天配色未能读取，暂用柔雾粉。重新编辑并保存可修复。",
       "en": "Day palette could not be read; using Rose Cedar. Edit and save it to repair.",
       "ja": "昼の配色を読めないため Rose Cedar を使用中です。再編集して保存してください。"
     },
     {
-      "id": "ThemeSchedule_NightFallback", "type": "ui",
+      "id": "ThemeSchedule_NightFallback",
+      "type": "ui",
       "zh": "夜间配色未能读取，暂用经典深色。重新编辑并保存可修复。",
       "en": "Night palette could not be read; using Dark. Edit and save it to repair.",
       "ja": "夜の配色を読めないため Dark を使用中です。再編集して保存してください。"
     },
-    {"id": "ThemeSchedule_SaveFailed", "type": "ui", "zh": "配色未保存，请检查保存位置后重试。原配色保持不变。", "en": "Palette was not saved. Check the save location and retry. The previous palette is unchanged.", "ja": "配色を保存できません。保存先を確認して再試行してください。以前の配色は保持されています。"},
-    {"id":"Similar_DeepThink","type":"ui","zh":"深度思考","en":"Deep analysis","ja":"深く分析"},
-    {"id":"Similar_DeepHint","type":"ui","zh":"关闭时快速比较少量候选；开启后扩大范围，细比起落和声音顺序，耗时更长。","en":"Off: quickly compare fewer candidates. On: search more widely and compare dynamics and event order; takes longer.","ja":"オフは少数の候補を素早く比較。オンは範囲を広げ、強弱と音の順序を詳しく比較するため時間がかかります。"},
-    {"id":"Similar_NextBatch","type":"ui","zh":"换一批","en":"Next batch","ja":"次の候補"},
-    {"id":"Similar_NoMoreCandidates","type":"ui","zh":"当前已分析素材中，暂无更多匹配结果。更换参考音效或模式可重新查找。","en":"No more matches in the analyzed sounds. Choose another reference or mode to start again.","ja":"分析済み素材にこれ以上の候補はありません。基準音またはモードを変えると再検索できます。"},
-    {"id":"Similar_DimCategory","type":"ui","zh":"类别动作","en":"Source / action","ja":"音源・動作"},
-    {"id":"Similar_DimTimbre","type":"ui","zh":"音色质感","en":"Timbre / texture","ja":"音色・質感"},
-    {"id":"Similar_DimEnvelope","type":"ui","zh":"起音衰减","en":"Attack / decay","ja":"立ち上がり・減衰"},
-    {"id":"Similar_DimRhythm","type":"ui","zh":"事件节奏","en":"Events / rhythm","ja":"音の数・リズム"},
-    {"id":"Similar_DimPitch","type":"ui","zh":"音高走势","en":"Pitch","ja":"ピッチ"},
-    {"id":"Similar_DimDuration","type":"ui","zh":"有效时长","en":"Active duration","ja":"有効な長さ"},
-    {"id":"Similar_ModelUnavailable","type":"ui","zh":"同类替代所需的声音模型未就绪，请检查本机模型后重试。","en":"The audio model for same-type alternatives is not ready. Check the local model and retry.","ja":"同種の代替に必要な音声モデルが未準備です。ローカルモデルを確認して再試行してください。"},
-    {"id":"Similar_IndexRequired","type":"ui","zh":"还没有足够的已分析素材，请先分析当前库。","en":"Not enough analyzed sounds. Analyze this library first.","ja":"分析済みの素材が不足しています。ライブラリを先に分析してください。"},
-    {"id":"Similar_SearchFailed","type":"ui","zh":"查找未完成，请重新分析后再试。","en":"Search did not complete. Reanalyze and retry.","ja":"検索を完了できませんでした。再分析してお試しください。"},
-    {"id":"Similar_Cancelled","type":"ui","zh":"查找已取消。","en":"Search cancelled.","ja":"検索をキャンセルしました。"},
-    {"id":"Similar_CoverageFmt","type":"ui","zh":"已分析 %d / %d","en":"Analyzed %d / %d","ja":"分析済み %d / %d"},
-    {"id":"Similar_SemanticCoverageFmt","type":"ui","zh":"同类分析 %d / %d","en":"Category analysis %d / %d","ja":"同種分析 %d / %d"},
-    {"id":"Similar_PendingCountFmt","type":"ui","zh":"待分析 %d 个音频","en":"%d audio files pending analysis","ja":"未分析の音声 %d 件"},
-    {"id":"Similar_Recheck","type":"ui","zh":"核对并分析全部音频","en":"Check and analyze all audio","ja":"すべての音声を確認・分析"},
-    {"id":"Similar_StatsLoading","type":"ui","zh":"正在统计当前库的音效…","en":"Counting audio files in this library…","ja":"このライブラリの音声を集計中…"},
-    {"id":"Similar_StatsFailed","type":"ui","zh":"音效数量统计未完成，请重试。","en":"Could not count audio files. Try again.","ja":"音声数を集計できませんでした。再試行してください。"},
-    {"id":"Similar_StatsRetry","type":"ui","zh":"重新统计","en":"Retry count","ja":"再集計"},
-    {"id":"Similar_StatsWaitingAction","type":"ui","zh":"统计后开始分析","en":"Analyze after count","ja":"集計後に分析"},
-    {"id":"Similar_StatsSwitching","type":"ui","zh":"正在切换音效库…","en":"Switching libraries…","ja":"ライブラリを切り替え中…"},
-    {"id":"Similar_StatsNoDatabase","type":"ui","zh":"请先打开音效库。","en":"Open a library first.","ja":"先にライブラリを開いてください。"},
-    {"id":"Similar_StatsEmpty","type":"ui","zh":"当前库还没有可分析的音效。","en":"No audio files to analyze in this library.","ja":"このライブラリに分析できる音声はありません。"},
-    {"id":"Similar_AnalysisReport","type":"ui","zh":"分析结果","en":"Analysis results","ja":"分析結果"},
-    {"id":"Similar_AnalysisSummaryFmt","type":"ui","zh":"完成 %d，沿用 %d，未完成 %d","en":"Analyzed %d, reused %d, incomplete %d","ja":"分析 %d、再利用 %d、未完了 %d"},
-    {"id":"Similar_AnalysisCancelled","type":"ui","zh":"分析已停止，已完成的结果已保留。","en":"Analysis stopped. Completed results are retained.","ja":"分析を停止しました。完了した結果は保存されています。"},
-    {"id":"Similar_AnalysisModelMissing","type":"ui","zh":"声音模型未就绪；已完成的基础特征已保留，同类分析仍未完成。","en":"Audio model not ready. Saved acoustic features are retained; category analysis is incomplete.","ja":"音声モデルが未準備です。基礎特徴は保持されていますが、同種分析は未完了です。"},
-    {"id":"Similar_AnalysisFailed","type":"ui","zh":"分析未完成，请检查素材和保存位置后重试。","en":"Analysis did not complete. Check source files and the save location, then retry.","ja":"分析を完了できませんでした。素材と保存先を確認して再試行してください。"},
-    {"id":"Similar_FailureUnreadable","type":"ui","zh":"无法读取或解码","en":"Cannot read or decode","ja":"読込・デコード不可"},
-    {"id":"Similar_FailureSilent","type":"ui","zh":"没有有效声音","en":"No active sound","ja":"有効な音なし"},
-    {"id":"Similar_FailureChanged","type":"ui","zh":"分析期间文件已改变","en":"File changed during analysis","ja":"分析中にファイルが変更"},
-    {"id":"Similar_FailureModel","type":"ui","zh":"同类分析失败","en":"Category analysis failed","ja":"同種分析に失敗"},
-    {"id":"Similar_FailureSave","type":"ui","zh":"结果未保存","en":"Result not saved","ja":"結果を保存できません"},
-    {"id":"Set_SimilarAnalysisMaintenance","type":"ui","zh":"相似音效分析","en":"Similar sound analysis","ja":"類似音声の分析"},
-    {"id":"Set_ClearSimilarAnalysis","type":"ui","zh":"清空相似音效分析结果","en":"Clear similar sound analysis","ja":"類似音声の分析結果を消去"},
-    {"id":"Set_ClearSimilarAnalysisHint","type":"ui","zh":"仅清空当前库的分析结果；音频和入库记录保留。","en":"Clear analysis in the current library only. Audio and library records are kept.","ja":"現在のライブラリの分析結果のみ消去します。音声と登録情報は保持されます。"},
-    {"id":"Set_ClearSimilarConfirmFmt","type":"ui","zh":"清空「%s」的相似音效分析结果？音频和入库记录保留。","en":"Clear similar sound analysis in “%s”? Audio and library records are kept.","ja":"「%s」の類似音声の分析結果を消去しますか？音声と登録情報は保持されます。"},
-    {"id":"Set_ConfirmClearSimilar","type":"ui","zh":"确认清空","en":"Clear analysis","ja":"分析結果を消去"},
-    {"id":"Set_CancelClearSimilar","type":"ui","zh":"取消","en":"Cancel","ja":"キャンセル"},
-    {"id":"Set_ClearSimilarDoneFmt","type":"ui","zh":"已清空 %lld 条分析结果","en":"Cleared %lld analysis results","ja":"%lld 件の分析結果を消去しました"},
-    {"id":"Set_ClearSimilarFailed","type":"ui","zh":"清空失败，请检查当前数据库后重试。","en":"Could not clear analysis. Check the current database and retry.","ja":"消去できませんでした。現在のデータベースを確認して再試行してください。"},
-    {"id":"Set_ClearSimilarChanged","type":"ui","zh":"当前数据库已切换，请重新选择清空。","en":"The current database changed. Choose clear again.","ja":"現在のデータベースが切り替わりました。もう一度消去を選んでください。"},
-    {"id":"SetUX_ExternalAiMcp","type":"ui","zh":"外部 AI（MCP）","en":"External AI (MCP)","ja":"外部 AI (MCP)"},
-    {"id":"ExtAi_Enabled","type":"ui","zh":"允许外部 AI 访问这个库","en":"Allow external AI to use this library","ja":"外部 AI にこのライブラリの使用を許可"},
-    {"id":"ExtAi_Document","type":"ui","zh":"授权文件","en":"Authorization file","ja":"認可ファイル"},
-    {"id":"ExtAi_NoRoots","type":"ui","zh":"还没有勾选目录，外部 AI 无法读取任何文件。","en":"No folder is ticked yet, so external AI cannot read any file.","ja":"フォルダーが未選択のため、外部 AI はファイルを読み取れません。"},
-    {"id":"ExtAi_AddRoot","type":"ui","zh":"添加目录","en":"Add folder","ja":"フォルダーを追加"},
-    {"id":"ExtAi_Capabilities","type":"ui","zh":"分项权限","en":"Allowed capabilities","ja":"許可する機能"},
-    {"id":"ExtAi_CapSearchAudio","type":"ui","zh":"查找音效","en":"Search audio","ja":"音声を検索"},
-    {"id":"ExtAi_CapFindSimilar","type":"ui","zh":"相似音效","en":"Similar sounds","ja":"類似音"},
-    {"id":"ExtAi_CapFindFolders","type":"ui","zh":"目录","en":"Folders","ja":"フォルダー"},
-    {"id":"ExtAi_CapReadFileName","type":"ui","zh":"读取文件名","en":"Read file names","ja":"ファイル名の読み取り"},
-    {"id":"ExtAi_CapReadMetadata","type":"ui","zh":"读取元数据","en":"Read metadata","ja":"メタデータの読み取り"},
-    {"id":"ExtAi_CapEditMetadata","type":"ui","zh":"编辑元数据","en":"Edit metadata","ja":"メタデータの編集"},
-    {"id":"ExtAi_CapAiNaming","type":"ui","zh":"AI 命名与打标","en":"AI naming and tagging","ja":"AI 命名とタグ付け"},
-    {"id":"ExtAi_CapReadPlaylist","type":"ui","zh":"读取播放列表","en":"Read playlists","ja":"プレイリストの読み取り"},
-    {"id":"ExtAi_CapEditPlaylist","type":"ui","zh":"编辑播放列表","en":"Edit playlists","ja":"プレイリストの編集"},
-    {"id":"ExtAi_AccessNone","type":"ui","zh":"不允许","en":"Not allowed","ja":"不許可"},
-    {"id":"ExtAi_AccessRead","type":"ui","zh":"只读","en":"Read-only","ja":"読み取りのみ"},
-    {"id":"ExtAi_AccessEdit","type":"ui","zh":"可编辑","en":"Editable","ja":"編集可"},
-    {"id":"ExtAi_CurrentLibrary","type":"ui","zh":"当前数据库","en":"Current library","ja":"現在のデータベース"},
-    {"id":"ExtAi_StateOn","type":"ui","zh":"已开启","en":"On","ja":"有効"},
-    {"id":"ExtAi_StateOff","type":"ui","zh":"已关闭","en":"Off","ja":"無効"},
-    {"id":"ExtAi_ManualConnect","type":"ui","zh":"手动连接","en":"Manual connection","ja":"手動接続"},
-    {"id":"ExtAi_AiPromptRow","type":"ui","zh":"其他 AI 客户端","en":"Other AI clients","ja":"他の AI クライアント"},
-    {"id":"ExtAi_CopyAiPrompt","type":"ui","zh":"复制配置说明","en":"Copy setup instructions","ja":"設定手順をコピー"},
-    {"id":"ExtAi_AiPromptNote","type":"ui","zh":"把说明粘贴到你用的 AI 对话里。","en":"Paste the instructions into your AI chat.","ja":"手順をお使いの AI のチャットに貼り付けてください。"},
-    {"id":"ExtAi_AiSetupPromptFmt","type":"ui","zh":"在你自己正在读取的 MCP 配置里加一项，名字用 harken，写完告诉我最终的配置文件路径。\n\n启动命令：\n%s\n\n要求：\n1. 只新增或更新 harken 这一项，其他 server 原样保留；改动前先备份原文件。\n2. 按你自己实际使用的格式和路径写（TOML 或 JSON，CODEX_HOME、--config 或 profile 指定了什么就用什么），不要照搬默认路径。\n3. 不要修改上面命令里那些路径指向的文件，也不要改 Harken 的设置。\n4. 写完后告诉我：最终文件路径、harken 这一项的原文，并提醒我新开会话才生效。","en":"Add one MCP server named harken to the configuration you actually read, then tell me the final config file path.\n\nLaunch command:\n%s\n\nRules:\n1. Add or update only the harken entry; keep every other server as it is and back up the file first.\n2. Use the format and path you really use (TOML or JSON; follow CODEX_HOME, --config or profile if set) instead of the default path.\n3. Do not modify the files those paths point to, and do not change Harken settings.\n4. When done, tell me the final file path and the harken entry itself, and remind me that a new session is required.","ja":"あなたが実際に読み込む MCP 設定に harken という名前で 1 件追加し、最終的な設定ファイルのパスを教えてください。\n\n起動コマンド:\n%s\n\n条件:\n1. harken の項目だけを追加・更新し、他の server はそのまま残す。変更前に元ファイルをバックアップする。\n2. 実際に使っている形式とパスで書く（TOML か JSON、CODEX_HOME・--config・profile の指定があればそれに従う）。既定パスを流用しない。\n3. 上記コマンドのパスが指すファイルや Harken の設定は変更しない。\n4. 完了したら最終パスと harken の項目内容を伝え、新しいセッションが必要だと知らせる。"},
-    {"id":"ExtAi_ConnectorCommand","type":"ui","zh":"连接命令","en":"Connector command","ja":"接続コマンド"},
-    {"id":"ExtAi_Folders","type":"ui","zh":"可操作目录","en":"Allowed folders","ja":"操作可能なフォルダー"},
-    {"id":"ExtAi_FolderCountFmt","type":"ui","zh":"%d 个已勾选","en":"%d ticked","ja":"%d 件選択中"},
-    {"id":"ExtAi_GroupLookup","type":"ui","zh":"查找","en":"Lookup","ja":"検索"},
-    {"id":"ExtAi_GroupPlaylist","type":"ui","zh":"播放列表","en":"Playlists","ja":"プレイリスト"},
-    {"id":"ExtAi_GroupMetadata","type":"ui","zh":"文件名与元数据","en":"File names and metadata","ja":"ファイル名とメタデータ"},
-    {"id":"ExtAi_LastWriteFmt","type":"ui","zh":"上次写入：新增 %d 个，跳过 %d 个","en":"Last write: added %d, skipped %d","ja":"直近の書き込み: 追加 %d、スキップ %d"},
-    {"id":"ExtAi_SaveCurrent","type":"ui","zh":"保存当前库","en":"Save this library","ja":"このライブラリを保存"},
-    {"id":"ExtAi_FooterHint","type":"ui","zh":"只影响当前打开的库","en":"Applies to the open library only","ja":"開いているライブラリにのみ適用"},
-    {"id":"ExtAi_Clients","type":"ui","zh":"连接客户端","en":"Connected apps","ja":"接続先"},
-    {"id":"ExtAi_ClientCindy","type":"ui","zh":"Cindy","en":"Cindy","ja":"Cindy"},
-    {"id":"ExtAi_ClientCodex","type":"ui","zh":"Codex","en":"Codex","ja":"Codex"},
-    {"id":"ExtAi_ClientConnected","type":"ui","zh":"已配置","en":"Configured","ja":"設定済み"},
-    {"id":"ExtAi_ClientConfiguredLibraryOff","type":"ui","zh":"已配置 · 当前库访问已关闭","en":"Configured · Library access off","ja":"設定済み・このライブラリへのアクセスはオフ"},
-    {"id":"ExtAi_ClientCindyCodex","type":"ui","zh":"Cindy（Codex）","en":"Cindy (Codex)","ja":"Cindy（Codex）"},
-    {"id":"ExtAi_ClientNoConfig","type":"ui","zh":"无可用配置","en":"No supported config","ja":"利用可能な設定なし"},
-    {"id":"ExtAi_ClientDisconnected","type":"ui","zh":"未连接","en":"Not connected","ja":"未接続"},
-    {"id":"ExtAi_ClientNotDetected","type":"ui","zh":"未检测到","en":"Not installed","ja":"未検出"},
-    {"id":"ExtAi_ClientUnreadable","type":"ui","zh":"配置无法读取","en":"Config unreadable","ja":"設定を読み取れません"},
-    {"id":"ExtAi_ClientRelink","type":"ui","zh":"需重新连接","en":"Reconnect required","ja":"再接続が必要です"},
-    {"id":"ExtAi_ClientKeyConflict","type":"ui","zh":"配置名已被占用","en":"Config name already in use","ja":"設定名は使用中です"},
-    {"id":"ExtAi_ClientRevokedCleanupFailed","type":"ui","zh":"已撤权，未能清理配置","en":"Access revoked; config cleanup failed","ja":"アクセスは取り消し済み・設定のクリーンアップに失敗"},
-    {"id":"ExtAi_ClientCleanupFailed","type":"ui","zh":"清理配置失败","en":"Config cleanup failed","ja":"設定のクリーンアップに失敗"},
-    {"id":"ExtAi_ClientCleanupBtn","type":"ui","zh":"清理","en":"Clean up","ja":"クリーンアップ"},
-    {"id":"ExtAi_ClientRetryCleanupBtn","type":"ui","zh":"重试清理","en":"Retry cleanup","ja":"クリーンアップを再試行"},
-    {"id":"ExtAi_ConnectBtn","type":"ui","zh":"连接","en":"Connect","ja":"接続"},
-    {"id":"ExtAi_DisconnectBtn","type":"ui","zh":"断开","en":"Disconnect","ja":"切断"},
-    {"id":"ExtAi_ConnectedFmt","type":"ui","zh":"已连接，新开会话生效：%s","en":"Connected. Open a new session: %s","ja":"接続しました。新しいセッションで有効になります: %s"},
-    {"id":"ExtAi_DisconnectedFmt","type":"ui","zh":"已断开：%s","en":"Disconnected: %s","ja":"切断しました: %s"},
-    {"id":"ExtAi_RevokedCleanupFailedFmt","type":"ui","zh":"已撤权，未能清理配置：%s","en":"Access revoked. Could not clean up the config: %s","ja":"アクセスを取り消しました。設定を削除できません: %s"},
-    {"id":"ExtAi_LinkFailedFmt","type":"ui","zh":"未能修改配置：%s","en":"Could not update the config: %s","ja":"設定を変更できません: %s"},
-    {"id":"ExtAi_LinkFailed","type":"ui","zh":"写入失败","en":"Write failed","ja":"書き込みに失敗しました"},
-    {"id":"ExtAi_ConnectNoExe","type":"ui","zh":"缺少连接器程序，请重新安装本软件。","en":"HarkenExternalAiMcp.exe is missing. Reinstall Harken.","ja":"HarkenExternalAiMcp.exe が見つかりません。Harken を再インストールしてください。"},
-    {"id":"ExtAi_ConnectMultiVolume","type":"ui","zh":"勾选的目录不在同一个盘，暂时只能连接同一盘下的目录。","en":"Selected folders span more than one drive; connecting supports one drive for now.","ja":"選択したフォルダーが複数のドライブにまたがっています。接続は同じドライブ内のみ対応です。"},
-    {"id":"ExtAi_ConnectNotReady","type":"ui","zh":"先开启外部 AI、添加授权目录并保存。","en":"Enable external AI, add a folder and save first.","ja":"先に外部 AI を有効にし、フォルダーを追加して保存してください。"},
-    {"id":"ExtAi_EditNote","type":"ui","zh":"每项授权只影响对应能力；加入播放列表需要程序打开且这一项为可编辑。","en":"Each grant only covers its own action. Adding files to a Playlist needs Harken running and this row set to editable.","ja":"各項目の許可はその操作だけに効きます。プレイリストへの追加は Harken の起動中かつこの項目が編集可能な場合のみ実行されます。"},
-    {"id":"ExtAi_Reload","type":"ui","zh":"重新读取","en":"Reload","ja":"再読み込み"},
-    {"id":"ExtAi_Saved","type":"ui","zh":"授权已保存","en":"Authorization saved","ja":"認可を保存しました"},
-    {"id":"ExtAi_LoadFailed","type":"ui","zh":"无法读取授权文件，已按全部关闭显示。","en":"The authorization file could not be read; everything is shown as closed.","ja":"認可ファイルを読み取れないため、すべて不許可として表示しています。"},
-    {"id":"ExtAi_SaveFailed","type":"ui","zh":"保存失败，请检查设置目录后重试。","en":"Could not save. Check the settings folder and try again.","ja":"保存できませんでした。設定フォルダーを確認して再試行してください。"},
-    {"id":"ExtAi_NoLibrary","type":"ui","zh":"请先打开一个素材库。","en":"Open a library first.","ja":"先にライブラリを開いてください。"},
-    {"id":"ExtAi_Unavailable","type":"ui","zh":"当前库无法生成授权标识。","en":"This library cannot get an authorization identity.","ja":"このライブラリの認可 ID を生成できません。"},
-    {"id":"ExtAi_Unsaved","type":"ui","zh":"有未保存的授权修改","en":"Authorization changes are not saved yet","ja":"未保存の認可変更があります"},
-    {"id":"TransferOption_SingleFolder","type":"ui","zh":"一个文件夹","en":"Build Using Single Folder","ja":"単一フォルダー"},
-    {"id":"TransferOption_ByCategory","type":"ui","zh":"按分类","en":"Build Using Category","ja":"分類で整理"},
-    {"id":"TransferOption_ByCategorySubCategory","type":"ui","zh":"按分类 → 子分类","en":"Build Using Category then SubCategory","ja":"分類 → サブカテゴリ"},
-    {"id":"TransferOption_ByCategoryOptionalSubCategory","type":"ui","zh":"按分类 → 子分类（可选）","en":"Build Using Category then [optional] SubCategory","ja":"分類 → サブカテゴリ（任意）"},
-    {"id":"TransferOption_ByCategorySubCategoryCDTitle","type":"ui","zh":"按分类 → 子分类 → 光盘标题","en":"Build Using Category then SubCategory then CDTitle","ja":"分類 → サブカテゴリ → CD タイトル"},
-    {"id":"TransferOption_ByLibraryCategory","type":"ui","zh":"按音效库 → 分类","en":"Build Using Library then Category","ja":"ライブラリ → 分類"},
-    {"id":"TransferOption_ByLibraryCategorySubCategory","type":"ui","zh":"按音效库 → 分类 → 子分类","en":"Build Using Library then Category then SubCategory","ja":"ライブラリ → 分類 → サブカテゴリ"},
-    {"id":"TransferOption_ByLibraryVolume","type":"ui","zh":"按音效库 → 卷号","en":"Build Using Library then Volume","ja":"ライブラリ → 巻番号"},
-    {"id":"TransferOption_ByLibraryVolumeCDTitle","type":"ui","zh":"按音效库 → 卷号 → 光盘标题","en":"Build Using Library then Volume then CDTitle","ja":"ライブラリ → 巻番号 → CD タイトル"},
-    {"id":"TransferOption_ByLibraryCDTitle","type":"ui","zh":"按音效库 → 光盘标题","en":"Build Using Library then CDTitle","ja":"ライブラリ → CD タイトル"},
-    {"id":"TransferOption_ByShowCategory","type":"ui","zh":"按节目 → 分类","en":"Build Using Show then Category","ja":"番組 → 分類"},
-    {"id":"TransferOption_ByShowCategorySubCategory","type":"ui","zh":"按节目 → 分类 → 子分类","en":"Build Using Show then Category then SubCategory","ja":"番組 → 分類 → サブカテゴリ"},
-    {"id":"TransferOption_ByShowCategoryOptionalSubCategory","type":"ui","zh":"按节目 → 分类 → 子分类（可选）","en":"Build Using Show then Category then [optional] SubCategory","ja":"番組 → 分類 → サブカテゴリ（任意）"},
-    {"id":"TransferOption_ByDesignerCategorySubCategory","type":"ui","zh":"按设计师 → 分类 → 子分类","en":"Build Using Designer then Category then SubCategory","ja":"デザイナー → 分類 → サブカテゴリ"},
-    {"id":"TransferOption_ByComposer","type":"ui","zh":"按作曲者","en":"Build Using Composer","ja":"作曲者で整理"},
-    {"id":"TransferOption_ByChannelLayout","type":"ui","zh":"按声道布局","en":"Build Using ChannelLayout","ja":"チャンネル構成で整理"},
-    {"id":"TransferOption_MirrorSource","type":"ui","zh":"沿用源文件夹结构","en":"Mirror Source Folder Structure","ja":"元のフォルダー構成を維持"},
-    {"id":"TransferOption_WAV","type":"ui","zh":"广播 WAV（BWF）","en":"Broadcast Wave","ja":"放送用 WAV（BWF）"},
-    {"id":"TransferOption_AIFF","type":"ui","zh":"AIFF","en":"AIFF","ja":"AIFF"},
-    {"id":"TransferOption_FLAC","type":"ui","zh":"FLAC（无损）","en":"FLAC (Lossless)","ja":"FLAC（可逆圧縮）"},
-    {"id":"TransferOption_MP3","type":"ui","zh":"MP3","en":"MP3","ja":"MP3"},
-    {"id":"TransferOption_SourceFormat","type":"ui","zh":"源格式","en":"Source Format","ja":"元の形式"},
-    {"id":"TransferOption_AlwaysCreateNew","type":"ui","zh":"总是新建","en":"Always Create New","ja":"常に新規作成"},
-    {"id":"TransferOption_SkipExisting","type":"ui","zh":"跳过已存在文件","en":"Skip Existing","ja":"既存ファイルをスキップ"},
-    {"id":"TransferOption_UpdateMetadata","type":"ui","zh":"仅更新元数据","en":"Update Metadata","ja":"メタデータのみ更新"},
-    {"id":"TransferOption_ReplaceExisting","type":"ui","zh":"替换已存在文件","en":"Replace Existing","ja":"既存ファイルを置き換え"},
-    {"id":"Batch_EditTarget","type":"ui","zh":"目标:","en":"Target:","ja":"対象:"},
-    {"id":"Batch_EditTargetFileName","type":"ui","zh":"文件名","en":"File name","ja":"ファイル名"},
-    {"id":"Batch_EditTargetTitle","type":"ui","zh":"标题","en":"Title","ja":"タイトル"},
-    {"id":"Batch_EditTargetDescription","type":"ui","zh":"描述","en":"Description","ja":"説明"},
-    {"id":"Batch_EditTargetKeywords","type":"ui","zh":"关键词","en":"Keywords","ja":"キーワード"},
-    {"id":"Batch_EditTargetCategory","type":"ui","zh":"分类","en":"Category","ja":"分類"},
-    {"id":"Batch_EditRules","type":"ui","zh":"编辑规则","en":"Edit rules","ja":"編集ルール"},
-    {"id":"Batch_RuleEditApplyBtn","type":"ui","zh":"应用改动","en":"Apply changes","ja":"変更を適用"},
-    {"id":"Batch_RuleEditStale","type":"ui","zh":"条件已改变，请重新预览","en":"Conditions changed, preview again","ja":"条件が変わったため、もう一度プレビューしてください"},
-    {"id":"Batch_RuleEditAppliedFmt","type":"ui","zh":"已应用 %d 条","en":"Applied %d","ja":"%d 件を適用しました"},
-    {"id":"Batch_RuleEditFailedFmt","type":"ui","zh":"应用失败：%s","en":"Apply failed: %s","ja":"適用に失敗しました: %s"},
-    {"id":"Batch_RuleEditNoChanges","type":"ui","zh":"没有可应用的改动","en":"Nothing to apply","ja":"適用する変更がありません"},
-    {"id":"Batch_RuleEditBlocked","type":"ui","zh":"会变成空白","en":"Would become blank","ja":"空になります"},
-    {"id":"Batch_RuleEditUnsupportedRule","type":"ui","zh":"规则无效","en":"Invalid rule","ja":"無効なルール"},
-    {"id":"Batch_RuleEditEmptyValue","type":"ui","zh":"（空）","en":"(empty)","ja":"（空）"},
-    {"id":"Batch_RuleEditOldValue","type":"ui","zh":"原值","en":"Original value","ja":"元の値"},
-    {"id":"Batch_RuleEditNewValue","type":"ui","zh":"新值","en":"New value","ja":"新しい値"},
-    {"id":"Batch_RuleEditValue","type":"ui","zh":"文本","en":"Text","ja":"テキスト"},
-    {"id":"Batch_RuleEditFixedValue","type":"ui","zh":"固定值","en":"Fixed value","ja":"固定値"},
-    {"id":"Batch_RuleEditSeparator","type":"ui","zh":"分隔符","en":"Separator","ja":"区切り文字"},
-    {"id":"Batch_RuleModeSetFixed","type":"ui","zh":"设为固定值","en":"Set fixed value","ja":"固定値に設定"},
-    {"id":"Batch_RuleModeAppendBefore","type":"ui","zh":"追加到前面","en":"Append before","ja":"前に追加"},
-    {"id":"Batch_RuleModeAppendAfter","type":"ui","zh":"追加到后面","en":"Append after","ja":"後ろに追加"},
-    {"id":"MacBaseline_OpenLibrary","type":"ui","zh":"打开素材库…","en":"Open Library...","ja":"ライブラリを開く…"},
-    {"id":"MacBaseline_OpenLibraryTitle","type":"ui","zh":"打开 Harken Search 素材库","en":"Open Harken Search Library","ja":"Harken Search ライブラリを開く"},
-    {"id":"MacBaseline_OpenLibraryError","type":"ui","zh":"无法打开素材库：%s","en":"Could not open library: %s","ja":"ライブラリを開けませんでした：%s"},
-    {"id":"MacBaseline_NotLibrary","type":"ui","zh":"此文件不是 Harken Search 素材库。","en":"This file is not a Harken Search library.","ja":"このファイルは Harken Search ライブラリではありません。"},
-    {"id":"MacBaseline_OpenLibraryHint","type":"ui","zh":"打开现有素材库以搜索音频文件。","en":"Open an existing library to search its audio files.","ja":"既存のライブラリを開いてオーディオファイルを検索します。"},
-    {"id":"MacBaseline_SearchPlaceholder","type":"ui","zh":"搜索音频文件","en":"Search audio files","ja":"オーディオファイルを検索"},
-    {"id":"MacBaseline_Search","type":"ui","zh":"搜索","en":"Search","ja":"検索"},
-    {"id":"MacBaseline_Results","type":"ui","zh":"%lld 条结果","en":"%lld results","ja":"%lld 件の結果"},
-    {"id":"MacBaseline_ResultLimit","type":"ui","zh":"显示前 %d 条结果","en":"Showing the first %d results","ja":"最初の %d 件の結果を表示"},
-    {"id":"MacBaseline_AllFolders","type":"ui","zh":"所有目录","en":"All folders","ja":"すべてのフォルダー"},
-    {"id":"MacBaseline_RenamePrefix","type":"ui","zh":"给当前结果加前缀（仅预览）","en":"Preview a filename prefix for these results","ja":"表示中のファイル名に付ける接頭辞をプレビュー"},
-    {"id":"MacBaseline_RenameInvalidPrefix","type":"ui","zh":"前缀不能包含路径分隔符。","en":"A prefix cannot contain path separators.","ja":"接頭辞にパスの区切り文字は使えません。"},
-    {"id":"MacBaseline_RenameReady","type":"ui","zh":"可改名","en":"Ready","ja":"変更可能"}
+    {
+      "id": "ThemeSchedule_SaveFailed",
+      "type": "ui",
+      "zh": "配色未保存，请检查保存位置后重试。原配色保持不变。",
+      "en": "Palette was not saved. Check the save location and retry. The previous palette is unchanged.",
+      "ja": "配色を保存できません。保存先を確認して再試行してください。以前の配色は保持されています。"
+    },
+    {
+      "id": "Similar_DeepThink",
+      "type": "ui",
+      "zh": "深度思考",
+      "en": "Deep analysis",
+      "ja": "深く分析"
+    },
+    {
+      "id": "Similar_DeepHint",
+      "type": "ui",
+      "zh": "关闭时快速比较少量候选；开启后扩大范围，细比起落和声音顺序，耗时更长。",
+      "en": "Off: quickly compare fewer candidates. On: search more widely and compare dynamics and event order; takes longer.",
+      "ja": "オフは少数の候補を素早く比較。オンは範囲を広げ、強弱と音の順序を詳しく比較するため時間がかかります。"
+    },
+    {
+      "id": "Similar_NextBatch",
+      "type": "ui",
+      "zh": "换一批",
+      "en": "Next batch",
+      "ja": "次の候補"
+    },
+    {
+      "id": "Similar_NoMoreCandidates",
+      "type": "ui",
+      "zh": "当前已分析素材中，暂无更多匹配结果。更换参考音效或模式可重新查找。",
+      "en": "No more matches in the analyzed sounds. Choose another reference or mode to start again.",
+      "ja": "分析済み素材にこれ以上の候補はありません。基準音またはモードを変えると再検索できます。"
+    },
+    {
+      "id": "Similar_DimCategory",
+      "type": "ui",
+      "zh": "类别动作",
+      "en": "Source / action",
+      "ja": "音源・動作"
+    },
+    {
+      "id": "Similar_DimTimbre",
+      "type": "ui",
+      "zh": "音色质感",
+      "en": "Timbre / texture",
+      "ja": "音色・質感"
+    },
+    {
+      "id": "Similar_DimEnvelope",
+      "type": "ui",
+      "zh": "起音衰减",
+      "en": "Attack / decay",
+      "ja": "立ち上がり・減衰"
+    },
+    {
+      "id": "Similar_DimRhythm",
+      "type": "ui",
+      "zh": "事件节奏",
+      "en": "Events / rhythm",
+      "ja": "音の数・リズム"
+    },
+    {
+      "id": "Similar_DimPitch",
+      "type": "ui",
+      "zh": "音高走势",
+      "en": "Pitch",
+      "ja": "ピッチ"
+    },
+    {
+      "id": "Similar_DimDuration",
+      "type": "ui",
+      "zh": "有效时长",
+      "en": "Active duration",
+      "ja": "有効な長さ"
+    },
+    {
+      "id": "Similar_ModelUnavailable",
+      "type": "ui",
+      "zh": "同类替代所需的声音模型未就绪，请检查本机模型后重试。",
+      "en": "The audio model for same-type alternatives is not ready. Check the local model and retry.",
+      "ja": "同種の代替に必要な音声モデルが未準備です。ローカルモデルを確認して再試行してください。"
+    },
+    {
+      "id": "Similar_IndexRequired",
+      "type": "ui",
+      "zh": "还没有足够的已分析素材，请先分析当前库。",
+      "en": "Not enough analyzed sounds. Analyze this library first.",
+      "ja": "分析済みの素材が不足しています。ライブラリを先に分析してください。"
+    },
+    {
+      "id": "Similar_SearchFailed",
+      "type": "ui",
+      "zh": "查找未完成，请重新分析后再试。",
+      "en": "Search did not complete. Reanalyze and retry.",
+      "ja": "検索を完了できませんでした。再分析してお試しください。"
+    },
+    {
+      "id": "Similar_Cancelled",
+      "type": "ui",
+      "zh": "查找已取消。",
+      "en": "Search cancelled.",
+      "ja": "検索をキャンセルしました。"
+    },
+    {
+      "id": "Similar_CoverageFmt",
+      "type": "ui",
+      "zh": "已分析 %d / %d",
+      "en": "Analyzed %d / %d",
+      "ja": "分析済み %d / %d"
+    },
+    {
+      "id": "Similar_SemanticCoverageFmt",
+      "type": "ui",
+      "zh": "同类分析 %d / %d",
+      "en": "Category analysis %d / %d",
+      "ja": "同種分析 %d / %d"
+    },
+    {
+      "id": "Similar_PendingCountFmt",
+      "type": "ui",
+      "zh": "待分析 %d 个音频",
+      "en": "%d audio files pending analysis",
+      "ja": "未分析の音声 %d 件"
+    },
+    {
+      "id": "Similar_Recheck",
+      "type": "ui",
+      "zh": "核对并分析全部音频",
+      "en": "Check and analyze all audio",
+      "ja": "すべての音声を確認・分析"
+    },
+    {
+      "id": "Similar_StatsLoading",
+      "type": "ui",
+      "zh": "正在统计当前库的音效…",
+      "en": "Counting audio files in this library…",
+      "ja": "このライブラリの音声を集計中…"
+    },
+    {
+      "id": "Similar_StatsFailed",
+      "type": "ui",
+      "zh": "音效数量统计未完成，请重试。",
+      "en": "Could not count audio files. Try again.",
+      "ja": "音声数を集計できませんでした。再試行してください。"
+    },
+    {
+      "id": "Similar_StatsRetry",
+      "type": "ui",
+      "zh": "重新统计",
+      "en": "Retry count",
+      "ja": "再集計"
+    },
+    {
+      "id": "Similar_StatsWaitingAction",
+      "type": "ui",
+      "zh": "统计后开始分析",
+      "en": "Analyze after count",
+      "ja": "集計後に分析"
+    },
+    {
+      "id": "Similar_StatsSwitching",
+      "type": "ui",
+      "zh": "正在切换音效库…",
+      "en": "Switching libraries…",
+      "ja": "ライブラリを切り替え中…"
+    },
+    {
+      "id": "Similar_StatsNoDatabase",
+      "type": "ui",
+      "zh": "请先打开音效库。",
+      "en": "Open a library first.",
+      "ja": "先にライブラリを開いてください。"
+    },
+    {
+      "id": "Similar_StatsEmpty",
+      "type": "ui",
+      "zh": "当前库还没有可分析的音效。",
+      "en": "No audio files to analyze in this library.",
+      "ja": "このライブラリに分析できる音声はありません。"
+    },
+    {
+      "id": "Similar_AnalysisReport",
+      "type": "ui",
+      "zh": "分析结果",
+      "en": "Analysis results",
+      "ja": "分析結果"
+    },
+    {
+      "id": "Similar_AnalysisSummaryFmt",
+      "type": "ui",
+      "zh": "完成 %d，沿用 %d，未完成 %d",
+      "en": "Analyzed %d, reused %d, incomplete %d",
+      "ja": "分析 %d、再利用 %d、未完了 %d"
+    },
+    {
+      "id": "Similar_AnalysisCancelled",
+      "type": "ui",
+      "zh": "分析已停止，已完成的结果已保留。",
+      "en": "Analysis stopped. Completed results are retained.",
+      "ja": "分析を停止しました。完了した結果は保存されています。"
+    },
+    {
+      "id": "Similar_AnalysisModelMissing",
+      "type": "ui",
+      "zh": "声音模型未就绪；已完成的基础特征已保留，同类分析仍未完成。",
+      "en": "Audio model not ready. Saved acoustic features are retained; category analysis is incomplete.",
+      "ja": "音声モデルが未準備です。基礎特徴は保持されていますが、同種分析は未完了です。"
+    },
+    {
+      "id": "Similar_AnalysisFailed",
+      "type": "ui",
+      "zh": "分析未完成，请检查素材和保存位置后重试。",
+      "en": "Analysis did not complete. Check source files and the save location, then retry.",
+      "ja": "分析を完了できませんでした。素材と保存先を確認して再試行してください。"
+    },
+    {
+      "id": "Similar_FailureUnreadable",
+      "type": "ui",
+      "zh": "无法读取或解码",
+      "en": "Cannot read or decode",
+      "ja": "読込・デコード不可"
+    },
+    {
+      "id": "Similar_FailureSilent",
+      "type": "ui",
+      "zh": "没有有效声音",
+      "en": "No active sound",
+      "ja": "有効な音なし"
+    },
+    {
+      "id": "Similar_FailureChanged",
+      "type": "ui",
+      "zh": "分析期间文件已改变",
+      "en": "File changed during analysis",
+      "ja": "分析中にファイルが変更"
+    },
+    {
+      "id": "Similar_FailureModel",
+      "type": "ui",
+      "zh": "同类分析失败",
+      "en": "Category analysis failed",
+      "ja": "同種分析に失敗"
+    },
+    {
+      "id": "Similar_FailureSave",
+      "type": "ui",
+      "zh": "结果未保存",
+      "en": "Result not saved",
+      "ja": "結果を保存できません"
+    },
+    {
+      "id": "Set_SimilarAnalysisMaintenance",
+      "type": "ui",
+      "zh": "相似音效分析",
+      "en": "Similar sound analysis",
+      "ja": "類似音声の分析"
+    },
+    {
+      "id": "Set_ClearSimilarAnalysis",
+      "type": "ui",
+      "zh": "清空相似音效分析结果",
+      "en": "Clear similar sound analysis",
+      "ja": "類似音声の分析結果を消去"
+    },
+    {
+      "id": "Set_ClearSimilarAnalysisHint",
+      "type": "ui",
+      "zh": "仅清空当前库的分析结果；音频和入库记录保留。",
+      "en": "Clear analysis in the current library only. Audio and library records are kept.",
+      "ja": "現在のライブラリの分析結果のみ消去します。音声と登録情報は保持されます。"
+    },
+    {
+      "id": "Set_ClearSimilarConfirmFmt",
+      "type": "ui",
+      "zh": "清空「%s」的相似音效分析结果？音频和入库记录保留。",
+      "en": "Clear similar sound analysis in “%s”? Audio and library records are kept.",
+      "ja": "「%s」の類似音声の分析結果を消去しますか？音声と登録情報は保持されます。"
+    },
+    {
+      "id": "Set_ConfirmClearSimilar",
+      "type": "ui",
+      "zh": "确认清空",
+      "en": "Clear analysis",
+      "ja": "分析結果を消去"
+    },
+    {
+      "id": "Set_CancelClearSimilar",
+      "type": "ui",
+      "zh": "取消",
+      "en": "Cancel",
+      "ja": "キャンセル"
+    },
+    {
+      "id": "Set_ClearSimilarDoneFmt",
+      "type": "ui",
+      "zh": "已清空 %lld 条分析结果",
+      "en": "Cleared %lld analysis results",
+      "ja": "%lld 件の分析結果を消去しました"
+    },
+    {
+      "id": "Set_ClearSimilarFailed",
+      "type": "ui",
+      "zh": "清空失败，请检查当前数据库后重试。",
+      "en": "Could not clear analysis. Check the current database and retry.",
+      "ja": "消去できませんでした。現在のデータベースを確認して再試行してください。"
+    },
+    {
+      "id": "Set_ClearSimilarChanged",
+      "type": "ui",
+      "zh": "当前数据库已切换，请重新选择清空。",
+      "en": "The current database changed. Choose clear again.",
+      "ja": "現在のデータベースが切り替わりました。もう一度消去を選んでください。"
+    },
+    {
+      "id": "SetUX_ExternalAiMcp",
+      "type": "ui",
+      "zh": "外部 AI（MCP）",
+      "en": "External AI (MCP)",
+      "ja": "外部 AI (MCP)"
+    },
+    {
+      "id": "ExtAi_Enabled",
+      "type": "ui",
+      "zh": "允许外部 AI 访问这个库",
+      "en": "Allow external AI to use this library",
+      "ja": "外部 AI にこのライブラリの使用を許可"
+    },
+    {
+      "id": "ExtAi_Document",
+      "type": "ui",
+      "zh": "授权文件",
+      "en": "Authorization file",
+      "ja": "認可ファイル"
+    },
+    {
+      "id": "ExtAi_NoRoots",
+      "type": "ui",
+      "zh": "还没有勾选目录，外部 AI 无法读取任何文件。",
+      "en": "No folder is ticked yet, so external AI cannot read any file.",
+      "ja": "フォルダーが未選択のため、外部 AI はファイルを読み取れません。"
+    },
+    {
+      "id": "ExtAi_AddRoot",
+      "type": "ui",
+      "zh": "添加目录",
+      "en": "Add folder",
+      "ja": "フォルダーを追加"
+    },
+    {
+      "id": "ExtAi_Capabilities",
+      "type": "ui",
+      "zh": "分项权限",
+      "en": "Allowed capabilities",
+      "ja": "許可する機能"
+    },
+    {
+      "id": "ExtAi_CapSearchAudio",
+      "type": "ui",
+      "zh": "查找音效",
+      "en": "Search audio",
+      "ja": "音声を検索"
+    },
+    {
+      "id": "ExtAi_CapFindSimilar",
+      "type": "ui",
+      "zh": "相似音效",
+      "en": "Similar sounds",
+      "ja": "類似音"
+    },
+    {
+      "id": "ExtAi_CapFindFolders",
+      "type": "ui",
+      "zh": "目录",
+      "en": "Folders",
+      "ja": "フォルダー"
+    },
+    {
+      "id": "ExtAi_CapReadFileName",
+      "type": "ui",
+      "zh": "读取文件名",
+      "en": "Read file names",
+      "ja": "ファイル名の読み取り"
+    },
+    {
+      "id": "ExtAi_CapReadMetadata",
+      "type": "ui",
+      "zh": "读取元数据",
+      "en": "Read metadata",
+      "ja": "メタデータの読み取り"
+    },
+    {
+      "id": "ExtAi_CapEditMetadata",
+      "type": "ui",
+      "zh": "编辑元数据",
+      "en": "Edit metadata",
+      "ja": "メタデータの編集"
+    },
+    {
+      "id": "ExtAi_CapAiNaming",
+      "type": "ui",
+      "zh": "AI 命名与打标",
+      "en": "AI naming and tagging",
+      "ja": "AI 命名とタグ付け"
+    },
+    {
+      "id": "ExtAi_CapReadPlaylist",
+      "type": "ui",
+      "zh": "读取播放列表",
+      "en": "Read playlists",
+      "ja": "プレイリストの読み取り"
+    },
+    {
+      "id": "ExtAi_CapEditPlaylist",
+      "type": "ui",
+      "zh": "编辑播放列表",
+      "en": "Edit playlists",
+      "ja": "プレイリストの編集"
+    },
+    {
+      "id": "ExtAi_AccessNone",
+      "type": "ui",
+      "zh": "不允许",
+      "en": "Not allowed",
+      "ja": "不許可"
+    },
+    {
+      "id": "ExtAi_AccessRead",
+      "type": "ui",
+      "zh": "只读",
+      "en": "Read-only",
+      "ja": "読み取りのみ"
+    },
+    {
+      "id": "ExtAi_AccessEdit",
+      "type": "ui",
+      "zh": "可编辑",
+      "en": "Editable",
+      "ja": "編集可"
+    },
+    {
+      "id": "ExtAi_CurrentLibrary",
+      "type": "ui",
+      "zh": "当前数据库",
+      "en": "Current library",
+      "ja": "現在のデータベース"
+    },
+    {
+      "id": "ExtAi_StateOn",
+      "type": "ui",
+      "zh": "已开启",
+      "en": "On",
+      "ja": "有効"
+    },
+    {
+      "id": "ExtAi_StateOff",
+      "type": "ui",
+      "zh": "已关闭",
+      "en": "Off",
+      "ja": "無効"
+    },
+    {
+      "id": "ExtAi_ManualConnect",
+      "type": "ui",
+      "zh": "手动连接",
+      "en": "Manual connection",
+      "ja": "手動接続"
+    },
+    {
+      "id": "ExtAi_AiPromptRow",
+      "type": "ui",
+      "zh": "其他 AI 客户端",
+      "en": "Other AI clients",
+      "ja": "他の AI クライアント"
+    },
+    {
+      "id": "ExtAi_CopyAiPrompt",
+      "type": "ui",
+      "zh": "复制配置说明",
+      "en": "Copy setup instructions",
+      "ja": "設定手順をコピー"
+    },
+    {
+      "id": "ExtAi_AiPromptNote",
+      "type": "ui",
+      "zh": "把说明粘贴到你用的 AI 对话里。",
+      "en": "Paste the instructions into your AI chat.",
+      "ja": "手順をお使いの AI のチャットに貼り付けてください。"
+    },
+    {
+      "id": "ExtAi_AiSetupPromptFmt",
+      "type": "ui",
+      "zh": "在你自己正在读取的 MCP 配置里加一项，名字用 harken，写完告诉我最终的配置文件路径。\n\n启动命令：\n%s\n\n要求：\n1. 只新增或更新 harken 这一项，其他 server 原样保留；改动前先备份原文件。\n2. 按你自己实际使用的格式和路径写（TOML 或 JSON，CODEX_HOME、--config 或 profile 指定了什么就用什么），不要照搬默认路径。\n3. 不要修改上面命令里那些路径指向的文件，也不要改 Harken 的设置。\n4. 写完后告诉我：最终文件路径、harken 这一项的原文，并提醒我新开会话才生效。",
+      "en": "Add one MCP server named harken to the configuration you actually read, then tell me the final config file path.\n\nLaunch command:\n%s\n\nRules:\n1. Add or update only the harken entry; keep every other server as it is and back up the file first.\n2. Use the format and path you really use (TOML or JSON; follow CODEX_HOME, --config or profile if set) instead of the default path.\n3. Do not modify the files those paths point to, and do not change Harken settings.\n4. When done, tell me the final file path and the harken entry itself, and remind me that a new session is required.",
+      "ja": "あなたが実際に読み込む MCP 設定に harken という名前で 1 件追加し、最終的な設定ファイルのパスを教えてください。\n\n起動コマンド:\n%s\n\n条件:\n1. harken の項目だけを追加・更新し、他の server はそのまま残す。変更前に元ファイルをバックアップする。\n2. 実際に使っている形式とパスで書く（TOML か JSON、CODEX_HOME・--config・profile の指定があればそれに従う）。既定パスを流用しない。\n3. 上記コマンドのパスが指すファイルや Harken の設定は変更しない。\n4. 完了したら最終パスと harken の項目内容を伝え、新しいセッションが必要だと知らせる。"
+    },
+    {
+      "id": "ExtAi_ConnectorCommand",
+      "type": "ui",
+      "zh": "连接命令",
+      "en": "Connector command",
+      "ja": "接続コマンド"
+    },
+    {
+      "id": "ExtAi_Folders",
+      "type": "ui",
+      "zh": "可操作目录",
+      "en": "Allowed folders",
+      "ja": "操作可能なフォルダー"
+    },
+    {
+      "id": "ExtAi_FolderCountFmt",
+      "type": "ui",
+      "zh": "%d 个已勾选",
+      "en": "%d ticked",
+      "ja": "%d 件選択中"
+    },
+    {
+      "id": "ExtAi_GroupLookup",
+      "type": "ui",
+      "zh": "查找",
+      "en": "Lookup",
+      "ja": "検索"
+    },
+    {
+      "id": "ExtAi_GroupPlaylist",
+      "type": "ui",
+      "zh": "播放列表",
+      "en": "Playlists",
+      "ja": "プレイリスト"
+    },
+    {
+      "id": "ExtAi_GroupMetadata",
+      "type": "ui",
+      "zh": "文件名与元数据",
+      "en": "File names and metadata",
+      "ja": "ファイル名とメタデータ"
+    },
+    {
+      "id": "ExtAi_LastWriteFmt",
+      "type": "ui",
+      "zh": "上次写入：新增 %d 个，跳过 %d 个",
+      "en": "Last write: added %d, skipped %d",
+      "ja": "直近の書き込み: 追加 %d、スキップ %d"
+    },
+    {
+      "id": "ExtAi_SaveCurrent",
+      "type": "ui",
+      "zh": "保存当前库",
+      "en": "Save this library",
+      "ja": "このライブラリを保存"
+    },
+    {
+      "id": "ExtAi_FooterHint",
+      "type": "ui",
+      "zh": "只影响当前打开的库",
+      "en": "Applies to the open library only",
+      "ja": "開いているライブラリにのみ適用"
+    },
+    {
+      "id": "ExtAi_Clients",
+      "type": "ui",
+      "zh": "连接客户端",
+      "en": "Connected apps",
+      "ja": "接続先"
+    },
+    {
+      "id": "ExtAi_ClientCindy",
+      "type": "ui",
+      "zh": "Cindy",
+      "en": "Cindy",
+      "ja": "Cindy"
+    },
+    {
+      "id": "ExtAi_ClientCodex",
+      "type": "ui",
+      "zh": "Codex",
+      "en": "Codex",
+      "ja": "Codex"
+    },
+    {
+      "id": "ExtAi_ClientConnected",
+      "type": "ui",
+      "zh": "已配置",
+      "en": "Configured",
+      "ja": "設定済み"
+    },
+    {
+      "id": "ExtAi_ClientConfiguredLibraryOff",
+      "type": "ui",
+      "zh": "已配置 · 当前库访问已关闭",
+      "en": "Configured · Library access off",
+      "ja": "設定済み・このライブラリへのアクセスはオフ"
+    },
+    {
+      "id": "ExtAi_ClientCindyCodex",
+      "type": "ui",
+      "zh": "Cindy（Codex）",
+      "en": "Cindy (Codex)",
+      "ja": "Cindy（Codex）"
+    },
+    {
+      "id": "ExtAi_ClientNoConfig",
+      "type": "ui",
+      "zh": "无可用配置",
+      "en": "No supported config",
+      "ja": "利用可能な設定なし"
+    },
+    {
+      "id": "ExtAi_ClientDisconnected",
+      "type": "ui",
+      "zh": "未连接",
+      "en": "Not connected",
+      "ja": "未接続"
+    },
+    {
+      "id": "ExtAi_ClientNotDetected",
+      "type": "ui",
+      "zh": "未检测到",
+      "en": "Not installed",
+      "ja": "未検出"
+    },
+    {
+      "id": "ExtAi_ClientUnreadable",
+      "type": "ui",
+      "zh": "配置无法读取",
+      "en": "Config unreadable",
+      "ja": "設定を読み取れません"
+    },
+    {
+      "id": "ExtAi_ClientRelink",
+      "type": "ui",
+      "zh": "需重新连接",
+      "en": "Reconnect required",
+      "ja": "再接続が必要です"
+    },
+    {
+      "id": "ExtAi_ClientKeyConflict",
+      "type": "ui",
+      "zh": "配置名已被占用",
+      "en": "Config name already in use",
+      "ja": "設定名は使用中です"
+    },
+    {
+      "id": "ExtAi_ClientRevokedCleanupFailed",
+      "type": "ui",
+      "zh": "已撤权，未能清理配置",
+      "en": "Access revoked; config cleanup failed",
+      "ja": "アクセスは取り消し済み・設定のクリーンアップに失敗"
+    },
+    {
+      "id": "ExtAi_ClientCleanupFailed",
+      "type": "ui",
+      "zh": "清理配置失败",
+      "en": "Config cleanup failed",
+      "ja": "設定のクリーンアップに失敗"
+    },
+    {
+      "id": "ExtAi_ClientCleanupBtn",
+      "type": "ui",
+      "zh": "清理",
+      "en": "Clean up",
+      "ja": "クリーンアップ"
+    },
+    {
+      "id": "ExtAi_ClientRetryCleanupBtn",
+      "type": "ui",
+      "zh": "重试清理",
+      "en": "Retry cleanup",
+      "ja": "クリーンアップを再試行"
+    },
+    {
+      "id": "ExtAi_ConnectBtn",
+      "type": "ui",
+      "zh": "连接",
+      "en": "Connect",
+      "ja": "接続"
+    },
+    {
+      "id": "ExtAi_DisconnectBtn",
+      "type": "ui",
+      "zh": "断开",
+      "en": "Disconnect",
+      "ja": "切断"
+    },
+    {
+      "id": "ExtAi_ConnectedFmt",
+      "type": "ui",
+      "zh": "已连接，新开会话生效：%s",
+      "en": "Connected. Open a new session: %s",
+      "ja": "接続しました。新しいセッションで有効になります: %s"
+    },
+    {
+      "id": "ExtAi_DisconnectedFmt",
+      "type": "ui",
+      "zh": "已断开：%s",
+      "en": "Disconnected: %s",
+      "ja": "切断しました: %s"
+    },
+    {
+      "id": "ExtAi_RevokedCleanupFailedFmt",
+      "type": "ui",
+      "zh": "已撤权，未能清理配置：%s",
+      "en": "Access revoked. Could not clean up the config: %s",
+      "ja": "アクセスを取り消しました。設定を削除できません: %s"
+    },
+    {
+      "id": "ExtAi_LinkFailedFmt",
+      "type": "ui",
+      "zh": "未能修改配置：%s",
+      "en": "Could not update the config: %s",
+      "ja": "設定を変更できません: %s"
+    },
+    {
+      "id": "ExtAi_LinkFailed",
+      "type": "ui",
+      "zh": "写入失败",
+      "en": "Write failed",
+      "ja": "書き込みに失敗しました"
+    },
+    {
+      "id": "ExtAi_ConnectNoExe",
+      "type": "ui",
+      "zh": "缺少连接器程序，请重新安装本软件。",
+      "en": "HarkenExternalAiMcp.exe is missing. Reinstall Harken.",
+      "ja": "HarkenExternalAiMcp.exe が見つかりません。Harken を再インストールしてください。"
+    },
+    {
+      "id": "ExtAi_ConnectMultiVolume",
+      "type": "ui",
+      "zh": "勾选的目录不在同一个盘，暂时只能连接同一盘下的目录。",
+      "en": "Selected folders span more than one drive; connecting supports one drive for now.",
+      "ja": "選択したフォルダーが複数のドライブにまたがっています。接続は同じドライブ内のみ対応です。"
+    },
+    {
+      "id": "ExtAi_ConnectNotReady",
+      "type": "ui",
+      "zh": "先开启外部 AI、添加授权目录并保存。",
+      "en": "Enable external AI, add a folder and save first.",
+      "ja": "先に外部 AI を有効にし、フォルダーを追加して保存してください。"
+    },
+    {
+      "id": "ExtAi_EditNote",
+      "type": "ui",
+      "zh": "每项授权只影响对应能力；加入播放列表需要程序打开且这一项为可编辑。",
+      "en": "Each grant only covers its own action. Adding files to a Playlist needs Harken running and this row set to editable.",
+      "ja": "各項目の許可はその操作だけに効きます。プレイリストへの追加は Harken の起動中かつこの項目が編集可能な場合のみ実行されます。"
+    },
+    {
+      "id": "ExtAi_Reload",
+      "type": "ui",
+      "zh": "重新读取",
+      "en": "Reload",
+      "ja": "再読み込み"
+    },
+    {
+      "id": "ExtAi_Saved",
+      "type": "ui",
+      "zh": "授权已保存",
+      "en": "Authorization saved",
+      "ja": "認可を保存しました"
+    },
+    {
+      "id": "ExtAi_LoadFailed",
+      "type": "ui",
+      "zh": "无法读取授权文件，已按全部关闭显示。",
+      "en": "The authorization file could not be read; everything is shown as closed.",
+      "ja": "認可ファイルを読み取れないため、すべて不許可として表示しています。"
+    },
+    {
+      "id": "ExtAi_SaveFailed",
+      "type": "ui",
+      "zh": "保存失败，请检查设置目录后重试。",
+      "en": "Could not save. Check the settings folder and try again.",
+      "ja": "保存できませんでした。設定フォルダーを確認して再試行してください。"
+    },
+    {
+      "id": "ExtAi_NoLibrary",
+      "type": "ui",
+      "zh": "请先打开一个素材库。",
+      "en": "Open a library first.",
+      "ja": "先にライブラリを開いてください。"
+    },
+    {
+      "id": "ExtAi_Unavailable",
+      "type": "ui",
+      "zh": "当前库无法生成授权标识。",
+      "en": "This library cannot get an authorization identity.",
+      "ja": "このライブラリの認可 ID を生成できません。"
+    },
+    {
+      "id": "ExtAi_Unsaved",
+      "type": "ui",
+      "zh": "有未保存的授权修改",
+      "en": "Authorization changes are not saved yet",
+      "ja": "未保存の認可変更があります"
+    },
+    {
+      "id": "TransferOption_SingleFolder",
+      "type": "ui",
+      "zh": "一个文件夹",
+      "en": "Build Using Single Folder",
+      "ja": "単一フォルダー"
+    },
+    {
+      "id": "TransferOption_ByCategory",
+      "type": "ui",
+      "zh": "按分类",
+      "en": "Build Using Category",
+      "ja": "分類で整理"
+    },
+    {
+      "id": "TransferOption_ByCategorySubCategory",
+      "type": "ui",
+      "zh": "按分类 → 子分类",
+      "en": "Build Using Category then SubCategory",
+      "ja": "分類 → サブカテゴリ"
+    },
+    {
+      "id": "TransferOption_ByCategoryOptionalSubCategory",
+      "type": "ui",
+      "zh": "按分类 → 子分类（可选）",
+      "en": "Build Using Category then [optional] SubCategory",
+      "ja": "分類 → サブカテゴリ（任意）"
+    },
+    {
+      "id": "TransferOption_ByCategorySubCategoryCDTitle",
+      "type": "ui",
+      "zh": "按分类 → 子分类 → 光盘标题",
+      "en": "Build Using Category then SubCategory then CDTitle",
+      "ja": "分類 → サブカテゴリ → CD タイトル"
+    },
+    {
+      "id": "TransferOption_ByLibraryCategory",
+      "type": "ui",
+      "zh": "按音效库 → 分类",
+      "en": "Build Using Library then Category",
+      "ja": "ライブラリ → 分類"
+    },
+    {
+      "id": "TransferOption_ByLibraryCategorySubCategory",
+      "type": "ui",
+      "zh": "按音效库 → 分类 → 子分类",
+      "en": "Build Using Library then Category then SubCategory",
+      "ja": "ライブラリ → 分類 → サブカテゴリ"
+    },
+    {
+      "id": "TransferOption_ByLibraryVolume",
+      "type": "ui",
+      "zh": "按音效库 → 卷号",
+      "en": "Build Using Library then Volume",
+      "ja": "ライブラリ → 巻番号"
+    },
+    {
+      "id": "TransferOption_ByLibraryVolumeCDTitle",
+      "type": "ui",
+      "zh": "按音效库 → 卷号 → 光盘标题",
+      "en": "Build Using Library then Volume then CDTitle",
+      "ja": "ライブラリ → 巻番号 → CD タイトル"
+    },
+    {
+      "id": "TransferOption_ByLibraryCDTitle",
+      "type": "ui",
+      "zh": "按音效库 → 光盘标题",
+      "en": "Build Using Library then CDTitle",
+      "ja": "ライブラリ → CD タイトル"
+    },
+    {
+      "id": "TransferOption_ByShowCategory",
+      "type": "ui",
+      "zh": "按节目 → 分类",
+      "en": "Build Using Show then Category",
+      "ja": "番組 → 分類"
+    },
+    {
+      "id": "TransferOption_ByShowCategorySubCategory",
+      "type": "ui",
+      "zh": "按节目 → 分类 → 子分类",
+      "en": "Build Using Show then Category then SubCategory",
+      "ja": "番組 → 分類 → サブカテゴリ"
+    },
+    {
+      "id": "TransferOption_ByShowCategoryOptionalSubCategory",
+      "type": "ui",
+      "zh": "按节目 → 分类 → 子分类（可选）",
+      "en": "Build Using Show then Category then [optional] SubCategory",
+      "ja": "番組 → 分類 → サブカテゴリ（任意）"
+    },
+    {
+      "id": "TransferOption_ByDesignerCategorySubCategory",
+      "type": "ui",
+      "zh": "按设计师 → 分类 → 子分类",
+      "en": "Build Using Designer then Category then SubCategory",
+      "ja": "デザイナー → 分類 → サブカテゴリ"
+    },
+    {
+      "id": "TransferOption_ByComposer",
+      "type": "ui",
+      "zh": "按作曲者",
+      "en": "Build Using Composer",
+      "ja": "作曲者で整理"
+    },
+    {
+      "id": "TransferOption_ByChannelLayout",
+      "type": "ui",
+      "zh": "按声道布局",
+      "en": "Build Using ChannelLayout",
+      "ja": "チャンネル構成で整理"
+    },
+    {
+      "id": "TransferOption_MirrorSource",
+      "type": "ui",
+      "zh": "沿用源文件夹结构",
+      "en": "Mirror Source Folder Structure",
+      "ja": "元のフォルダー構成を維持"
+    },
+    {
+      "id": "TransferOption_WAV",
+      "type": "ui",
+      "zh": "广播 WAV（BWF）",
+      "en": "Broadcast Wave",
+      "ja": "放送用 WAV（BWF）"
+    },
+    {
+      "id": "TransferOption_AIFF",
+      "type": "ui",
+      "zh": "AIFF",
+      "en": "AIFF",
+      "ja": "AIFF"
+    },
+    {
+      "id": "TransferOption_FLAC",
+      "type": "ui",
+      "zh": "FLAC（无损）",
+      "en": "FLAC (Lossless)",
+      "ja": "FLAC（可逆圧縮）"
+    },
+    {
+      "id": "TransferOption_MP3",
+      "type": "ui",
+      "zh": "MP3",
+      "en": "MP3",
+      "ja": "MP3"
+    },
+    {
+      "id": "TransferOption_SourceFormat",
+      "type": "ui",
+      "zh": "源格式",
+      "en": "Source Format",
+      "ja": "元の形式"
+    },
+    {
+      "id": "TransferOption_AlwaysCreateNew",
+      "type": "ui",
+      "zh": "总是新建",
+      "en": "Always Create New",
+      "ja": "常に新規作成"
+    },
+    {
+      "id": "TransferOption_SkipExisting",
+      "type": "ui",
+      "zh": "跳过已存在文件",
+      "en": "Skip Existing",
+      "ja": "既存ファイルをスキップ"
+    },
+    {
+      "id": "TransferOption_UpdateMetadata",
+      "type": "ui",
+      "zh": "仅更新元数据",
+      "en": "Update Metadata",
+      "ja": "メタデータのみ更新"
+    },
+    {
+      "id": "TransferOption_ReplaceExisting",
+      "type": "ui",
+      "zh": "替换已存在文件",
+      "en": "Replace Existing",
+      "ja": "既存ファイルを置き換え"
+    },
+    {
+      "id": "Batch_EditTarget",
+      "type": "ui",
+      "zh": "目标:",
+      "en": "Target:",
+      "ja": "対象:"
+    },
+    {
+      "id": "Batch_EditTargetFileName",
+      "type": "ui",
+      "zh": "文件名",
+      "en": "File name",
+      "ja": "ファイル名"
+    },
+    {
+      "id": "Batch_EditTargetTitle",
+      "type": "ui",
+      "zh": "标题",
+      "en": "Title",
+      "ja": "タイトル"
+    },
+    {
+      "id": "Batch_EditTargetDescription",
+      "type": "ui",
+      "zh": "描述",
+      "en": "Description",
+      "ja": "説明"
+    },
+    {
+      "id": "Batch_EditTargetKeywords",
+      "type": "ui",
+      "zh": "关键词",
+      "en": "Keywords",
+      "ja": "キーワード"
+    },
+    {
+      "id": "Batch_EditTargetCategory",
+      "type": "ui",
+      "zh": "分类",
+      "en": "Category",
+      "ja": "分類"
+    },
+    {
+      "id": "Batch_EditRules",
+      "type": "ui",
+      "zh": "编辑规则",
+      "en": "Edit rules",
+      "ja": "編集ルール"
+    },
+    {
+      "id": "Batch_RuleEditApplyBtn",
+      "type": "ui",
+      "zh": "应用改动",
+      "en": "Apply changes",
+      "ja": "変更を適用"
+    },
+    {
+      "id": "Batch_RuleEditStale",
+      "type": "ui",
+      "zh": "条件已改变，请重新预览",
+      "en": "Conditions changed, preview again",
+      "ja": "条件が変わったため、もう一度プレビューしてください"
+    },
+    {
+      "id": "Batch_RuleEditAppliedFmt",
+      "type": "ui",
+      "zh": "已应用 %d 条",
+      "en": "Applied %d",
+      "ja": "%d 件を適用しました"
+    },
+    {
+      "id": "Batch_RuleEditFailedFmt",
+      "type": "ui",
+      "zh": "应用失败：%s",
+      "en": "Apply failed: %s",
+      "ja": "適用に失敗しました: %s"
+    },
+    {
+      "id": "Batch_RuleEditNoChanges",
+      "type": "ui",
+      "zh": "没有可应用的改动",
+      "en": "Nothing to apply",
+      "ja": "適用する変更がありません"
+    },
+    {
+      "id": "Batch_RuleEditBlocked",
+      "type": "ui",
+      "zh": "会变成空白",
+      "en": "Would become blank",
+      "ja": "空になります"
+    },
+    {
+      "id": "Batch_RuleEditUnsupportedRule",
+      "type": "ui",
+      "zh": "规则无效",
+      "en": "Invalid rule",
+      "ja": "無効なルール"
+    },
+    {
+      "id": "Batch_RuleEditEmptyValue",
+      "type": "ui",
+      "zh": "（空）",
+      "en": "(empty)",
+      "ja": "（空）"
+    },
+    {
+      "id": "Batch_RuleEditOldValue",
+      "type": "ui",
+      "zh": "原值",
+      "en": "Original value",
+      "ja": "元の値"
+    },
+    {
+      "id": "Batch_RuleEditNewValue",
+      "type": "ui",
+      "zh": "新值",
+      "en": "New value",
+      "ja": "新しい値"
+    },
+    {
+      "id": "Batch_RuleEditValue",
+      "type": "ui",
+      "zh": "文本",
+      "en": "Text",
+      "ja": "テキスト"
+    },
+    {
+      "id": "Batch_RuleEditFixedValue",
+      "type": "ui",
+      "zh": "固定值",
+      "en": "Fixed value",
+      "ja": "固定値"
+    },
+    {
+      "id": "Batch_RuleEditSeparator",
+      "type": "ui",
+      "zh": "分隔符",
+      "en": "Separator",
+      "ja": "区切り文字"
+    },
+    {
+      "id": "Batch_RuleModeSetFixed",
+      "type": "ui",
+      "zh": "设为固定值",
+      "en": "Set fixed value",
+      "ja": "固定値に設定"
+    },
+    {
+      "id": "Batch_RuleModeAppendBefore",
+      "type": "ui",
+      "zh": "追加到前面",
+      "en": "Append before",
+      "ja": "前に追加"
+    },
+    {
+      "id": "Batch_RuleModeAppendAfter",
+      "type": "ui",
+      "zh": "追加到后面",
+      "en": "Append after",
+      "ja": "後ろに追加"
+    }
   ]
 }
